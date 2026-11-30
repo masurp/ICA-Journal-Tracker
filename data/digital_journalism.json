@@ -1,7 +1,7 @@
 {
   "journal_id": "digital_journalism",
-  "updated_at": "2026-11-23T17:27:18Z",
-  "trending_from": "2024-11-23",
+  "updated_at": "2026-11-30T18:25:19Z",
+  "trending_from": "2024-11-30",
   "sections": {
     "most_cited": [
       {
@@ -14,7 +14,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-08-30",
-        "citation_count": 3781,
+        "citation_count": 3918,
         "topics": [
           "Fake news",
           "Disinformation",
@@ -33,7 +33,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-07-20",
-        "citation_count": 1206,
+        "citation_count": 1237,
         "topics": [
           "Fake news",
           "Misinformation",
@@ -51,7 +51,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-11-07",
-        "citation_count": 1161,
+        "citation_count": 1175,
         "topics": [
           "Algorithmic accountability",
           "Investigative journalism",
@@ -69,7 +69,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-11-11",
-        "citation_count": 916,
+        "citation_count": 950,
         "topics": [
           "Automated journalism",
           "Journalism",
@@ -87,7 +87,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-11-07",
-        "citation_count": 801,
+        "citation_count": 823,
         "topics": [
           "Data journalism",
           "Computational methods",
@@ -106,7 +106,7 @@
         ],
         "year": 2016,
         "publication_date": "2016-07-27",
-        "citation_count": 721,
+        "citation_count": 745,
         "topics": [
           "Algorithmic curation",
           "Automated journalism",
@@ -115,6 +115,44 @@
         ],
         "abstract": "The growing use of difficult-to-parse algorithmic systems in the production of news, from algorithmic curation to automated writing and news bots, problematizes the normative turn toward transparency as a key tenet of journalism ethics. Pragmatic guidelines that facilitate algorithmic transparency are needed. This research presents a focus group study that engaged 50 participants across the news media and academia to discuss case studies of algorithms in news production and elucidate factors that are amenable to disclosure. Results indicate numerous opportunities to disclose information about an algorithmic system across layers such as the data, model, inference, and interface. Findings underscore the deeply entwined roles of human actors in such systems as well as challenges to adoption of algorithmic transparency including the dearth of incentives for organizations and the concern for overwhelming end-users with a surfeit of transparency information.",
         "url": "https://doi.org/10.1080/21670811.2016.1208053"
+      },
+      {
+        "doi": "10.1080/21670811.2019.1625715",
+        "title": "Key Dimensions of Alternative News Media",
+        "authors": [
+          "Kristoffer Holt",
+          "Tine Ustad Figenschou",
+          "Lena Frischlich"
+        ],
+        "year": 2019,
+        "publication_date": "2019-06-13",
+        "citation_count": 665,
+        "topics": [
+          "Alternative media",
+          "News media",
+          "Media systems",
+          "Political polarization"
+        ],
+        "abstract": "This article proposes a definition of alternative news media and suggests routes for further research. It complements and extends previous conceptualizations in research on alternative media and outlines an umbrella definition of this phenomenon aimed to inspire contemporary research and scholarly debate. Previous research has been guided by a “progressive” perspective as a form of resistance against “bourgeois” hegemonic discourse. Such normative evaluations have in turn limited how the phenomenon has been studied empirically, by limiting the scope of research so that important contemporary phenomena fall outside the theoretical map. Conceptualizing alternative news media in the present hybrid and polarized media environment, we first propose a non-normative, multilevel relational definition: Alternative news media position themselves as correctives of the mainstream news media, as expressed in editorial agendas or statements and/or are perceived as such by their audiences or third-parties. This counter-hegemonic alternativeness can emerge on the macro-level of societal function, the meso-level of organizations and/or the micro-level of news content and producers. Second, demonstrating why this umbrella definition is fruitful in the changing media environment characterized by boundary struggles, crisis in legacy news media and mushrooming of alternative news outlets, we highlight research gaps and propose future research.CONCEPT DEFINITION: Alternative News Media",
+        "url": "https://doi.org/10.1080/21670811.2019.1625715"
+      },
+      {
+        "doi": "10.1080/21670811.2015.1096748",
+        "title": "Mapping the field of Algorithmic Journalism",
+        "authors": [
+          "Konstantin Nicholas Dörr"
+        ],
+        "year": 2015,
+        "publication_date": "2015-11-03",
+        "citation_count": 655,
+        "topics": [
+          "Automated journalism",
+          "Natural language generation",
+          "Algorithmic selection",
+          "Journalism"
+        ],
+        "abstract": "With software automatically producing texts in natural language from structured data, the evolution of natural language generation (NLG) is changing traditional news production. The paper first addresses the question whether NLG is able to perform the functions of professional journalism on a technical level. A technological potential analysis therefore uncovers the technological limitations and possibilities of NLG, accompanied by an institutional classification following Weischenberg, Malik, and Scholl. Overall, NLG is explained within the framework of algorithmic selection and along its technological functionality. The second part of the paper focuses on the economic potential of NLG in journalism as well as indicating its institutionalization on an organizational level. Thirteen semi-structured interviews with representatives of the most relevant service providers detail the current market situation. Following Heuss, the development of the NLG market is classified into phases. In summary, although the market for NLG in journalism is still at an early stage of market expansion, with only a few providers and journalistic products available, NLG is able to perform tasks of professional journalism at a technical level. The analysis therefore sets the basis to analyze upcoming challenges for journalism research at the intersection of technology and big data.",
+        "url": "https://doi.org/10.1080/21670811.2015.1096748"
       },
       {
         "doi": "10.1080/21670811.2015.1093271",
@@ -126,7 +164,7 @@
         ],
         "year": 2015,
         "publication_date": "2015-10-13",
-        "citation_count": 659,
+        "citation_count": 653,
         "topics": [
           "Topic modeling",
           "Journalism",
@@ -146,7 +184,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-07-06",
-        "citation_count": 640,
+        "citation_count": 653,
         "topics": [
           "Echo chambers",
           "Algorithmic curation",
@@ -157,44 +195,6 @@
         "url": "https://doi.org/10.1080/21670811.2017.1338145"
       },
       {
-        "doi": "10.1080/21670811.2019.1625715",
-        "title": "Key Dimensions of Alternative News Media",
-        "authors": [
-          "Kristoffer Holt",
-          "Tine Ustad Figenschou",
-          "Lena Frischlich"
-        ],
-        "year": 2019,
-        "publication_date": "2019-06-13",
-        "citation_count": 638,
-        "topics": [
-          "Alternative media",
-          "News media",
-          "Media systems",
-          "Political polarization"
-        ],
-        "abstract": "This article proposes a definition of alternative news media and suggests routes for further research. It complements and extends previous conceptualizations in research on alternative media and outlines an umbrella definition of this phenomenon aimed to inspire contemporary research and scholarly debate. Previous research has been guided by a “progressive” perspective as a form of resistance against “bourgeois” hegemonic discourse. Such normative evaluations have in turn limited how the phenomenon has been studied empirically, by limiting the scope of research so that important contemporary phenomena fall outside the theoretical map. Conceptualizing alternative news media in the present hybrid and polarized media environment, we first propose a non-normative, multilevel relational definition: Alternative news media position themselves as correctives of the mainstream news media, as expressed in editorial agendas or statements and/or are perceived as such by their audiences or third-parties. This counter-hegemonic alternativeness can emerge on the macro-level of societal function, the meso-level of organizations and/or the micro-level of news content and producers. Second, demonstrating why this umbrella definition is fruitful in the changing media environment characterized by boundary struggles, crisis in legacy news media and mushrooming of alternative news outlets, we highlight research gaps and propose future research.CONCEPT DEFINITION: Alternative News Media",
-        "url": "https://doi.org/10.1080/21670811.2019.1625715"
-      },
-      {
-        "doi": "10.1080/21670811.2015.1096748",
-        "title": "Mapping the field of Algorithmic Journalism",
-        "authors": [
-          "Konstantin Nicholas Dörr"
-        ],
-        "year": 2015,
-        "publication_date": "2015-11-03",
-        "citation_count": 633,
-        "topics": [
-          "Automated journalism",
-          "Natural language generation",
-          "Algorithmic selection",
-          "Journalism"
-        ],
-        "abstract": "With software automatically producing texts in natural language from structured data, the evolution of natural language generation (NLG) is changing traditional news production. The paper first addresses the question whether NLG is able to perform the functions of professional journalism on a technical level. A technological potential analysis therefore uncovers the technological limitations and possibilities of NLG, accompanied by an institutional classification following Weischenberg, Malik, and Scholl. Overall, NLG is explained within the framework of algorithmic selection and along its technological functionality. The second part of the paper focuses on the economic potential of NLG in journalism as well as indicating its institutionalization on an organizational level. Thirteen semi-structured interviews with representatives of the most relevant service providers detail the current market situation. Following Heuss, the development of the NLG market is classified into phases. In summary, although the market for NLG in journalism is still at an early stage of market expansion, with only a few providers and journalistic products available, NLG is able to perform tasks of professional journalism at a technical level. The analysis therefore sets the basis to analyze upcoming challenges for journalism research at the intersection of technology and big data.",
-        "url": "https://doi.org/10.1080/21670811.2015.1096748"
-      },
-      {
         "doi": "10.1080/21670811.2019.1623700",
         "title": "On the Democratic Role of News Recommenders",
         "authors": [
@@ -202,7 +202,7 @@
         ],
         "year": 2019,
         "publication_date": "2019-06-12",
-        "citation_count": 573,
+        "citation_count": 595,
         "topics": [
           "Algorithmic curation",
           "News recommenders",
@@ -221,7 +221,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-02-02",
-        "citation_count": 558,
+        "citation_count": 579,
         "topics": [
           "Media trust",
           "News consumption",
@@ -239,7 +239,7 @@
         ],
         "year": 2019,
         "publication_date": "2019-12-12",
-        "citation_count": 525,
+        "citation_count": 534,
         "topics": [
           "Journalism studies",
           "Emotion in journalism",
@@ -258,7 +258,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-07-16",
-        "citation_count": 503,
+        "citation_count": 526,
         "topics": [
           "Journalism studies",
           "Newsroom practices",
@@ -267,24 +267,6 @@
         ],
         "abstract": "In contemporary journalism, there is a need for better conceptualizing the changing nature of human actors, nonhuman technological actants, and diverse representations of audiences—and the activities of news production, distribution, and interpretation through which actors, actants, and audiences are inter-related. This article explicates each of these elements—the Four A’s—in the context of cross-media news work, a perspective that lends equal emphasis to editorial, business, and technology as key sites for studying the organizational influences shaping journalism. We argue for developing a sociotechnical emphasis for the study of institutional news production: a holistic framework through which to make sense of and conduct research about the full range of actors, actants, and audiences engaged in cross-media news work activities. This emphasis addresses two shortcomings in the journalism studies literature: a relative neglect about (1) the interplay of humans and technology, or manual and computational modes of orientation and operation, and (2) the interplay of editorial, business, and technology in news organizations. This article’s ultimate contribution is a cross-media news work matrix that illustrates the interconnections among the Four A’s and reveals where opportunities remain for empirical study.",
         "url": "https://doi.org/10.1080/21670811.2014.927986"
-      },
-      {
-        "doi": "10.1080/21670811.2012.741316",
-        "title": "TWITTER AS A REPORTING TOOL FOR BREAKING NEWS: Journalists tweeting the 2011 UK riots",
-        "authors": [
-          "Farida Vis"
-        ],
-        "year": 2012,
-        "publication_date": "2012-12-14",
-        "citation_count": 472,
-        "topics": [
-          "Journalism",
-          "Social media",
-          "Twitter",
-          "Breaking news"
-        ],
-        "abstract": "This study focuses on journalists Paul Lewis (The Guardian) and Ravi Somaiya (The New York Times), the most frequently mentioned national and international journalists on Twitter during the 2011 UK summer riots. Both actively tweeted throughout the four-day riot period and this article highlights how they used Twitter as a reporting tool. It discusses a series of Twitter conventions in detail, including the use of links, the taking and sharing of images, the sharing of mainstream media content and the use of hashtags. The article offers an in-depth overview of methods for studying Twitter, reflecting critically on commonly used data collection strategies, offering possible alternatives as well as highlighting the possibilities for combining different methodological approaches. Finally, the article makes a series of suggestions for further research into the use of Twitter by professional journalists.",
-        "url": "https://doi.org/10.1080/21670811.2012.741316"
       },
       {
         "doi": "10.1080/21670811.2019.1577147",
@@ -296,7 +278,7 @@
         ],
         "year": 2019,
         "publication_date": "2019-04-21",
-        "citation_count": 462,
+        "citation_count": 479,
         "topics": [
           "Automated journalism",
           "Human-AI interaction",
@@ -307,6 +289,24 @@
         "url": "https://doi.org/10.1080/21670811.2019.1577147"
       },
       {
+        "doi": "10.1080/21670811.2012.741316",
+        "title": "TWITTER AS A REPORTING TOOL FOR BREAKING NEWS: Journalists tweeting the 2011 UK riots",
+        "authors": [
+          "Farida Vis"
+        ],
+        "year": 2012,
+        "publication_date": "2012-12-14",
+        "citation_count": 471,
+        "topics": [
+          "Journalism",
+          "Social media",
+          "Twitter",
+          "Breaking news"
+        ],
+        "abstract": "This study focuses on journalists Paul Lewis (The Guardian) and Ravi Somaiya (The New York Times), the most frequently mentioned national and international journalists on Twitter during the 2011 UK summer riots. Both actively tweeted throughout the four-day riot period and this article highlights how they used Twitter as a reporting tool. It discusses a series of Twitter conventions in detail, including the use of links, the taking and sharing of images, the sharing of mainstream media content and the use of hashtags. The article offers an in-depth overview of methods for studying Twitter, reflecting critically on commonly used data collection strategies, offering possible alternatives as well as highlighting the possibilities for combining different methodological approaches. Finally, the article makes a series of suggestions for further research into the use of Twitter by professional journalists.",
+        "url": "https://doi.org/10.1080/21670811.2012.741316"
+      },
+      {
         "doi": "10.1080/21670811.2014.937149",
         "title": "Checking, Sharing, Clicking and Linking: Changing patterns of news use between 2004 and 2014",
         "authors": [
@@ -315,7 +315,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-08-01",
-        "citation_count": 458,
+        "citation_count": 467,
         "topics": [
           "News consumption",
           "Mobile media",
@@ -334,7 +334,7 @@
         ],
         "year": 2018,
         "publication_date": "2018-01-12",
-        "citation_count": 449,
+        "citation_count": 466,
         "topics": [
           "Social media",
           "News consumption",
@@ -352,7 +352,7 @@
         ],
         "year": 2012,
         "publication_date": "2012-12-14",
-        "citation_count": 434,
+        "citation_count": 460,
         "topics": [
           "Mobile media",
           "Digital journalism",
@@ -363,24 +363,6 @@
         "url": "https://doi.org/10.1080/21670811.2012.740273"
       },
       {
-        "doi": "10.1080/21670811.2016.1178592",
-        "title": "From Editors to Algorithms: A values-based approach to understanding story selection in the Facebook news feed",
-        "authors": [
-          "Michael Ann DeVito"
-        ],
-        "year": 2016,
-        "publication_date": "2016-05-12",
-        "citation_count": 432,
-        "topics": [
-          "Algorithmic curation",
-          "Social media algorithms",
-          "Facebook",
-          "News values"
-        ],
-        "abstract": "Facebook’s News Feed is an emerging, influential force in our personal information flows, especially where news information is concerned. However, as the News Feed’s story selection mechanism starts to supplant traditional editorial story selection, we have no window into its story curation process that is parallel to our extensive knowledge of the news values that drive traditional editorial curation. The sensitive, trade-secret nature of the News Feed and its constant updates and modifications make a traditional, computer science-based examination of this algorithmic giant difficult, if not impossible. This study takes an alternative approach, using a content analysis of Facebook’s own patents, press releases, and Securities and Exchange Commission filings to identify a core set of algorithmic values that drive story selection on the Facebook News Feed. Informed by the principles of material culture analysis, it ranks these values to create a window into Facebook’s curation process, and compares and contrasts Facebook’s story selection values with traditional news values, examining the possible consequences of one set of values supplanting the other. The study finds a set of nine News Feed values that drive story selection: friend relationships, explicitly expressed user interests, prior user engagement, implicitly expressed user preferences, post age, platform priorities, page relationships, negatively expressed preferences, and content quality. It also finds evidence that friend relationships act as an overall influence on all other story selection values.",
-        "url": "https://doi.org/10.1080/21670811.2016.1178592"
-      },
-      {
         "doi": "10.1080/21670811.2014.976418",
         "title": "Big Data and Journalism: Epistemology, expertise, economics, and ethics",
         "authors": [
@@ -389,7 +371,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-11-27",
-        "citation_count": 427,
+        "citation_count": 448,
         "topics": [
           "Journalism",
           "Digital journalism",
@@ -398,6 +380,24 @@
         ],
         "abstract": "Big data is a social, cultural, and technological phenomenon—a complex amalgamation of digital data abundance, emerging analytic techniques, mythology about data-driven insights, and growing critique about the overall consequences of big-data practices for democracy and society. While media and communication scholars have begun to examine and theorize about big data in the context of media and public life broadly, what are the particular implications for journalism? This article introduces and applies four conceptual lenses—epistemology, expertise, economics, and ethics—to explore both contemporary and potential applications of big data for the professional logic and industrial production of journalism. These distinct yet inter-related conceptual approaches reveal how journalists and news media organizations are seeking to make sense of, act upon, and derive value from big data during a time of exploration in algorithms, computation, and quantification. In all, the developments of big data potentially have great meaning for journalism’s ways of knowing (epistemology) and doing (expertise), as well as its negotiation of value (economics) and values (ethics). Ultimately, this article outlines future directions for journalism studies research in the context of big data.",
         "url": "https://doi.org/10.1080/21670811.2014.976418"
+      },
+      {
+        "doi": "10.1080/21670811.2016.1178592",
+        "title": "From Editors to Algorithms: A values-based approach to understanding story selection in the Facebook news feed",
+        "authors": [
+          "Michael Ann DeVito"
+        ],
+        "year": 2016,
+        "publication_date": "2016-05-12",
+        "citation_count": 443,
+        "topics": [
+          "Algorithmic curation",
+          "Social media algorithms",
+          "Facebook",
+          "News values"
+        ],
+        "abstract": "Facebook’s News Feed is an emerging, influential force in our personal information flows, especially where news information is concerned. However, as the News Feed’s story selection mechanism starts to supplant traditional editorial story selection, we have no window into its story curation process that is parallel to our extensive knowledge of the news values that drive traditional editorial curation. The sensitive, trade-secret nature of the News Feed and its constant updates and modifications make a traditional, computer science-based examination of this algorithmic giant difficult, if not impossible. This study takes an alternative approach, using a content analysis of Facebook’s own patents, press releases, and Securities and Exchange Commission filings to identify a core set of algorithmic values that drive story selection on the Facebook News Feed. Informed by the principles of material culture analysis, it ranks these values to create a window into Facebook’s curation process, and compares and contrasts Facebook’s story selection values with traditional news values, examining the possible consequences of one set of values supplanting the other. The study finds a set of nine News Feed values that drive story selection: friend relationships, explicitly expressed user interests, prior user engagement, implicitly expressed user preferences, post age, platform priorities, page relationships, negatively expressed preferences, and content quality. It also finds evidence that friend relationships act as an overall influence on all other story selection values.",
+        "url": "https://doi.org/10.1080/21670811.2016.1178592"
       },
       {
         "doi": "10.1080/21670811.2019.1623701",
@@ -410,7 +410,7 @@
         ],
         "year": 2019,
         "publication_date": "2019-06-12",
-        "citation_count": 423,
+        "citation_count": 429,
         "topics": [
           "Political participation",
           "Misinformation",
@@ -428,7 +428,7 @@
         ],
         "year": 2013,
         "publication_date": "2013-06-21",
-        "citation_count": 421,
+        "citation_count": 428,
         "topics": [
           "Journalism",
           "Social media",
@@ -449,7 +449,7 @@
         ],
         "year": 2018,
         "publication_date": "2018-10-16",
-        "citation_count": 401,
+        "citation_count": 419,
         "topics": [
           "Algorithmic curation",
           "News consumption",
@@ -467,7 +467,7 @@
         ],
         "year": 2020,
         "publication_date": "2020-09-13",
-        "citation_count": 398,
+        "citation_count": 409,
         "topics": [
           "Online harassment",
           "Journalism",
@@ -485,7 +485,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-07-13",
-        "citation_count": 397,
+        "citation_count": 405,
         "topics": [
           "Gatekeeping theory",
           "Algorithmic curation",
@@ -506,7 +506,7 @@
         ],
         "year": 2016,
         "publication_date": "2016-05-03",
-        "citation_count": 393,
+        "citation_count": 394,
         "topics": [
           "Journalism",
           "Social media use",
@@ -524,7 +524,7 @@
         ],
         "year": 2013,
         "publication_date": "2013-01-15",
-        "citation_count": 367,
+        "citation_count": 393,
         "topics": [
           "Digital journalism",
           "Journalistic practice",
@@ -543,7 +543,7 @@
         ],
         "year": 2014,
         "publication_date": "2014-01-03",
-        "citation_count": 358,
+        "citation_count": 363,
         "topics": [
           "Social media",
           "News consumption",
@@ -564,7 +564,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-02-02",
-        "citation_count": 349,
+        "citation_count": 361,
         "topics": [
           "Clickbait",
           "Digital journalism",
@@ -575,6 +575,25 @@
         "url": "https://doi.org/10.1080/21670811.2017.1279978"
       },
       {
+        "doi": "10.1080/21670811.2016.1167612",
+        "title": "Ethical Challenges of Algorithmic Journalism",
+        "authors": [
+          "Konstantin Nicholas Dörr",
+          "Katharina Hollnbuchner"
+        ],
+        "year": 2016,
+        "publication_date": "2016-04-19",
+        "citation_count": 360,
+        "topics": [
+          "Automated journalism",
+          "Journalism ethics",
+          "Natural language generation",
+          "Journalistic practice"
+        ],
+        "abstract": "With the institutionalization of algorithms as content creators, professional journalism is facing transformation and novel ethical challenges. This article focuses on the concept of Algorithmic Journalism on the basis of natural language generation and provides a framework to identify and discuss ethical issues. The analysis builds on the moral theories of deontology, utilitarianism, virtue ethics, and contractualism, and remaps the ethical discussion for Algorithmic Journalism at the intersection of digital media ethics and cyber ethics. In order to capture the whole range of potential shifts and challenges in journalism ethics, the article combines the ethical multi-layer system of responsibility by Pürer with the classification of journalism by Weischenberg, Malik, and Scholl on an organizational, professional/individual, and social/audience sphere. This analytical framework is then complemented with attributes derived from the technical potential of Algorithmic Journalism. As a result, the analysis uncovers new ethical challenges and shifts of responsibility in news production for journalism practice and journalism research at the levels of objectivity, authority, transparency, and at the level of implicit or explicit values.",
+        "url": "https://doi.org/10.1080/21670811.2016.1167612"
+      },
+      {
         "doi": "10.1080/21670811.2018.1440972",
         "title": "The Audience-Oriented Editor",
         "authors": [
@@ -583,7 +602,7 @@
         ],
         "year": 2018,
         "publication_date": "2018-02-23",
-        "citation_count": 349,
+        "citation_count": 359,
         "topics": [
           "Journalistic roles",
           "Newsroom practices",
@@ -594,23 +613,22 @@
         "url": "https://doi.org/10.1080/21670811.2018.1440972"
       },
       {
-        "doi": "10.1080/21670811.2016.1167612",
-        "title": "Ethical Challenges of Algorithmic Journalism",
+        "doi": "10.1080/21670811.2020.1773888",
+        "title": "The Political Power of Platforms: How Current Attempts to Regulate Misinformation Amplify Opinion Power",
         "authors": [
-          "Konstantin Nicholas Dörr",
-          "Katharina Hollnbuchner"
+          "Natali Helberger"
         ],
-        "year": 2016,
-        "publication_date": "2016-04-19",
-        "citation_count": 348,
+        "year": 2020,
+        "publication_date": "2020-07-02",
+        "citation_count": 358,
         "topics": [
-          "Automated journalism",
-          "Journalism ethics",
-          "Natural language generation",
-          "Journalistic practice"
+          "Platform governance",
+          "Misinformation",
+          "Political communication",
+          "Social media platforms"
         ],
-        "abstract": "With the institutionalization of algorithms as content creators, professional journalism is facing transformation and novel ethical challenges. This article focuses on the concept of Algorithmic Journalism on the basis of natural language generation and provides a framework to identify and discuss ethical issues. The analysis builds on the moral theories of deontology, utilitarianism, virtue ethics, and contractualism, and remaps the ethical discussion for Algorithmic Journalism at the intersection of digital media ethics and cyber ethics. In order to capture the whole range of potential shifts and challenges in journalism ethics, the article combines the ethical multi-layer system of responsibility by Pürer with the classification of journalism by Weischenberg, Malik, and Scholl on an organizational, professional/individual, and social/audience sphere. This analytical framework is then complemented with attributes derived from the technical potential of Algorithmic Journalism. As a result, the analysis uncovers new ethical challenges and shifts of responsibility in news production for journalism practice and journalism research at the levels of objectivity, authority, transparency, and at the level of implicit or explicit values.",
-        "url": "https://doi.org/10.1080/21670811.2016.1167612"
+        "abstract": "This contribution critically reviews the ongoing policy initiatives in Europe to impose greater societal responsibility on social media platforms. I discuss the current regulatory approach of treating social platforms as mere 'intermediaries' of the speech of others and propose a different perspective. Instead of perceiving platforms as intermediaries and facilitators of the speech of others, I view social media platforms as active political actors in their own right, and wielders of considerable opinion power. I will explain how taking the perspective of opinion power throws a very different, and rather alarming light on the recent regulatory initiatives.",
+        "url": "https://doi.org/10.1080/21670811.2020.1773888"
       },
       {
         "doi": "10.1080/21670811.2017.1289819",
@@ -622,7 +640,7 @@
         ],
         "year": 2017,
         "publication_date": "2017-03-01",
-        "citation_count": 345,
+        "citation_count": 355,
         "topics": [
           "Automated journalism",
           "Artificial intelligence in journalism",
@@ -633,24 +651,6 @@
         "url": "https://doi.org/10.1080/21670811.2017.1289819"
       },
       {
-        "doi": "10.1080/21670811.2020.1773888",
-        "title": "The Political Power of Platforms: How Current Attempts to Regulate Misinformation Amplify Opinion Power",
-        "authors": [
-          "Natali Helberger"
-        ],
-        "year": 2020,
-        "publication_date": "2020-07-02",
-        "citation_count": 345,
-        "topics": [
-          "Platform governance",
-          "Misinformation",
-          "Political communication",
-          "Social media platforms"
-        ],
-        "abstract": "This contribution critically reviews the ongoing policy initiatives in Europe to impose greater societal responsibility on social media platforms. I discuss the current regulatory approach of treating social platforms as mere 'intermediaries' of the speech of others and propose a different perspective. Instead of perceiving platforms as intermediaries and facilitators of the speech of others, I view social media platforms as active political actors in their own right, and wielders of considerable opinion power. I will explain how taking the perspective of opinion power throws a very different, and rather alarming light on the recent regulatory initiatives.",
-        "url": "https://doi.org/10.1080/21670811.2020.1773888"
-      },
-      {
         "doi": "10.1080/21670811.2013.776804",
         "title": "THE SOCIAL JOURNALIST: Embracing the social media life or creating a new digital divide?",
         "authors": [
@@ -659,7 +659,7 @@
         ],
         "year": 2013,
         "publication_date": "2013-03-07",
-        "citation_count": 339,
+        "citation_count": 349,
         "topics": [
           "Social media use",
           "Journalism",
@@ -679,7 +679,7 @@
         ],
         "year": 2022,
         "publication_date": "2022-10-20",
-        "citation_count": 323,
+        "citation_count": 339,
         "topics": [
           "Platformization",
           "News production",
@@ -698,7 +698,7 @@
         ],
         "year": 2016,
         "publication_date": "2016-08-05",
-        "citation_count": 320,
+        "citation_count": 332,
         "topics": [
           "Automated journalism",
           "Artificial intelligence in journalism",
@@ -709,24 +709,6 @@
         "url": "https://doi.org/10.1080/21670811.2016.1209083"
       },
       {
-        "doi": "10.1080/21670811.2014.1002513",
-        "title": "Citizen Journalism: A retrospective on what we know, an agenda for what we don’t",
-        "authors": [
-          "Melissa A. Wall"
-        ],
-        "year": 2015,
-        "publication_date": "2015-02-03",
-        "citation_count": 316,
-        "topics": [
-          "User-generated content",
-          "Journalism",
-          "Social media",
-          "Digital activism"
-        ],
-        "abstract": "This article reviews the state of research on citizen journalism over the past decade. The key areas covered include the ways traditional journalism has responded to this phenomenon from its early criticisms and later clumsy embrace of citizen content; the promises and perils of hyper-local citizen journalism; the intersections of social media tools and individual citizen content creators such as those on blogs and Twitter; citizen journalism in the hands of activists; and the conditions for citizen reporting in authoritarian contexts. The article ends with recommendations for future research.",
-        "url": "https://doi.org/10.1080/21670811.2014.1002513"
-      },
-      {
         "doi": "10.1080/21670811.2015.1081822",
         "title": "News Bots: Automating news and information dissemination on Twitter",
         "authors": [
@@ -735,7 +717,7 @@
         ],
         "year": 2015,
         "publication_date": "2015-09-15",
-        "citation_count": 306,
+        "citation_count": 329,
         "topics": [
           "Automated journalism",
           "News bots",
@@ -746,6 +728,24 @@
         "url": "https://doi.org/10.1080/21670811.2015.1081822"
       },
       {
+        "doi": "10.1080/21670811.2014.1002513",
+        "title": "Citizen Journalism: A retrospective on what we know, an agenda for what we don’t",
+        "authors": [
+          "Melissa A. Wall"
+        ],
+        "year": 2015,
+        "publication_date": "2015-02-03",
+        "citation_count": 322,
+        "topics": [
+          "User-generated content",
+          "Journalism",
+          "Social media",
+          "Digital activism"
+        ],
+        "abstract": "This article reviews the state of research on citizen journalism over the past decade. The key areas covered include the ways traditional journalism has responded to this phenomenon from its early criticisms and later clumsy embrace of citizen content; the promises and perils of hyper-local citizen journalism; the intersections of social media tools and individual citizen content creators such as those on blogs and Twitter; citizen journalism in the hands of activists; and the conditions for citizen reporting in authoritarian contexts. The article ends with recommendations for future research.",
+        "url": "https://doi.org/10.1080/21670811.2014.1002513"
+      },
+      {
         "doi": "10.1080/21670811.2015.1096598",
         "title": "Taking Stock of the Toolkit: An overview of relevant automated content analysis approaches and techniques for digital journalism scholars",
         "authors": [
@@ -754,7 +754,7 @@
         ],
         "year": 2015,
         "publication_date": "2015-11-03",
-        "citation_count": 304,
+        "citation_count": 309,
         "topics": [
           "Computational methods",
           "Digital journalism",
@@ -763,6 +763,45 @@
         ],
         "abstract": "When analyzing digital journalism content, journalism scholars are confronted with a number of substantial differences compared to traditional journalistic content. The sheer amount of data and the unique features of digital content call for the application of valuable new techniques. Various other scholarly fields are already applying computational methods to study digital journalism data. Often, their research interests are closely related to those of journalism scholars. Despite the advantages that computational methods have over traditional content analysis methods, they are not commonplace in digital journalism studies. To increase awareness of what computational methods have to offer, we take stock of the toolkit and show the ways in which computational methods can aid journalism studies. Distinguishing between dictionary-based approaches, supervised machine learning, and unsupervised machine learning, we present a systematic inventory of recent applications both inside as well as outside journalism studies. We conclude with suggestions for how the application of new techniques can be encouraged.",
         "url": "https://doi.org/10.1080/21670811.2015.1096598"
+      },
+      {
+        "doi": "10.1080/21670811.2020.1811743",
+        "title": "Online Harassment and Its Implications for the Journalist–Audience Relationship",
+        "authors": [
+          "Seth C. Lewis",
+          "Rodrigo Zamith",
+          "Mark Coddington"
+        ],
+        "year": 2020,
+        "publication_date": "2020-09-11",
+        "citation_count": 306,
+        "topics": [
+          "Online harassment",
+          "Journalism",
+          "Audience perception",
+          "Gender differences"
+        ],
+        "abstract": "Seth C. Lewisa* , Rodrigo Zamithb & Mark Coddingtonc a School of Journalism and Communication, University of Oregon, Eugene, OR, USAb Department of Journalism, University of Massachusetts Amherst, Amherst, MA, USAc Department of Journalism and Mass Communications, Washington and Lee University, Lexington, VA, USACONTACT Seth C. Lewis sclewis@uoregon.eduSupplemental data for this article can be accessed here. AbstractAmid growing threats to journalists around the world, this study examines the nature of online harassment, the types of journalists most likely to experience it, and the most common forms of response to such abuse. Through a representative survey of U.S. journalists, we find that nearly all journalists experience at least some online harassment but that such harassment is generally infrequent overall and especially in its most severe forms. Nevertheless, online harassment against journalists disproportionately affects women (particularly young women) and those who are more personally visible in the news but not necessarily those who work for larger newsrooms. Moreover, it is clear that the more often a journalist is harassed online, the more likely they are to take a dim view of the audience by seeing them as irrational and unlike themselves, and to perceive interaction with them as less valuable. Additionally, as greater targets of the worst forms of abuse, women face a greater burden in deciding if and how to respond to online harassment. Conceptually, this article advances the literature on journalists and audiences by extending the concept of reciprocal journalism, which emphasizes individual-level perceptions that shape the quality of person-to-person exchanges. We explore how the experience of online harassment may complicate the way that journalists think about and act toward their audiences, offering a window into the downsides of encountering audiences online.",
+        "url": "https://doi.org/10.1080/21670811.2020.1811743"
+      },
+      {
+        "doi": "10.1080/21670811.2014.884344",
+        "title": "Data Journalism in Sweden: Introducing new methods and genres of journalism into “old” organizations",
+        "authors": [
+          "Ester Appelgren",
+          "Gunnar Nygren"
+        ],
+        "year": 2014,
+        "publication_date": "2014-02-19",
+        "citation_count": 305,
+        "topics": [
+          "Data journalism",
+          "Journalistic practice",
+          "Newsroom practices",
+          "Digital journalism"
+        ],
+        "abstract": "Data journalism is an evolving form of investigative journalism. In previous research and handbooks published on this topic, this form of journalism has been called computer-assisted reporting and data-driven journalism, as well as precision, computational or database journalism. In Sweden, data journalism is still fairly uncommon. The purpose of this paper is to provide an overview of the development of data journalism at seven Swedish traditional media companies, using action research methods. The content of this paper is based on an online survey of journalists and in-depth interviews with editors at these participating companies. The results indicate that, based on how this field is currently perceived by journalists in the interviews, there is a common definition of data journalism. Furthermore, the survey shows that the attitudes towards data journalism during the process of introducing new methods and genres of journalism into “old” organizations are correlated with the level of perceived experience in data journalism working methods. The main challenges facing the working methods of data journalism today are a shortage of time and the need for training and developing data journalism skills.",
+        "url": "https://doi.org/10.1080/21670811.2014.884344"
       },
       {
         "doi": "10.1080/21670811.2018.1556314",
@@ -782,63 +821,6 @@
         ],
         "abstract": "Following the viral spread of hoax political news in the lead-up to the 2016 US presidential election, it's been reported that at least some of the individuals publishing these stories made substantial sums of money—tens of thousands of US dollars—from their efforts. Whether or not such hoax stories are ultimately revealed to have had a persuasive impact on the electorate, they raise important normative questions about the underlying media infrastructures and industries—ad tech firms, programmatic advertising exchanges, etc.—that apparently created a lucrative incentive structure for \"fake news\" publishers. Legitimate ad-supported news organizations rely on the same infrastructure and industries for their livelihood. Thus, as traditional advertising subsidies for news have begun to collapse in the era of online advertising, it's important to understand how attempts to deal with for-profit hoaxes might simultaneously impact legitimate news organizations. Through 20 interviews with stakeholders in online advertising, this study looks at how the programmatic advertising industry understands “fake news,” how it conceptualizes and grapples with the use of its tools by hoax publishers to generate revenue, and how its approach to the issue may ultimately contribute to reshaping the financial underpinnings of the digital journalism industry that depends on the same economic infrastructure.",
         "url": "https://doi.org/10.1080/21670811.2018.1556314"
-      },
-      {
-        "doi": "10.1080/21670811.2020.1811743",
-        "title": "Online Harassment and Its Implications for the Journalist–Audience Relationship",
-        "authors": [
-          "Seth C. Lewis",
-          "Rodrigo Zamith",
-          "Mark Coddington"
-        ],
-        "year": 2020,
-        "publication_date": "2020-09-11",
-        "citation_count": 299,
-        "topics": [
-          "Online harassment",
-          "Journalism",
-          "Audience perception",
-          "Gender differences"
-        ],
-        "abstract": "Seth C. Lewisa* , Rodrigo Zamithb & Mark Coddingtonc a School of Journalism and Communication, University of Oregon, Eugene, OR, USAb Department of Journalism, University of Massachusetts Amherst, Amherst, MA, USAc Department of Journalism and Mass Communications, Washington and Lee University, Lexington, VA, USACONTACT Seth C. Lewis sclewis@uoregon.eduSupplemental data for this article can be accessed here.AbstractAmid growing threats to journalists around the world, this study examines the nature of online harassment, the types of journalists most likely to experience it, and the most common forms of response to such abuse. Through a representative survey of U.S. journalists, we find that nearly all journalists experience at least some online harassment but that such harassment is generally infrequent overall and especially in its most severe forms. Nevertheless, online harassment against journalists disproportionately affects women (particularly young women) and those who are more personally visible in the news but not necessarily those who work for larger newsrooms. Moreover, it is clear that the more often a journalist is harassed online, the more likely they are to take a dim view of the audience by seeing them as irrational and unlike themselves, and to perceive interaction with them as less valuable. Additionally, as greater targets of the worst forms of abuse, women face a greater burden in deciding if and how to respond to online harassment. Conceptually, this article advances the literature on journalists and audiences by extending the concept of reciprocal journalism, which emphasizes individual-level perceptions that shape the quality of person-to-person exchanges. We explore how the experience of online harassment may complicate the way that journalists think about and act toward their audiences, offering a window into the downsides of encountering audiences online.",
-        "url": "https://doi.org/10.1080/21670811.2020.1811743"
-      },
-      {
-        "doi": "10.1080/21670811.2017.1334567",
-        "title": "Mobile News Consumption: A habit of snacking",
-        "authors": [
-          "Logan Molyneux"
-        ],
-        "year": 2017,
-        "publication_date": "2017-06-16",
-        "citation_count": 290,
-        "topics": [
-          "News consumption",
-          "Mobile media",
-          "Media use",
-          "Smartphone use"
-        ],
-        "abstract": "This study investigates news consumption on mobile devices with the goal of identifying where mobile devices fit into people’s media repertoires and how consumption patterns on them are different from those on other platforms. Results suggest that mobile devices are almost always used along with other platforms for getting news, that news sessions on smartphones are shorter than on other platforms, and mobile news consumption happens more times per day and is spread throughout the day. Implications for the study of news consumption, news producers, and consumers are discussed.",
-        "url": "https://doi.org/10.1080/21670811.2017.1334567"
-      },
-      {
-        "doi": "10.1080/21670811.2014.884344",
-        "title": "Data Journalism in Sweden: Introducing new methods and genres of journalism into “old” organizations",
-        "authors": [
-          "Ester Appelgren",
-          "Gunnar Nygren"
-        ],
-        "year": 2014,
-        "publication_date": "2014-02-19",
-        "citation_count": 288,
-        "topics": [
-          "Data journalism",
-          "Journalistic practice",
-          "Newsroom practices",
-          "Digital journalism"
-        ],
-        "abstract": "Data journalism is an evolving form of investigative journalism. In previous research and handbooks published on this topic, this form of journalism has been called computer-assisted reporting and data-driven journalism, as well as precision, computational or database journalism. In Sweden, data journalism is still fairly uncommon. The purpose of this paper is to provide an overview of the development of data journalism at seven Swedish traditional media companies, using action research methods. The content of this paper is based on an online survey of journalists and in-depth interviews with editors at these participating companies. The results indicate that, based on how this field is currently perceived by journalists in the interviews, there is a common definition of data journalism. Furthermore, the survey shows that the attitudes towards data journalism during the process of introducing new methods and genres of journalism into “old” organizations are correlated with the level of perceived experience in data journalism working methods. The main challenges facing the working methods of data journalism today are a shortage of time and the need for training and developing data journalism skills.",
-        "url": "https://doi.org/10.1080/21670811.2014.884344"
       },
       {
         "doi": "10.1080/21670811.2021.1943481",
@@ -876,7 +858,7 @@
         ],
         "year": 2015,
         "publication_date": "2015-08-28",
-        "citation_count": 275,
+        "citation_count": 280,
         "topics": [
           "Journalism studies",
           "Digital journalism",
@@ -894,7 +876,7 @@
         ],
         "year": 2022,
         "publication_date": "2022-05-18",
-        "citation_count": 267,
+        "citation_count": 279,
         "topics": [
           "Artificial intelligence in journalism",
           "Platform governance",
@@ -905,23 +887,22 @@
         "url": "https://doi.org/10.1080/21670811.2022.2063150"
       },
       {
-        "doi": "10.1080/21670811.2022.2085129",
-        "title": "Robots in the News and Newsrooms: Unpacking Meta-Journalistic Discourse on the Use of Artificial Intelligence in Journalism",
+        "doi": "10.1080/21670811.2019.1630289",
+        "title": "Making Artificial Intelligence Work for Investigative Journalism",
         "authors": [
-          "Rachel Elizabeth Moran",
-          "Sonia Jawaid Shaikh"
+          "Jonathan Stray"
         ],
-        "year": 2022,
-        "publication_date": "2022-06-14",
-        "citation_count": 265,
+        "year": 2019,
+        "publication_date": "2019-07-02",
+        "citation_count": 278,
         "topics": [
+          "Investigative journalism",
           "Artificial intelligence in journalism",
-          "Journalistic practice",
-          "News coverage",
-          "Automated journalism"
+          "Data journalism",
+          "Machine learning"
         ],
-        "abstract": "As journalism has grappled with the potentials and boundaries of AI within the industry, journalists have produced plentiful articles detailing experimentation and potential consequences of AI-driven journalism (see, Peiser, 2019 Peiser, J. 2019, February 5. “The Rise of the Robot Reporter.” The New York Times. https://www.nytimes.com/2019/02/05/business/media/artificial-intelligence-journalism-robots.html [Google Scholar]; GPT-33, 2020 GPT-3. 2020, September 8. “A robot wrote this entire article. Are you scared yet human?” The Guardian. https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3 [Google Scholar]). Accordingly, this article analyzes media coverage (N = 95 articles) of AI in journalism over a 5-year period, starting in 2016 and ending in 2020, to examine prominent themes related to uses, roles, and concerns regarding AI in the newsroom. We sample coverage from 20 US and UK news media outlets representing a diversity of media with regards to media type and partisan leaning. We employ a thematic analysis on the media coverage of AI as it relates specifically to its use and application in journalism. Our exploration uncovers a tension between the industry and profession of journalism in highlighting the hopes and pitfalls of AI. It also allows for a discussion on assessing the place of AI in news making, especially with regard to the economic and contextual complexity in which news stories operate and the normative ideals of journalism in the digital era.",
-        "url": "https://doi.org/10.1080/21670811.2022.2085129"
+        "abstract": "Many have envisioned the use of AI methods to find hidden patterns of public interest in large volumes of data, greatly reducing the cost of investigative journalism. But so far only a few investigative stories have utilized AI methods, in relatively narrow ways. This paper surveys what has been accomplished in investigative reporting using AI techniques, why it has been difficult to apply more advanced methods, and what sorts of investigative journalism problems might be solved by AI in the near term. Journalism problems are often unique to a particular story, which means that training data is not readily available and the cost of complex models cannot be amortized over multiple projects. Much of the data relevant to a story is not publicly accessible but in the hands of governments and private entities, often requiring collection, negotiation, or purchase. Journalistic inference requires very high accuracy, or extensive manual checking, to avoid the risk of libel. The factors that make some set of facts “newsworthy” are deeply sociopolitical and therefore difficult to encode computationally. The biggest near-term potential for AI in investigative journalism lies in data preparation tasks, such as data extraction from diverse documents and probabilistic cross-database record linkage.",
+        "url": "https://doi.org/10.1080/21670811.2019.1630289"
       },
       {
         "doi": "10.1080/21670811.2019.1571932",
@@ -931,7 +912,7 @@
         ],
         "year": 2019,
         "publication_date": "2019-03-16",
-        "citation_count": 256,
+        "citation_count": 272,
         "topics": [
           "Digital journalism",
           "Journalism studies",
@@ -942,25 +923,100 @@
         "url": "https://doi.org/10.1080/21670811.2019.1571932"
       },
       {
-        "doi": "10.1080/21670811.2019.1630289",
-        "title": "Making Artificial Intelligence Work for Investigative Journalism",
+        "doi": "10.1080/21670811.2017.1334567",
+        "title": "Mobile News Consumption: A habit of snacking",
         "authors": [
-          "Jonathan Stray"
+          "Logan Molyneux"
         ],
-        "year": 2019,
-        "publication_date": "2019-07-02",
-        "citation_count": 256,
+        "year": 2017,
+        "publication_date": "2017-06-16",
+        "citation_count": 271,
         "topics": [
-          "Investigative journalism",
-          "Artificial intelligence in journalism",
-          "Data journalism",
-          "Machine learning"
+          "News consumption",
+          "Mobile media",
+          "Media use",
+          "Smartphone use"
         ],
-        "abstract": "Many have envisioned the use of AI methods to find hidden patterns of public interest in large volumes of data, greatly reducing the cost of investigative journalism. But so far only a few investigative stories have utilized AI methods, in relatively narrow ways. This paper surveys what has been accomplished in investigative reporting using AI techniques, why it has been difficult to apply more advanced methods, and what sorts of investigative journalism problems might be solved by AI in the near term. Journalism problems are often unique to a particular story, which means that training data is not readily available and the cost of complex models cannot be amortized over multiple projects. Much of the data relevant to a story is not publicly accessible but in the hands of governments and private entities, often requiring collection, negotiation, or purchase. Journalistic inference requires very high accuracy, or extensive manual checking, to avoid the risk of libel. The factors that make some set of facts “newsworthy” are deeply sociopolitical and therefore difficult to encode computationally. The biggest near-term potential for AI in investigative journalism lies in data preparation tasks, such as data extraction from diverse documents and probabilistic cross-database record linkage.",
-        "url": "https://doi.org/10.1080/21670811.2019.1630289"
+        "abstract": "This study investigates news consumption on mobile devices with the goal of identifying where mobile devices fit into people’s media repertoires and how consumption patterns on them are different from those on other platforms. Results suggest that mobile devices are almost always used along with other platforms for getting news, that news sessions on smartphones are shorter than on other platforms, and mobile news consumption happens more times per day and is spread throughout the day. Implications for the study of news consumption, news producers, and consumers are discussed.",
+        "url": "https://doi.org/10.1080/21670811.2017.1334567"
+      },
+      {
+        "doi": "10.1080/21670811.2022.2085129",
+        "title": "Robots in the News and Newsrooms: Unpacking Meta-Journalistic Discourse on the Use of Artificial Intelligence in Journalism",
+        "authors": [
+          "Rachel Elizabeth Moran",
+          "Sonia Jawaid Shaikh"
+        ],
+        "year": 2022,
+        "publication_date": "2022-06-14",
+        "citation_count": 271,
+        "topics": [
+          "Artificial intelligence in journalism",
+          "Journalistic practice",
+          "News coverage",
+          "Automated journalism"
+        ],
+        "abstract": "As journalism has grappled with the potentials and boundaries of AI within the industry, journalists have produced plentiful articles detailing experimentation and potential consequences of AI-driven journalism (see, Peiser, 2019 Peiser, J. 2019, February 5. “The Rise of the Robot Reporter.” The New York Times. https://www.nytimes.com/2019/02/05/business/media/artificial-intelligence-journalism-robots.html [Google Scholar]; GPT-33, 2020 GPT-3. 2020, September 8. “A robot wrote this entire article. Are you scared yet human?” The Guardian. https://www.theguardian.com/commentisfree/2020/sep/08/robot-wrote-this-article-gpt-3 [Google Scholar]). Accordingly, this article analyzes media coverage (N = 95 articles) of AI in journalism over a 5-year period, starting in 2016 and ending in 2020, to examine prominent themes related to uses, roles, and concerns regarding AI in the newsroom. We sample coverage from 20 US and UK news media outlets representing a diversity of media with regards to media type and partisan leaning. We employ a thematic analysis on the media coverage of AI as it relates specifically to its use and application in journalism. Our exploration uncovers a tension between the industry and profession of journalism in highlighting the hopes and pitfalls of AI. It also allows for a discussion on assessing the place of AI in news making, especially with regard to the economic and contextual complexity in which news stories operate and the normative ideals of journalism in the digital era.",
+        "url": "https://doi.org/10.1080/21670811.2022.2085129"
       }
     ],
     "latest": [
+      {
+        "doi": "10.1080/21670811.2026.2768479",
+        "title": "Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice",
+        "authors": [
+          "Jonas Nyabor",
+          "Brian Ekdale"
+        ],
+        "year": 2026,
+        "publication_date": "2026-11-29",
+        "citation_count": 0,
+        "topics": [
+          "Journalistic practice",
+          "Digital journalism",
+          "Investigative journalism",
+          "Epistemic injustice"
+        ],
+        "abstract": "Although more and more journalists are engaging in open-source investigation (OSINV) globally, its institutionalization remains uneven and contingent. While most OSINV scholarship focuses on Global North contexts and experiences, this study examines the institutionalization of OSINV in West Africa. Drawing on interviews with journalists in Nigeria, Ghana and Liberia, this study finds that the adoption of OSINV is not only shaped by significant structural and infrastructural constraints but also by OSINV tools that rarely reflect their investigative needs, producing forms of epistemic injustice. Journalists in response engage in collaboration, improvisation and hybridisation practices to adapt OSINV to fit their local contexts. We argue that in such disadvantaged contexts, journalists face an investigative double bind where the very tools designed to support journalistic work simultaneously contribute to the journalists’ marginalisation and complicate the institutionalization process itself.",
+        "url": "https://doi.org/10.1080/21670811.2026.2768479"
+      },
+      {
+        "doi": "10.1080/21670811.2026.2767815",
+        "title": "The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities",
+        "authors": [
+          "Téwodros W. Workneh",
+          "Harrison J. LeJeune"
+        ],
+        "year": 2026,
+        "publication_date": "2026-11-27",
+        "citation_count": 0,
+        "topics": [
+          "Fact-checking",
+          "Misinformation",
+          "Political polarization",
+          "Digital platforms"
+        ],
+        "abstract": "This study examines the material and political conditions of Ethiopia’s nascent fact-checking ecosystem during a critical period of political transition and armed conflict. Drawing from the critical political economy of communication (CPEC), networked gatekeeping theory (NGT), and scholarship on epistemic governance, we investigate how verification practitioners navigate a doubly challenged environment defined by authoritarian legacies and ethnic polarization. Through a qualitative multiple-case study of three prominent organizations and in-depth interviews with practitioners, we identify three critical dynamics. First, findings reveal how the donor-driven “NGO model” dictates operational realities, creating a “project economy” and a severe linguistic divide that prioritizes legibility to Western funders over local accessibility. Second, the study documents “state mimicry,” demonstrating how the government co-opts the aesthetics of verification to construct a closed epistemic loop and act as a rival gatekeeper. Third, we foreground a “sociotechnical void” wherein, lacking automated bias-mitigation infrastructures, practitioners face the exhausting manual labor of trust calibration while battling the algorithmic visibility trap of global platforms. Our findings challenge Western-centric assumptions of the “civic” fact-checking model, demonstrating that in polarized conflict zones, verification ceases to be a neutral technocratic practice and becomes a high-stakes political act where neutrality itself is weaponized.",
+        "url": "https://doi.org/10.1080/21670811.2026.2767815"
+      },
+      {
+        "doi": "10.1080/21670811.2026.2767016",
+        "title": "“Responsible AI,” Integrity, and the Foundations of Journalistic Trust",
+        "authors": [
+          "Gregory Gondwe"
+        ],
+        "year": 2026,
+        "publication_date": "2026-11-27",
+        "citation_count": 0,
+        "topics": [
+          "Artificial intelligence in journalism",
+          "Journalistic practice",
+          "Media trust",
+          "Professional norms"
+        ],
+        "abstract": "Digital media scholarship has thoroughly documented platform-related harms, including misinformation, bias, and opaque algorithmic governance. However, these approaches do not fully explain why AI-mediated systems that appear functional and compliant can still be considered untrustworthy. This study addresses this gap by developing an expanded understanding of integrity as a sociotechnical condition defined by the alignment of correctness, completeness, reconstructability, and contextual appropriateness across AI-mediated processes. Drawing on comparative case analysis, interviews with 36 media professionals in Tanzania and Zambia, and vignette-based evaluations, the study proposes a four-dimensional framework encompassing input, processing, storage, and contextual integrity. The findings show that journalists identify failures across all four dimensions but perceive contextual and storage failures as particularly damaging to trust because they undermine professional judgment, limit accountability, and make it difficult to reconstruct and justify editorial decisions. These findings suggest that technical functionality and compliance alone are insufficient to establish trust in AI-mediated media systems. The study contributes a framework for examining how integrity failures emerge across AI processes and how they shape journalistic trust, institutional legitimacy, and responsibility.",
+        "url": "https://doi.org/10.1080/21670811.2026.2767016"
+      },
       {
         "doi": "10.1080/21670811.2026.2752405",
         "title": "AI for Democracy? How Public Service Media Around the World Use Artificial Intelligence to Produce Journalism",
@@ -978,8 +1034,7 @@
           "Democratic discourse"
         ],
         "abstract": "We examine how public service media (PSM) around the world use AI to assist journalism production. Using surveys, organizational documents, and interviews with senior managers from PSMs in Africa, Asia, Europe, Oceania, and the Caribbean, we map which AI tools PSMs use, how they use them, and how they navigate the relationship between efficiency, PSM values, and their broader democratic purpose. We analyze participating PSMs’ use of AI in transcription, image generation/editing, and content customization for online and social media. Other uses, including translation, synthetic voices, and Retrieval-Augmented Generation, AI “presenters,” and facial recognition, are also discussed. We argue that participants’ uses of AI, and the tools they deploy, are not particularly distinctive: a key driver is also time and cost savings. However, we argue that the use of AI by these PSMs does involve uniquely complex challenges relating to marked tensions between efficiency objectives and PSM values, between PSM values themselves, and between PSMs’ efforts to fulfil their statutory obligations to audiences and their broader democratic mission. This study provides the first broadly-based international study on PSMs’ use of AI, highlighting the difficulties they face in safeguarding democratic journalistic values despite rising costs and budget cuts.",
-        "url": "https://doi.org/10.1080/21670811.2026.2752405",
-        "trend_score": 0.313
+        "url": "https://doi.org/10.1080/21670811.2026.2752405"
       },
       {
         "doi": "10.1080/21670811.2026.2756296",
@@ -1236,7 +1291,7 @@
         ],
         "abstract": "News categorizations are embedded in daily media routines. While research often relies on professional and academic definitions, users may have different understandings of what constitutes “news.” This is especially true within hybrid media environments, where boundaries between news and other media genres are increasingly blurred. This study examines how users characterize news in such environments, drawing on eight chat-based focus groups and 162 in-depth interviews with media users in Brazil, India, the UK, and the US. We identify two public definitions of news – a core and an expanded one – structured around three key criteria of news-ness: content, format, and relevance. The core definition aligns with traditional media, emphasizing consequential topics conveyed through journalistic formats with current, national, and global relevance. Conversely, within digital media contexts, these criteria broaden to include a wider range of topics and formats, with greater emphasis on personal relevance. Taken together, the findings illuminate how users across the Global North and South experience, define, and categorize news, offering a rich understanding of user expectations and boundary work within the current media ecology.",
         "url": "https://doi.org/10.1080/21670811.2026.2729391",
-        "trend_score": 1.749
+        "trend_score": 1.7
       },
       {
         "doi": "10.1080/21670811.2026.2733607",
@@ -1581,7 +1636,7 @@
         ],
         "year": 2026,
         "publication_date": "2026-08-09",
-        "citation_count": 1,
+        "citation_count": 2,
         "topics": [
           "Disinformation",
           "Deepfakes",
@@ -1612,8 +1667,7 @@
           "Trust"
         ],
         "abstract": "This study evaluates the role of disclosure transparency in rebuilding trust in journalism amid the increasing integration of generative AI (GenAI) tools in news production. While AI technologies enhance journalistic workflows by automating and augmenting content creation, they also introduce opacity in professional decisions, complicating traditional disclosure transparency norms and its practices. The paper maps citizens’ perceptions regarding disclosure transparency of AI use in journalism, addressing two key themes: (1) the practical information needs of news consumers about AI-generated content and (2) the specific rationales when exposed to (disclosures of) AI-generated news content. Through qualitative focus groups (N = 21), the exploratory research reveals a strong demand for clear, visible, and detailed disclosures about AI-generated content. Participants emphasized the necessity of including general source references akin to traditional authorship attributions, explicitly stating AI involvement - for example, a label such as ‘generated by AI’ alongside author and publication details. Visual indicators like logos or watermarks in contrasting colors were preferred to ensure AI disclosures are noticeable and not easily overlooked. This study contributes to developing more granular audience-centered, practical guidelines for AI transparency in journalism that goes beyond the mere ‘label’, emphasizing that effective disclosure transparency requires more than simply ‘informing’ audiences.",
-        "url": "https://doi.org/10.1080/21670811.2026.2700592",
-        "trend_score": 0.308
+        "url": "https://doi.org/10.1080/21670811.2026.2700592"
       },
       {
         "doi": "10.1080/21670811.2026.2709228",
@@ -1684,7 +1738,7 @@
         ],
         "year": 2026,
         "publication_date": "2026-07-24",
-        "citation_count": 3,
+        "citation_count": 7,
         "topics": [
           "Generative AI",
           "Artificial intelligence in journalism",
@@ -1692,7 +1746,8 @@
           "Journalism"
         ],
         "abstract": "News organisations are experimenting with how to best integrate generative AI into their journalistic workflows. This raises questions about how AI use should be disclosed and how such disclosures affect readers. Prior research shows predominantly negative effects on perceived trustworthiness and credibility, but says little about how AI disclosures for different use cases compare to each other. In this study, we report the results of a conjoint experiment (N = 683) on the effects of task-specific AI disclosures on the perceived trustworthiness of news. While the magnitude of effects varies, we consistently find negative effects across all task-specific AI disclosures. However, moderation and cluster analyses suggest that these effects are not universal, but depend on individual-level characteristics that co-determine AI disclosure effects. By (1) highlighting important individual-level moderators such as respondents’ political position and their knowledge of journalistic AI, and (2) describing five distinctive preference profiles and their predictors, our results inform future research and help practitioners cater AI disclosures to particular groups of readers. To this end, we also situate our work within broader debates about what meaningful transparency should look like.",
-        "url": "https://doi.org/10.1080/21670811.2026.2703599"
+        "url": "https://doi.org/10.1080/21670811.2026.2703599",
+        "trend_score": 0.684
       },
       {
         "doi": "10.1080/21670811.2026.2704003",
@@ -1724,7 +1779,7 @@
         ],
         "year": 2026,
         "publication_date": "2026-07-23",
-        "citation_count": 0,
+        "citation_count": 1,
         "topics": [
           "News diversity",
           "Digital platforms",
@@ -1887,64 +1942,6 @@
         ],
         "abstract": "Audience analytics have become ubiquitous in contemporary newsrooms, yet metrics alone may offer a limited understanding of engagement. In response to calls to complement metrics with alternative methods, this study develops an innovative native experience sampling method (NESM) that simultaneously assesses the behavioral, emotional, and evaluative dimensions of engagement. Using pop-up questionnaires on the websites of Dutch and Belgian news brands NRC, Noordhollands Dagblad, and De Standaard (N = 1,241), we measured readers' emotional responses and perceptions of worthwhileness as they read an article. Our findings argue that for an article to be considered “Time Well Spent,” it must not only be consumed but also felt and valued: it should move readers (provoke an emotional response, whether positive or negative) and be purposeful and rewarding, addressing a distinct user need.",
         "url": "https://doi.org/10.1080/21670811.2026.2700586"
-      },
-      {
-        "doi": "10.1080/21670811.2026.2700591",
-        "title": "Technology Arbitrage: Strategies for Visualization Production of China’s Data Journalism in Different Types of Media",
-        "authors": [
-          "Yin Qi",
-          "Shibo Wu",
-          "Shiyu Zheng"
-        ],
-        "year": 2026,
-        "publication_date": "2026-07-09",
-        "citation_count": 2,
-        "topics": [
-          "Data journalism",
-          "Visualization",
-          "Journalism",
-          "Digital journalism"
-        ],
-        "abstract": "This article delves into the strategies of different types of media (e.g., leading state-owned media, local state-owned media, private media), visualization production of data journalism in China, based on their different dual legitimacy (identity legitimacy and regulative legitimacy) in the pictorial turn and digital era. Inspired by new institutional organizational theory and resource dependence theory, qualitative interviews were conducted with 24 Chinese data news practitioners. The findings reveal that different types of media have adopted strategies of proactive innovation, passive catering, and commercial barter in data visualization production, showing a characteristic of technology arbitrage. The data visualization has been used as an innovative technology tool aimed at acquiring governmental and/or economic resources in the unique “asymmetric-controlled” institutional environment of China’s journalism. In the process of technology arbitrage, the visualization production of data journalism has demonstrated a practical orientation of selective depoliticization, and dual legitimacy has also been utilized and manipulated by these media. The findings shed light on the intricate interest relationship between the government and media, and enhance our understanding of the dynamics of visualization and provide empirical evidence for the intricate ecology of China’s data journalism.",
-        "url": "https://doi.org/10.1080/21670811.2026.2700591"
-      },
-      {
-        "doi": "10.1080/21670811.2026.2700587",
-        "title": "“Shamed,” “Embarrassed,” and “Skeptical”: How Inadvertently Sharing Fake News Influences Users’ Perceptions of the Information Environment and Social Media Use",
-        "authors": [
-          "Huong Ha",
-          "Hong Tien Vu"
-        ],
-        "year": 2026,
-        "publication_date": "2026-07-08",
-        "citation_count": 1,
-        "topics": [
-          "Fake news",
-          "Misinformation",
-          "Social media use",
-          "Qualitative interviews"
-        ],
-        "abstract": "Although research has focused on the sharing of fake news behaviors by social media users, little attention has been paid to the aftermath when users realize they have shared falsehoods. This study adopts the concept of self-reconciliation in nursing science to shed light on the effects of sharing fake news on individuals’ perceptions of the information environment and social media behaviors. Our analysis of 21 in-depth interviews with frequent social media users reveals that, after their incidents of sharing fake news, they eventually came to believe that accidentally sharing misinformation may happen more often than they had previously thought. The self-reconciliation journey was different for each of them. Across the board, sharing fake news hurts users’ self-esteem, leaves a trail of concerns, embarrassment, shame, and guilt, and subsequently shapes their perceptions of the information environment as well as their social media behaviors.",
-        "url": "https://doi.org/10.1080/21670811.2026.2700587"
-      },
-      {
-        "doi": "10.1080/21670811.2026.2700589",
-        "title": "Repressor on Leashes: Hybridized Practice of Pro-Regime Media in Hong Kong",
-        "authors": [
-          "Alex Zhi-Xiong Koo",
-          "Cheryl S. Y. Shea"
-        ],
-        "year": 2026,
-        "publication_date": "2026-07-08",
-        "citation_count": 0,
-        "topics": [
-          "Hybrid regime journalism",
-          "Pro-regime media",
-          "Media systems",
-          "Journalistic practice"
-        ],
-        "abstract": "Research on hybrid regime journalism has long revolved around how liberal media resist control. Yet this struggle captures only part of their journalism, as pro-regime media often wield greater influence than liberal ones in hybrid regimes. This paper uses Hong Kong as a case to examine how pro-regime media operate in a hybrid regime. While non-democratic, Hong Kong is freer than the rest of China, and its society and media remain largely influenced by liberal norms. Consequently, pro-regime outlets must fulfill their political mandate within a society that does not necessarily view heavy-handed pro-regime practices favorably. Therefore, how do they strategically calibrate their practices to meet social expectations? Against a relatively liberal backdrop, how do their journalists justify their work? Drawing on news coverage and in-depth interviews with their journalists, we find that pro-regime media have cultivated hybridized practices to preserve credibility, such as regularly criticizing local government officials, refraining from referencing the Communist Party, and avoiding a personality cult. They also strategically invoke ideals of free speech to legitimate their opinionated reportage. Meanwhile, some journalists find that their pro-regime affiliation paradoxically affords them a safer platform for criticism. Theoretical implications of these findings are discussed.",
-        "url": "https://doi.org/10.1080/21670811.2026.2700589"
       }
     ],
     "trending": [
@@ -1958,7 +1955,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-01-08",
-        "citation_count": 96,
+        "citation_count": 98,
         "topics": [
           "Artificial intelligence in journalism",
           "News organizations",
@@ -1967,7 +1964,7 @@
         ],
         "abstract": "A growing number of news organisations have set up guidelines to govern how they use artificial intelligence (AI). This article analyses a set of 52 guidelines, mainly from Western Europe and North America, from publishers in Belgium, Brazil, Canada, Finland, Germany, India, the Netherlands, Norway, Sweden, Switzerland, the United Kingdom, and the United States. Looking at both formal and thematic characteristics, we provide insights into how publishers address expectations and concerns around AI in the news. Drawing from neo-institutional theory and institutional isomorphism, we argue that the policies show signs of homogeneity, likely explained by isomorphic dynamics arising as a response to the uncertainty created by the rise of generative AI after the release of ChatGPT in November 2022. Our study shows that publishers have already begun to converge in their guidelines on key points such as transparency and human supervision when dealing with AI-generated content. However, we argue that national and organisational idiosyncrasies continue to matter in shaping publishers’ practices. We conclude by pointing out blind spots around technological dependency, sustainable AI, and inequalities in AI guidelines and providing directions for further research.",
         "url": "https://doi.org/10.1080/21670811.2024.2431519",
-        "trend_score": 3.372
+        "trend_score": 3.415
       },
       {
         "doi": "10.1080/21670811.2025.2505982",
@@ -1987,7 +1984,7 @@
         ],
         "abstract": "In the wake of the frenetic evolutions in (generative) AI, this study evaluates how these emerging technologies could be deployed and implemented in a responsible way at a national news company in Denmark (Berlingske Media). By conducting expert interviews with 14 news workers from various departments across the four media titles at Berlingske Media, the study explores their perceptions regarding the use of (generative) AI tools, with a particular focus on two core internal dynamics of institutional theory: (1) Journalistic Autonomy and (2) Ethical Considerations. The findings reveal that perceptions of AI-tool usage are closely linked to the educational background of the news workers, interviewees that self-identify as “technologists” or “data scientists” hold more realistic views, whereas self-identified “editors” or “journalist” tend to attribute too much power and capacity to AI. These perceptions are also closely linked to the current uses of AI: Some participants express optimistic views, seeing AI as a valuable tool that enhances journalistic practices and efficiency. Others hold more skeptical views, emphasizing concerns about the potential impact on journalistic autonomy, such as algorithmic biases and the loss of editorial control.",
         "url": "https://doi.org/10.1080/21670811.2025.2505982",
-        "trend_score": 2.476
+        "trend_score": 2.453
       },
       {
         "doi": "10.1080/21670811.2024.2435579",
@@ -2001,7 +1998,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-01-12",
-        "citation_count": 52,
+        "citation_count": 54,
         "topics": [
           "Artificial intelligence in journalism",
           "Generative AI",
@@ -2010,7 +2007,7 @@
         ],
         "abstract": "With the growing proliferation of generative AI, discussions about the societal implications of AI, including opportunities and risks, have intensified. Ultimately, the success of initiatives to integrate (generative) AI into news production and dissemination will depend on the concerns, trust, and willingness of citizens to accept new AI-driven solutions. This study explores attitudes toward the use of AI in journalism, perceptions of generative AI, and how these factors influence trust in and credibility of information. Using a survey on a representative sample of the Dutch population (N = 1478), we analyze perceived benefits and concerns about AI and explore individual acts of resistance against the application of AI in journalism (e.g., unwillingness to pay for news that AI produces). With this study, we extend previous research on attitudes towards AI by also considering general attitudes towards generative AI, individuals’ risk perceptions towards generative AI, and policy support regarding regulating AI. More importantly, this study also investigates individual follow-up actions in the form of acts of resistance against the use of AI in journalism. The findings of this paper are particularly significant due to the rapid growth of generative AI, its integration into the news cycle, and international policy developments.",
         "url": "https://doi.org/10.1080/21670811.2024.2435579",
-        "trend_score": 1.835
+        "trend_score": 1.89
       },
       {
         "doi": "10.1080/21670811.2025.2510967",
@@ -2022,7 +2019,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-06-09",
-        "citation_count": 42,
+        "citation_count": 43,
         "topics": [
           "Generative AI",
           "Journalistic practice",
@@ -2031,7 +2028,7 @@
         ],
         "abstract": "Journalists have long been concerned about the boundaries of their craft, wary that their work might be replicated by actors who do not adhere to the profession’s normative values. Early artificial intelligence (AI) technologies seemed unlikely to meet journalism’s standards of precision and judgment, but the launch of ChatGPT in late 2022 signaled a shift toward generative AI, which directly challenges journalism’s central knowledge-creation practices—particularly writing. Employing journalistic authority as a conceptual framework, this study examines how journalists interpret and respond to this epistemic crisis through a two-stage qualitative analysis: (1) a thematic examination of metajournalistic discourse (n = 94 articles) surrounding ChatGPT and related generative chatbots, and (2) in-depth interviews with practicing journalists (n = 21) about their evaluation, adoption, and integration of generative AI into newsroom workflows. Ultimately, we argue that epistemic crises such as this may also be conceptualized as epistemic opportunities, offering journalists a chance to reinforce their professional boundaries and distinguish their craft from that of more peripheral actors.",
         "url": "https://doi.org/10.1080/21670811.2025.2510967",
-        "trend_score": 1.789
+        "trend_score": 1.814
       },
       {
         "doi": "10.1080/21670811.2026.2729391",
@@ -2056,7 +2053,7 @@
         ],
         "abstract": "News categorizations are embedded in daily media routines. While research often relies on professional and academic definitions, users may have different understandings of what constitutes “news.” This is especially true within hybrid media environments, where boundaries between news and other media genres are increasingly blurred. This study examines how users characterize news in such environments, drawing on eight chat-based focus groups and 162 in-depth interviews with media users in Brazil, India, the UK, and the US. We identify two public definitions of news – a core and an expanded one – structured around three key criteria of news-ness: content, format, and relevance. The core definition aligns with traditional media, emphasizing consequential topics conveyed through journalistic formats with current, national, and global relevance. Conversely, within digital media contexts, these criteria broaden to include a wider range of topics and formats, with greater emphasis on personal relevance. Taken together, the findings illuminate how users across the Global North and South experience, define, and categorize news, offering a rich understanding of user expectations and boundary work within the current media ecology.",
         "url": "https://doi.org/10.1080/21670811.2026.2729391",
-        "trend_score": 1.749
+        "trend_score": 1.7
       },
       {
         "doi": "10.1080/21670811.2026.2640421",
@@ -2068,7 +2065,7 @@
         ],
         "year": 2026,
         "publication_date": "2026-03-05",
-        "citation_count": 24,
+        "citation_count": 25,
         "topics": [
           "Artificial intelligence in journalism",
           "Generative AI",
@@ -2077,7 +2074,7 @@
         ],
         "abstract": "Journalists are recognized as key producers and disseminators of knowledge, and the importance of their epistemic authority is well established. This study examines how journalists are enacting LLM-based generative AI (GenAI) tools in their epistemic work to maintain and enhance their authority as credible knowledge producers. Conceptualizing GenAI as a journalistic prosthesis—a technological extension of the journalist’s body and mind—the study pursues two interrelated objectives: First, to explore journalists’ perceptions of the risks and opportunities GenAI presents for their epistemic authority. Second, to investigate how these perceptions shape the integration of GenAI tools into everyday journalistic practices. The research focuses on a leading Israeli news organization, an early adopter of GenAI technologies, and draws on a combination of participant observation and semi-structured interviews. The analysis presents a framework that maps journalists’ enactments with GenAI across two dimensions: “administration” and “nature of input.” We examine the strategies and efforts journalists employ to preserve their epistemic authority and show that, through human–machine co-creation, they work to safeguard—and even strengthen—that authority by using GenAI tools in ways that maximize opportunities while minimizing associated risks.",
         "url": "https://doi.org/10.1080/21670811.2026.2640421",
-        "trend_score": 1.639
+        "trend_score": 1.681
       },
       {
         "doi": "10.1080/21670811.2025.2462558",
@@ -2088,7 +2085,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-02-11",
-        "citation_count": 43,
+        "citation_count": 45,
         "topics": [
           "Visual communication",
           "Social media platforms",
@@ -2097,7 +2094,7 @@
         ],
         "abstract": "News media organisations have turned to social media platforms to engage with younger audiences who mainly consume news through these channels. This article focuses on news production on Instagram and explores visuality as a necessity and an affordance in producing journalistic content to the platform. Our data comprises of thematic interviews with social media professionals as well as Instagram Posts and video Reels from news media accounts from Finland. Through qualitative content analysis we have recognised three thematic categories that are connected to visuality guiding the professional decision making: 1) adaptation (strategic adaptation to the platform), 2) condensing (simplifying and shortening the news content) and 3) attention gaining (a strong selectivity targeting specific audiences). Finally, the identification of image-dominated news suggests that visual social media news stories possess characteristics of a new journalistic genre.",
         "url": "https://doi.org/10.1080/21670811.2025.2462558",
-        "trend_score": 1.572
+        "trend_score": 1.631
       },
       {
         "doi": "10.1080/21670811.2025.2464062",
@@ -2108,7 +2105,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-02-16",
-        "citation_count": 42,
+        "citation_count": 44,
         "topics": [
           "Infotainment",
           "Social media",
@@ -2117,7 +2114,7 @@
         ],
         "abstract": "News companies increasingly produce genuine content for social media platforms such as Instagram and TikTok. Unlike content posted on Facebook or X, these news stories are often stand-alone news products adapted to the platforms’ logic and aesthetics. Since Instagram and TikTok are primarily known as entertainment platforms, this raises concerns about the informativeness of such news content. With this study, we therefore explore to what extent news stories on Instagram and TikTok provide relevant information about current affairs, and to what extent this information is combined with entertaining elements. To do so, we collected Instagram stories (N = 1946) and TikTok videos (N = 677) of the six largest Swiss news outlets for a full week each month during a year (February 2022 to January 2023). We compare the prevalence of hard and soft news topics, the degree of information and entertaining elements, and the co-occurrence of information and entertainment (infotainment) between tabloid and quality news outlets, as well as between the two investigated platforms.",
         "url": "https://doi.org/10.1080/21670811.2025.2464062",
-        "trend_score": 1.545
+        "trend_score": 1.605
       },
       {
         "doi": "10.1080/21670811.2025.2505566",
@@ -2129,7 +2126,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-05-22",
-        "citation_count": 35,
+        "citation_count": 38,
         "topics": [
           "Clickbait",
           "Social media",
@@ -2138,7 +2135,7 @@
         ],
         "abstract": "Despite the widespread use of clickbait news headlines, the concept and function of clickbait remain underdeveloped. This study examined clickbait headlines on social media, focusing on which types of news organizations tend to use this content strategy and whether these strategies effectively drive audience engagement. In this article, rather than treating clickbait as a single, uniform category, we distinguish between information bait and rage bait. Our findings show that digital-born media and conservative media were more likely to use rage bait, while no significant difference was observed in their use of information bait. In addition, rage bait headlines were linked to higher levels of audience engagement, while information bait was associated with lower engagement. These findings highlight the importance of differentiating emotion-driven bait from information-driven bait, as they exhibit different characteristics and message effects. The mechanism of underlying emotion-triggered audience responses is further discussed.",
         "url": "https://doi.org/10.1080/21670811.2025.2505566",
-        "trend_score": 1.454
+        "trend_score": 1.564
       },
       {
         "doi": "10.1080/21670811.2025.2502851",
@@ -2157,7 +2154,47 @@
         ],
         "abstract": "This study explores how Chinese journalists perceive, use, and report on artificial intelligence (AI) amid the global discourse of AI hype. Drawing on qualitative analysis of 18 in-depth interviews with journalists from a range of Chinese news organisations, this research examines (1) journalists’ algorithmic imaginaries and their role in shaping AI narratives, (2) perceptions of AI hype and strategies for responsible reporting, and (3) the journalistic roles reflected. The findings show that journalists predominantly frame AI as a pragmatic tool for enhancing newsroom efficiency, while also acknowledging its broader societal significance. Although aware of speculative discourses, they reject the label of “media hype,” portraying their coverage as balanced, event-driven, and aligned with public interest. Situated within China’s distinctive political and media environment, this study highlights the complexities of journalistic practice in the algorithmic age and calls for a contextualised theorisation of media hype and AI’s discursive construction in non-Western settings.",
         "url": "https://doi.org/10.1080/21670811.2025.2502851",
-        "trend_score": 1.345
+        "trend_score": 1.333
+      },
+      {
+        "doi": "10.1080/21670811.2025.2570497",
+        "title": "Platform Retraction? Discourses of Entanglement and Disentanglement in News Media’s Platform Engagement",
+        "authors": [
+          "Ragnhild Kr. Olsen",
+          "Helle Sjøvaag"
+        ],
+        "year": 2025,
+        "publication_date": "2025-10-10",
+        "citation_count": 25,
+        "topics": [
+          "Platform affordances",
+          "Public service media",
+          "Social media platforms",
+          "News organizations"
+        ],
+        "abstract": "Amid concerns about legacy news media’s dependency on third-party platforms, recent research calls for a more nuanced understanding of the platform–publisher relationship. This study explores how news organizations can strategically counter platform power, including retracting from platforms to regain control over audiences, data, and revenues. Using a discursive institutionalism lens, we examine how public service media (PSM) and commercial news media in Norway have articulated and implemented social media platform strategies. Based on discourse analysis of annual reports and interviews with 20 media professionals from public service, commercial media, and industry associations, we propose a novel framework for understanding platform (dis)entanglement. The framework reveals isomorphic patterns—both between platforms and legacy media, and between public service and commercial media. Drawing on the concept of reverse isomorphism, the study shows how PSM organization NRK can absorb platform disengagement risks, unlike commercial outlets facing prohibitive costs. The commercial actors find themselves in a double bind, experiencing isomorphism in two distinct ways: first, in relation to platforms, which they cannot abandon due to their business models; and second, in relation to PSM, which they perceive as upholding journalistic values they aspire to but are unable to replicate.",
+        "url": "https://doi.org/10.1080/21670811.2025.2570497",
+        "trend_score": 1.271
+      },
+      {
+        "doi": "10.1080/21670811.2025.2475179",
+        "title": "Coping with Precarity: Journalists’ Strategies to Find Ease in a Professionally Vulnerable Situation",
+        "authors": [
+          "Nina Springer",
+          "Jana Rick"
+        ],
+        "year": 2025,
+        "publication_date": "2025-03-11",
+        "citation_count": 33,
+        "topics": [
+          "Journalistic practice",
+          "Professional identity",
+          "Well-being",
+          "Journalism"
+        ],
+        "abstract": "In their day-to-day work, journalists have to compensate for economic system failures, which means that many of them work under precarious conditions. Worrying about the job and morally challenging working conditions create stress that journalists must cope with to continue working as journalists. Based on transactional stress and coping theory and contextualized by the concepts of moral stress and resilience, we explored—together with 27 professional journalists who classify themselves as precariously employed—how these working conditions affect them, their work routines, and their products. We uncover the factors that constitute work-related (moral) stress, how journalists manage this stress through problem- and emotion-focused coping strategies, and which factors contribute to their professional resilience, while also discussing the ideological baggage of this term. This article aims to provide both journalism education and professional journalists with strategies to improve precarious situations in a functional way.",
+        "url": "https://doi.org/10.1080/21670811.2025.2475179",
+        "trend_score": 1.238
       },
       {
         "doi": "10.1080/21670811.2026.2669525",
@@ -2179,47 +2216,7 @@
         ],
         "abstract": "Pink slime journalism refers to organizations masquerading as local news, often serving special interests. Past research and reporting have illuminated pink slime journalism production (e.g., identifying outlets and documenting practices) but have not systematically analyzed consumption. We combine web browsing behavior of a national sample of American adults during the 2020 election (N = 1,238; 21 M website visits) with a database of pink slime outlets (1,627 outlets, 132,237 distinct articles) to illuminate the who, what, when, where, and why of pink slime consumption. Our analysis reveals 3.7% of American adults (∼9.5 M people) visited pink slime in the months surrounding the 2020 election. Pink slime consumption differed from both general misinformation and traditional local news consumption. We also find a mismatch between production and consumption, with the topics of produced and promoted pink slime articles differing greatly from the topics of pink slime consumed. Google and Facebook were prominent referrers to pink slime. Despite speculation, news desert residents were not more likely to consume pink slime.",
         "url": "https://doi.org/10.1080/21670811.2026.2669525",
-        "trend_score": 1.239
-      },
-      {
-        "doi": "10.1080/21670811.2025.2475179",
-        "title": "Coping with Precarity: Journalists’ Strategies to Find Ease in a Professionally Vulnerable Situation",
-        "authors": [
-          "Nina Springer",
-          "Jana Rick"
-        ],
-        "year": 2025,
-        "publication_date": "2025-03-11",
-        "citation_count": 32,
-        "topics": [
-          "Journalistic practice",
-          "Professional identity",
-          "Well-being",
-          "Journalism"
-        ],
-        "abstract": "In their day-to-day work, journalists have to compensate for economic system failures, which means that many of them work under precarious conditions. Worrying about the job and morally challenging working conditions create stress that journalists must cope with to continue working as journalists. Based on transactional stress and coping theory and contextualized by the concepts of moral stress and resilience, we explored—together with 27 professional journalists who classify themselves as precariously employed—how these working conditions affect them, their work routines, and their products. We uncover the factors that constitute work-related (moral) stress, how journalists manage this stress through problem- and emotion-focused coping strategies, and which factors contribute to their professional resilience, while also discussing the ideological baggage of this term. This article aims to provide both journalism education and professional journalists with strategies to improve precarious situations in a functional way.",
-        "url": "https://doi.org/10.1080/21670811.2025.2475179",
-        "trend_score": 1.211
-      },
-      {
-        "doi": "10.1080/21670811.2025.2570497",
-        "title": "Platform Retraction? Discourses of Entanglement and Disentanglement in News Media’s Platform Engagement",
-        "authors": [
-          "Ragnhild Kr. Olsen",
-          "Helle Sjøvaag"
-        ],
-        "year": 2025,
-        "publication_date": "2025-10-10",
-        "citation_count": 23,
-        "topics": [
-          "Platform affordances",
-          "Public service media",
-          "Social media platforms",
-          "News organizations"
-        ],
-        "abstract": "Amid concerns about legacy news media’s dependency on third-party platforms, recent research calls for a more nuanced understanding of the platform–publisher relationship. This study explores how news organizations can strategically counter platform power, including retracting from platforms to regain control over audiences, data, and revenues. Using a discursive institutionalism lens, we examine how public service media (PSM) and commercial news media in Norway have articulated and implemented social media platform strategies. Based on discourse analysis of annual reports and interviews with 20 media professionals from public service, commercial media, and industry associations, we propose a novel framework for understanding platform (dis)entanglement. The framework reveals isomorphic patterns—both between platforms and legacy media, and between public service and commercial media. Drawing on the concept of reverse isomorphism, the study shows how PSM organization NRK can absorb platform disengagement risks, unlike commercial outlets facing prohibitive costs. The commercial actors find themselves in a double bind, experiencing isomorphism in two distinct ways: first, in relation to platforms, which they cannot abandon due to their business models; and second, in relation to PSM, which they perceive as upholding journalistic values they aspire to but are unable to replicate.",
-        "url": "https://doi.org/10.1080/21670811.2025.2570497",
-        "trend_score": 1.183
+        "trend_score": 1.216
       },
       {
         "doi": "10.1080/21670811.2024.2435574",
@@ -2239,7 +2236,7 @@
         ],
         "abstract": "In several countries, research shows that mainstream news media have increasingly become a target of political attacks, and a recurring accusation is that the news media are biased politically. Since social media play an important role in circulating accusations of media bias, in this paper we analyze 167,527 Swedish tweets about media bias over a ten-year period using the mixed-methods CADS approach, which incorporates computational processes with discourse analysis. Specifically, we explore the prevalence of bias accusations over time and which news outlets constitute the main targets; from what political perspectives these bias accusations have originated over time; and how discourses accusing the news media of political bias are constructed. Among other things, the results show that accusations of left-wing bias are much more common than accusations of right-wing bias. A key reason is that actors on the politicalright engage much more frequently in accusations of media bias than their center-left counterparts, and that discourses of media bias are heavily dominated by right-wing populist tropes in which mainstream media are part of the “corrupt”, lying elite who spread \"politically correct\" disinformation.",
         "url": "https://doi.org/10.1080/21670811.2024.2435574",
-        "trend_score": 1.081
+        "trend_score": 1.072
       },
       {
         "doi": "10.1080/21670811.2025.2557994",
@@ -2260,7 +2257,7 @@
         ],
         "abstract": "Technological hype—such as that surrounding AI at the moment—can seem like just a fad, yet it powerfully organizes attention, resources, and meaning in and around journalism. We argue for taking hype more seriously as an object of inquiry because it represents something more than mere ephemeral excitement or superficial puffery: It offers a lens through which to explore the social, cultural, and institutional dynamics at work during crucial moments of technological change and anxiety. We introduce a two-by-two matrix that explores the nature of hype’s effects (symbolic vs. material) with their site (internal to journalism vs. external to wider publics). This framework yields five functions of technological hype for journalism: attentional (how strategic capital is gained by adopting or resisting hype), orientational (how organizations set priorities and allocate scarce resources), signaling (how news media frame technologies and present themselves as innovative), mobilizing (how hype galvanizes partnerships, policies, and collective action beyond the newsroom), and reflexive (how journalists reconsider roles, values, and identities in relation to hype). Taken together, these functions clarify how hype channels power, legitimizes investments, shapes public narratives, and provokes professional self-reflection amid the present fascination with AI as “the next big thing.”",
         "url": "https://doi.org/10.1080/21670811.2025.2557994",
-        "trend_score": 0.987
+        "trend_score": 0.976
       },
       {
         "doi": "10.1080/21670811.2025.2573076",
@@ -2280,7 +2277,27 @@
         ],
         "abstract": "The rapid advancement of generative AI technology has transformed the creation and dissemination of visual content in journalism, raising critical questions about its impact on news production, credibility, and audience trust. While AI-generated text, as well as professionals’ views have been the subject of extensive research, the implications of AI-generated images in the news, as well as audience perspectives remain underexplored. This study explores audience experiences with AI-generated content, their evaluations of the use of AI-generated images in the news, as well as how they think media companies can and should cope with these developments without compromising audience trust. By conducting four focus groups, we find that while audiences come across relatively few instances of AI-generated images in the news, they have deep concerns about the use of AI technologies in creating and disseminating visual information. Largely, participants are worried about misinformation and, without any limits to the potential realities that AI can generate, audiences fear the loss of an objective, shared reality as told through journalism. By integrating audience perspectives into discussions on newsroom policies, this research provides valuable insights into how news organizations can navigate the responsible use of AI-generated images. Our findings can inform strategies for fostering transparency and maintaining trust, while also addressing the broader implications of generative AI on journalism. Ultimately, this study contributes to the ongoing discourse on media credibility and the evolving role of AI in shaping the news landscape.",
         "url": "https://doi.org/10.1080/21670811.2025.2573076",
-        "trend_score": 0.94
+        "trend_score": 0.929
+      },
+      {
+        "doi": "10.1080/21670811.2024.2443163",
+        "title": "AI Hype and its Function: An Ethnographic Study of the Local News AI Initiative of the Associated Press",
+        "authors": [
+          "Nadja Schaetz",
+          "Anna Schjøtt"
+        ],
+        "year": 2025,
+        "publication_date": "2025-01-29",
+        "citation_count": 26,
+        "topics": [
+          "Artificial intelligence in journalism",
+          "Journalistic practice",
+          "News organizations",
+          "Ethnography"
+        ],
+        "abstract": "Economic precarity and the competitive environment of the news industry have resulted in pressures for news professionals to become early adopters and foster AI in journalism. At the same time, practitioners have voiced concerns over overblown expectations of AI and ethical challenges specific to journalistic contexts. Against this backdrop, this study asks: What function do expectations serve in realizing journalistic AI projects in small newsrooms and with what implications? Empirically, we draw on eight months of ethnographic fieldwork following the Associated Press’ efforts to develop AI tools for five local newsrooms in collaboration with data scientists from U.S. universities. Previous research has conceptualized AI hype as the gap between possibilities and realities, or as a form of stimulation, amplification, and magnification. This study examines hype through a theoretical lens of a sociology of expectations. It understands hype as a cultural resource that coordinates actors and mobilizes resources that can be strategically leveraged. Instead of painting news professionals caught in between AI hype with little power, or as uncritical actors, this study sheds light on the complex role of their involvement and investment in shaping expectations around AI.",
+        "url": "https://doi.org/10.1080/21670811.2024.2443163",
+        "trend_score": 0.928
       },
       {
         "doi": "10.1080/21670811.2026.2649018",
@@ -2302,27 +2319,7 @@
         ],
         "abstract": "As generative artificial intelligence (GenAI) reshapes digital journalism, questions about its consequences for media credibility and audience selectivity have intensified. Drawing on the Technology Acceptance Model (TAM), the Unified Theory of Acceptance and Use of Technology (UTAUT), and research on algorithm aversion, this study examines how distinct GenAI applications influence users’ evaluations of news organizations. We conducted a pre-registered choice-based conjoint experiment in Chile (N = 2145), a context marked by declining trust in news and increasing AI adoption. The design varied seven domains of GenAI use—including supporting tasks, content creation, personalization, human oversight, and transparency—to estimate their causal effects on perceived media credibility and outlet selection. Results show that users differentiate sharply across GenAI functions. Human oversight and disclosure emerge as the strongest positive predictors of both credibility and selection. In contrast, using GenAI for menial tasks or personalization does not significantly affect evaluations, while automated content production modestly reduces credibility and selection. Attitudes toward AI moderate effects on selection but not credibility. These findings indicate that audience responses are shaped less by the mere presence of GenAI than by the accountability structures governing its use.",
         "url": "https://doi.org/10.1080/21670811.2026.2649018",
-        "trend_score": 0.939
-      },
-      {
-        "doi": "10.1080/21670811.2024.2443163",
-        "title": "AI Hype and its Function: An Ethnographic Study of the Local News AI Initiative of the Associated Press",
-        "authors": [
-          "Nadja Schaetz",
-          "Anna Schjøtt"
-        ],
-        "year": 2025,
-        "publication_date": "2025-01-29",
-        "citation_count": 26,
-        "topics": [
-          "Artificial intelligence in journalism",
-          "Journalistic practice",
-          "News organizations",
-          "Ethnography"
-        ],
-        "abstract": "Economic precarity and the competitive environment of the news industry have resulted in pressures for news professionals to become early adopters and foster AI in journalism. At the same time, practitioners have voiced concerns over overblown expectations of AI and ethical challenges specific to journalistic contexts. Against this backdrop, this study asks: What function do expectations serve in realizing journalistic AI projects in small newsrooms and with what implications? Empirically, we draw on eight months of ethnographic fieldwork following the Associated Press’ efforts to develop AI tools for five local newsrooms in collaboration with data scientists from U.S. universities. Previous research has conceptualized AI hype as the gap between possibilities and realities, or as a form of stimulation, amplification, and magnification. This study examines hype through a theoretical lens of a sociology of expectations. It understands hype as a cultural resource that coordinates actors and mobilizes resources that can be strategically leveraged. Instead of painting news professionals caught in between AI hype with little power, or as uncritical actors, this study sheds light on the complex role of their involvement and investment in shaping expectations around AI.",
-        "url": "https://doi.org/10.1080/21670811.2024.2443163",
-        "trend_score": 0.936
+        "trend_score": 0.923
       },
       {
         "doi": "10.1080/21670811.2025.2450624",
@@ -2346,7 +2343,7 @@
         ],
         "abstract": "AI has become (again) a matter of public interest, and it is crucial to investigate how the news media intervenes in the hype and publicity around AI in different countries. At the intersection between Media Studies and Science and Technology Studies (STS), this article examines portrayals of AI and related technologies in the Chilean news media. We curated a corpus of nearly 7000 AI-related news articles from 2008 to 2023 from four Chilean newspapers. We combined an LDA topic modelling with an analysis with dictionaries of the key actors and critical issues discussed around AI. The analysis shows the explosive growth of the media coverage of AI in recent years, as well as the diversity of topics associated with AI in Chile. We found a high prominence of topics related to industry and technology, a high visibility of international actors, mostly U.S. tech companies, and a low level of mentions of critical issues around AI. Moreover, we also discuss the low coverage of the State’s AI use, the emergent use of generative AI in tech journalism, and the prominence of topics such as the arts and humanities that appear as emerging spaces for the problematisation of AI in Chile.",
         "url": "https://doi.org/10.1080/21670811.2025.2450624",
-        "trend_score": 0.891
+        "trend_score": 0.884
       },
       {
         "doi": "10.1080/21670811.2025.2577127",
@@ -2356,7 +2353,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-11-02",
-        "citation_count": 15,
+        "citation_count": 16,
         "topics": [
           "Artificial intelligence in journalism",
           "Journalistic practice",
@@ -2365,7 +2362,7 @@
         ],
         "abstract": "Technological advancements have always influenced how news is sourced, produced, and disseminated. Typically, the Global North leads in adopting such technologies, resulting in unequal technological diffusion and research between the Global North and South. This research takes a less-traveled path within the Global South to understand journalists’ views of Artificial Intelligence in Nigerian newsrooms and how geographical and cultural factors influence AI usage. Grounded in the human-machine communication framework, semi-structured interviews with 18 Nigerian journalists revealed a double-edged view of AI: it enhances creativity and efficiency but could lead to intellectual dormancy and, more critically, a mismatch in journalistic output due to the absence of journalistic values in the content generation process. Opinions vary on geographic influences, but many journalists believe AI’s effectiveness is limited by systemic biases rooted in cultural and linguistic contexts that go beyond underrepresentation to include misrepresentation. While individual journalists are increasingly adopting AI, media organizations lack formal AI policies, highlighting the need for greater institutional support. The study recommends that Nigerian journalists use AI cautiously without trading journalistic standards on the altar of automation or efficiency. It calls for government-supported skill acquisition programs to help journalists develop technologies and systems that cater to their needs.",
         "url": "https://doi.org/10.1080/21670811.2025.2577127",
-        "trend_score": 0.803
+        "trend_score": 0.846
       },
       {
         "doi": "10.1080/21670811.2025.2450312",
@@ -2376,7 +2373,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-01-15",
-        "citation_count": 22,
+        "citation_count": 23,
         "topics": [
           "News diversity",
           "Social media algorithms",
@@ -2385,7 +2382,69 @@
         ],
         "abstract": "Existing journalism scholarship has raised the concern of people’s limited news exposure on algorithm-driven social media. Using a series of novel agent-based testing (ABT) experiments, this study collects data from Douyin (the Chinese version of TikTok) and attempts to capture the dynamics of news diversity with complex interaction of algorithm and human agency. Results indicate that the personalized news consumption on Douyin is more diverse in news categories than it would be when occurs by chance. Additionally, algorithmic decisions more than human choices promote exposure to diverse topics in news consumption. We have further quantified whether users can obtain a more balanced news consumption through modifying their interest scope and tendency to engage with unmatched content. These findings are crucial for us to grasp how algorithms shapes users’ news consumption and determine the effectiveness human users can adjust their exposure to a more diverse, opinion-challenging news environment.",
         "url": "https://doi.org/10.1080/21670811.2025.2450312",
-        "trend_score": 0.779
+        "trend_score": 0.808
+      },
+      {
+        "doi": "10.1080/21670811.2025.2495693",
+        "title": "“There’s a Rule Book in my Head”: Journalism Ethics Meet A.I. in the Newsroom",
+        "authors": [
+          "Angela Misri",
+          "Nicole Blanchett",
+          "April Lindgren"
+        ],
+        "year": 2025,
+        "publication_date": "2025-04-24",
+        "citation_count": 20,
+        "topics": [
+          "Artificial intelligence in journalism",
+          "Journalistic practice",
+          "Professional norms",
+          "Generative AI"
+        ],
+        "abstract": "The burgeoning use of artificial intelligence (A.I.) to create journalistic products is challenging the ethical standards in Canadian newsrooms and calling into question the efficacy of existing norms and practice worldwide. Ethical literacy related to the use of A.I. remains low in the industry at large, and with no standardized ethical practice, there is little understanding of how journalistic doxa might need to expand to keep up with technology. Ensuring ethical practice is becoming more critical in a polarized political climate where mis- and disinformation abound, audiences demand transparency, and the very boundaries and definitions of journalism are contested by both journalists and their audiences. Utilizing field theory, through interviews with journalists and analysis of published codes of ethics and existing literature, this article examines how Canadian newsrooms are using A.I., and whether ethical frameworks are adequately evolving alongside technology.",
+        "url": "https://doi.org/10.1080/21670811.2025.2495693",
+        "trend_score": 0.793
+      },
+      {
+        "doi": "10.1080/21670811.2025.2462539",
+        "title": "Epistemologies of Digital News Production: Power and Technological Adaptation in Knowledge Production",
+        "authors": [
+          "Gregory Perreault",
+          "Maxwell Foxman",
+          "Phoebe Maares",
+          "Valerie Hase"
+        ],
+        "year": 2025,
+        "publication_date": "2025-02-08",
+        "citation_count": 21,
+        "topics": [
+          "Epistemologies",
+          "Journalistic practice",
+          "Digital journalism",
+          "Journalism studies"
+        ],
+        "abstract": "Understanding journalists’ methods to acquire and validate their knowledge has been a key focus in journalism studies. From a sociological viewpoint, journalists are crucial knowledge creators, as their main tasks involve gathering, assembling, and disseminating news. However, technological disruptions in the twenty first century have posed significant challenges to journalistic ways of knowing. This Special Issue aims to rethink digital news production through the lens of power, by theoretically reexamining changes in journalistic epistemologies, describing these changes (such as those affecting epistemic practices), and placing them in context (such as through the influence of resource access, political contexts, or the adaptation of digital technology throughout socio-cultural environments).",
+        "url": "https://doi.org/10.1080/21670811.2025.2462539",
+        "trend_score": 0.759
+      },
+      {
+        "doi": "10.1080/21670811.2025.2490604",
+        "title": "Generative AI and Journalism: Hype, The Always Already New, and Directions for Scholarly Imagination",
+        "authors": [
+          "Nikki Usher"
+        ],
+        "year": 2025,
+        "publication_date": "2025-04-09",
+        "citation_count": 19,
+        "topics": [
+          "Generative AI",
+          "Journalism",
+          "Artificial intelligence in journalism",
+          "Misinformation"
+        ],
+        "abstract": "This essay pushes against hype about generative AI in both journalism and journalism scholarship. Emergent questions around the black box nature of AI, concerns about information disorder, and problems with the theft of intellectual property are recontextualized with a new focus – one that demands scholars think outside of the newsroom, center the natural and the cultural elements of journalism, and ultimately, remain critical about the always already new of new technologies and powerful companies looking to devalue human labor. A warning is issued about generative AI and journalism more generally, pushing us to study the importance of remembering unequal distributions of power and their connections to the rise of authoritarianism.",
+        "url": "https://doi.org/10.1080/21670811.2025.2490604",
+        "trend_score": 0.739
       },
       {
         "doi": "10.1080/21670811.2025.2551628",
@@ -2404,47 +2463,7 @@
         ],
         "abstract": "The effects of automated authorship on news perceptions have been inconsistent in past research in both directionality and statistical significance. Could null or opposite direction effects found across prior studies be attributed to differences in manipulation recall or variability in news story polarization? What about inconsistencies in the measurement of key outcome variables like message credibility? An online experiment (N = 820) tested these possibilities using a 2 (declared source: human vs. AI) × 2 (source priming: present vs absent) × 2 (news topic: data-focused vs polarizing) between-subjects design. The effect of declared source was not statistically significant across most tested variables, even varying across different measurement approaches for the same outcome. The two exceptions out of eleven tested outcomes showed a preference for human authorship, such that news attributed to human authors was perceived as more authentic and trustworthy than news attributed to AI authors. Theoretical and practical implications of these findings are discussed.",
         "url": "https://doi.org/10.1080/21670811.2025.2551628",
-        "trend_score": 0.726
-      },
-      {
-        "doi": "10.1080/21670811.2025.2495693",
-        "title": "“There’s a Rule Book in my Head”: Journalism Ethics Meet A.I. in the Newsroom",
-        "authors": [
-          "Angela Misri",
-          "Nicole Blanchett",
-          "April Lindgren"
-        ],
-        "year": 2025,
-        "publication_date": "2025-04-24",
-        "citation_count": 18,
-        "topics": [
-          "Artificial intelligence in journalism",
-          "Journalistic practice",
-          "Professional norms",
-          "Generative AI"
-        ],
-        "abstract": "The burgeoning use of artificial intelligence (A.I.) to create journalistic products is challenging the ethical standards in Canadian newsrooms and calling into question the efficacy of existing norms and practice worldwide. Ethical literacy related to the use of A.I. remains low in the industry at large, and with no standardized ethical practice, there is little understanding of how journalistic doxa might need to expand to keep up with technology. Ensuring ethical practice is becoming more critical in a polarized political climate where mis- and disinformation abound, audiences demand transparency, and the very boundaries and definitions of journalism are contested by both journalists and their audiences. Utilizing field theory, through interviews with journalists and analysis of published codes of ethics and existing literature, this article examines how Canadian newsrooms are using A.I., and whether ethical frameworks are adequately evolving alongside technology.",
-        "url": "https://doi.org/10.1080/21670811.2025.2495693",
-        "trend_score": 0.72
-      },
-      {
-        "doi": "10.1080/21670811.2025.2490604",
-        "title": "Generative AI and Journalism: Hype, The Always Already New, and Directions for Scholarly Imagination",
-        "authors": [
-          "Nikki Usher"
-        ],
-        "year": 2025,
-        "publication_date": "2025-04-09",
-        "citation_count": 18,
-        "topics": [
-          "Generative AI",
-          "Journalism",
-          "Artificial intelligence in journalism",
-          "Misinformation"
-        ],
-        "abstract": "This essay pushes against hype about generative AI in both journalism and journalism scholarship. Emergent questions around the black box nature of AI, concerns about information disorder, and problems with the theft of intellectual property are recontextualized with a new focus – one that demands scholars think outside of the newsroom, center the natural and the cultural elements of journalism, and ultimately, remain critical about the always already new of new technologies and powerful companies looking to devalue human labor. A warning is issued about generative AI and journalism more generally, pushing us to study the importance of remembering unequal distributions of power and their connections to the rise of authoritarianism.",
-        "url": "https://doi.org/10.1080/21670811.2025.2490604",
-        "trend_score": 0.706
+        "trend_score": 0.718
       },
       {
         "doi": "10.1080/21670811.2025.2522281",
@@ -2455,7 +2474,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-06-24",
-        "citation_count": 15,
+        "citation_count": 16,
         "topics": [
           "Artificial intelligence in journalism",
           "Journalistic discourse",
@@ -2464,7 +2483,28 @@
         ],
         "abstract": "This article examines the portrayal of Artificial Intelligence (AI) in journalistic discourses, nuancing assumptions that such coverage constitutes systematic media hype. Building on Pfaffenberger’s (Citation1992) concept of technological drama, we conducted a qualitative textual analysis of AI coverage in three newspapers of record—The New York Times (US), De Volkskrant (Netherlands), and Folha de S.Paulo (Brazil)—focusing on the period between June 2020 and September 2023. The findings indicate that these depictions constitute a multi-faceted drama whose importance is, however, at no point disputed. We theorize this phenomenon as a form of open-ended technological inevitability, where AI’s impact is seen as unavoidable but its trajectory remains undecided.",
         "url": "https://doi.org/10.1080/21670811.2025.2522281",
-        "trend_score": 0.653
+        "trend_score": 0.689
+      },
+      {
+        "doi": "10.1080/21670811.2026.2703599",
+        "title": "Feeling Iffy About Generative AI: Investigating Audiences’ Trustworthiness Perceptions of Task-Specific AI Disclosures",
+        "authors": [
+          "Nicolas Michael Mattis",
+          "Kimon Kieslich",
+          "Claes H. de Vreese"
+        ],
+        "year": 2026,
+        "publication_date": "2026-07-24",
+        "citation_count": 7,
+        "topics": [
+          "Generative AI",
+          "Artificial intelligence in journalism",
+          "News credibility",
+          "Journalism"
+        ],
+        "abstract": "News organisations are experimenting with how to best integrate generative AI into their journalistic workflows. This raises questions about how AI use should be disclosed and how such disclosures affect readers. Prior research shows predominantly negative effects on perceived trustworthiness and credibility, but says little about how AI disclosures for different use cases compare to each other. In this study, we report the results of a conjoint experiment (N = 683) on the effects of task-specific AI disclosures on the perceived trustworthiness of news. While the magnitude of effects varies, we consistently find negative effects across all task-specific AI disclosures. However, moderation and cluster analyses suggest that these effects are not universal, but depend on individual-level characteristics that co-determine AI disclosure effects. By (1) highlighting important individual-level moderators such as respondents’ political position and their knowledge of journalistic AI, and (2) describing five distinctive preference profiles and their predictors, our results inform future research and help practitioners cater AI disclosures to particular groups of readers. To this end, we also situate our work within broader debates about what meaningful transparency should look like.",
+        "url": "https://doi.org/10.1080/21670811.2026.2703599",
+        "trend_score": 0.684
       },
       {
         "doi": "10.1080/21670811.2025.2450623",
@@ -2475,7 +2515,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-01-27",
-        "citation_count": 18,
+        "citation_count": 19,
         "topics": [
           "Social media algorithms",
           "Facebook",
@@ -2484,7 +2524,7 @@
         ],
         "abstract": "This study examines the effects of a series of significant algorithm changes within Facebook’s News Feed on user engagement with news content on the platform between 2011-2020. By tracking public announcements, industry research, and leaks to the press, we constructed a timeline of algorithm changes and collected data on 1 million news articles from The Guardian over the 10-year period, alongside their associated Facebook engagement metrics (likes, comments, shares, etc.) using the CrowdTangle API. Using time series analysis techniques including cross-correlation, Granger causality, and anomaly detection, we modeled this data to test for the relationship between significant algorithmic ranking updates to Facebook’s News Feed algorithms and user engagement with Guardian articles on the platform. Our results show that strategic interventions to the News Feed algorithm significantly impacted engagement with hard news items, whereas opinion, lifestyle, sports, and arts content were less affected. This study challenges the notion of algorithms as ‘black boxes’ by demonstrating how Facebook’s deliberate adjustments influence user engagement with news content. We conclude by outlining the limitations and challenges for systemic auditing of social media algorithms, advocating for greater data access, and discussing the opportunities afforded by the EU’s Digital Services Act to advance this research agenda.",
         "url": "https://doi.org/10.1080/21670811.2025.2450623",
-        "trend_score": 0.646
+        "trend_score": 0.677
       },
       {
         "doi": "10.1080/21670811.2026.2630187",
@@ -2507,7 +2547,7 @@
         ],
         "abstract": "Hype is a phenomenon that emerges from a set of practices rooted in the norms and narratives not only of journalism but of digital media and its algorithmic infrastructure more broadly, in the sociopolitical and cultural capital of technical expertise, and in the ambiguous and uncertain promises of a brighter future made by the world’s techno-elite. In this special issue, we explore media hype around AI functions as a pervasive system that is “sunk into and inside of other structures, social arrangements, and technologies” (Star, Citation1999, 381). We pay particular attention to how AI hype is embedded within journalism’s norms and narratives, labor politics, and the rhetoric of the tech industry. As the different articles in this special issue show, understanding AI hype as a systemic phenomenon conveys its power to shape narratives, practices, and regulations across layered systems of actors and networks, as well as its malleability by different stakeholders.",
         "url": "https://doi.org/10.1080/21670811.2026.2630187",
-        "trend_score": 0.645
+        "trend_score": 0.636
       },
       {
         "doi": "10.1080/21670811.2025.2573074",
@@ -2527,7 +2567,7 @@
         ],
         "abstract": "This paper reveals that major news outlets are starting to adopt the features of digital platforms in an attempt to become more autonomous and disentangle themselves from platform infrastructures. Our analysis sets out this phenomenon across three key dimensions, which function as instrumental cases: deploying complex subscription funnels; adopting first-party data strategies and developing advertising capabilities; and building improved personalisation and recommendation capabilities. We also draw on empirical evidence from twelve semi-structured interviews conducted with experts from news organizations working in the U.K. and the Netherlands to support our analysis. Using sociological institutionalism as a theoretical and conceptual framework, we suggest major national and transnational news media companies are now increasingly aligning with the institutional logics of the platform field, a strange occurrence given the sector’s desire to avoid platform dependence. The paper ends by noting that only larger media organisations can copy platforms, leaving smaller local outlets in a weaker position, both economically and in terms of their relationship to digital platforms. This points to a divide in the knowledge, skills, resources, and capital available to establish effective counterpower strategies, and reinforces the need for ongoing attention to media concentration and power imbalances within the news media sector.",
         "url": "https://doi.org/10.1080/21670811.2025.2573074",
-        "trend_score": 0.621
+        "trend_score": 0.613
       },
       {
         "doi": "10.1080/21670811.2025.2454516",
@@ -2547,29 +2587,7 @@
         ],
         "abstract": "Amidst ongoing challenges to journalism’s economic models, labor markets, and technological practices, a new pressure has recently appeared in many newsrooms: the power of Generative Artificial Intelligence (GenAI) computational models and off-the-shelf interfaces to synthetically create content that passes for news. Seeing the phenomenon through the lens of this special issue’s focus on “hype,” this paper uses discourse analysis to understand how journalism unions define GenAI as a problem, articulate the value of journalism against it, and use collective bargaining to contractually shape its use in newsrooms. Motivated by scholarship detailing hype as popular communication, expectation setting, and technological stabilizing, we examine journalistic trade press, union statements, and collective bargaining agreements to offer a 6-dimensional image of GenAI hype and union-driven responses to it, and reflect on notable absences in media unions’ understanding of GenAI. We see this as a case of journalists articulating their roles and values in an all-too-common moment when they are challenged by sociotechnical forces that they did not create, but that they must nonetheless collectively navigate and reshape in service of the profession’s democratic mission.",
         "url": "https://doi.org/10.1080/21670811.2025.2454516",
-        "trend_score": 0.609
-      },
-      {
-        "doi": "10.1080/21670811.2025.2462539",
-        "title": "Epistemologies of Digital News Production: Power and Technological Adaptation in Knowledge Production",
-        "authors": [
-          "Gregory Perreault",
-          "Maxwell Foxman",
-          "Phoebe Maares",
-          "Valerie Hase"
-        ],
-        "year": 2025,
-        "publication_date": "2025-02-08",
-        "citation_count": 16,
-        "topics": [
-          "Epistemologies",
-          "Journalistic practice",
-          "Digital journalism",
-          "Journalism studies"
-        ],
-        "abstract": "Understanding journalists’ methods to acquire and validate their knowledge has been a key focus in journalism studies. From a sociological viewpoint, journalists are crucial knowledge creators, as their main tasks involve gathering, assembling, and disseminating news. However, technological disruptions in the twenty first century have posed significant challenges to journalistic ways of knowing. This Special Issue aims to rethink digital news production through the lens of power, by theoretically reexamining changes in journalistic epistemologies, describing these changes (such as those affecting epistemic practices), and placing them in context (such as through the influence of resource access, political contexts, or the adaptation of digital technology throughout socio-cultural environments).",
-        "url": "https://doi.org/10.1080/21670811.2025.2462539",
-        "trend_score": 0.583
+        "trend_score": 0.604
       },
       {
         "doi": "10.1080/21670811.2025.2493759",
@@ -2581,7 +2599,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-05-01",
-        "citation_count": 14,
+        "citation_count": 15,
         "topics": [
           "Artificial intelligence",
           "News coverage",
@@ -2590,7 +2608,47 @@
         ],
         "abstract": "The continuing high level of media attention to advances in AI has raised scholarly concerns about hype. However, existing scholarship on AI hype considers its object of study, ‘AI’, as given and stable, rather than tracing how it is discursively constructed. This paper presents a qualitative discourse analysis of four years of AI coverage in German newspapers. It traces how the object of AI itself is constructed in discourse, rather than assuming it to be monolithic and stable. We identify two distinct constructions of AI: AI-in-general constructs AI as a promising future technology, while AI-in-particular zooms in on local application contexts in which AI is already being used. We argue that AI-in-general, and its narratives foregrounding a global technology race, reflect crucial elements of hype and also serve as a pervasive backdrop for the contextual narratives of AI-in-particular. In terms of broader debates about hype, we therefore conclude that contextual narratives are not a panacea against hype.",
         "url": "https://doi.org/10.1080/21670811.2025.2493759",
-        "trend_score": 0.565
+        "trend_score": 0.6
+      },
+      {
+        "doi": "10.1080/21670811.2025.2610612",
+        "title": "Conceptualising Youth Media Strategies: Balancing Platforms, Profiles, and People",
+        "authors": [
+          "Vilde Schanke Sundet"
+        ],
+        "year": 2026,
+        "publication_date": "2026-01-07",
+        "citation_count": 10,
+        "topics": [
+          "Public service media",
+          "Social media platforms",
+          "Media use",
+          "News production"
+        ],
+        "abstract": "Young people’s media consumption has shifted from traditional mass media towards social media, fostering an industry view of youth as a “lost generation” and promoting media organisations to broaden their presence across platforms. However, platform expansion comes with risks, and many now take a more cautious approach. This article draws on interviews with twenty Norwegian media executives to explore strategies for reaching young audiences with and without third-party platforms. The article identifies three common strategies for engaging youth, conceptualised as the three Ps: Platforms, Profiles, and People. Across these Ps, there is a prevalent perception that young people constitute a distinct media generation, necessitating new editorial Practices (a fourth P) to ensure they are informed, engaged, and entertained. The article also highlights a Catch-22 dilemma: media organisations must balance democratic responsibility with the need to engage youth. This emphasises the urgent need for media organisations to navigate these challenges to remain relevant and trustworthy for future generations.",
+        "url": "https://doi.org/10.1080/21670811.2025.2610612",
+        "trend_score": 0.597
+      },
+      {
+        "doi": "10.1080/21670811.2025.2558008",
+        "title": "Audience Expectations of Journalists: Demands, Beliefs and Assessments",
+        "authors": [
+          "Clara Juarez Miro",
+          "Sandra Banjac",
+          "Folker Hanusch"
+        ],
+        "year": 2025,
+        "publication_date": "2025-09-09",
+        "citation_count": 12,
+        "topics": [
+          "Audience perception",
+          "Journalistic roles",
+          "News trust",
+          "Audience engagement"
+        ],
+        "abstract": "Scholarship on journalism in the digital age has often pointed to a gap between audiences’ expectations of journalism and what journalists actually do in their work as one reason for the global decline in news trust and consumption. Much of this work has, however, evolved from studies of journalistic role perceptions to measure audiences’ expectations of these same roles. In line with the so-called audience turn in (digital) journalism studies, this study takes an audience-centric approach to better understand what it is that audiences want, in the hope of better informing journalistic work. Through an analysis of 35 observations and in-depth interviews with audience members in Austria, we examine audiences’ demands, beliefs, and assessments of journalists, and the relations among these expectation modes. Our findings demonstrate the complex nature of audiences’ expectations and reveal seven dimensions. Four of these aligned partially with normative journalistic roles: expectations of (1) information; (2) interpretation; (3) accountability; and (4) activism. The remaining three extend beyond them, including expectations of (5) emotional connection; (6) interaction; and (7) societal relevance. These insights highlight what audiences value in journalism, offering a foundation for news content that caters to their needs.",
+        "url": "https://doi.org/10.1080/21670811.2025.2558008",
+        "trend_score": 0.58
       },
       {
         "doi": "10.1080/21670811.2025.2528052",
@@ -2603,7 +2661,7 @@
         ],
         "year": 2025,
         "publication_date": "2025-07-04",
-        "citation_count": 12,
+        "citation_count": 13,
         "topics": [
           "AI hype",
           "Artificial intelligence",
@@ -2612,28 +2670,113 @@
         ],
         "abstract": "News media play a crucial role in shaping a public understanding of Artificial Intelligence (AI) and influencing how society interacts with this technology, often contributing to AI hype. This is particularly significant in Africa, where unique socioeconomic dynamics and historical relationships with technology shape news discourse on AI. However, there is limited understanding of how African news media contribute to AI hype. To address this, this study analysed news reportage on AI in online publications (n = 724) from 26 Anglophone African countries published in national and regional outlets between 1 June 2022 and 31 December 2023. Using content analysis and drawing on the Burkean notion of language as symbolic action, we examine how these publications frame AI and contribute to its hype. Our findings reveal a bias: Western authors dominate coverage and consistently focus on AI’s technical and economic aspects, with AI-related articles predominantly appearing in technology (36%) and business (19%) sections. This emphasis on tools and solutions suggests a utilitarian view of AI, prioritising practical applications over broader societal implications. By employing a structured approach to analyse various elements of news articles, this study develops a framework for examining and understanding how African news media fuels AI hype in public discourse.",
         "url": "https://doi.org/10.1080/21670811.2025.2528052",
-        "trend_score": 0.53
+        "trend_score": 0.568
       },
       {
-        "doi": "10.1080/21670811.2025.2558008",
-        "title": "Audience Expectations of Journalists: Demands, Beliefs and Assessments",
+        "doi": "10.1080/21670811.2025.2601961",
+        "title": "Self-Censorship in Journalism: The Role of Emotional, Professional, and Institutional Factors",
         "authors": [
-          "Clara Juarez Miro",
-          "Sandra Banjac",
-          "Folker Hanusch"
+          "Oscar Björkenfeldt"
         ],
         "year": 2025,
-        "publication_date": "2025-09-09",
+        "publication_date": "2025-12-12",
         "citation_count": 10,
         "topics": [
-          "Audience perception",
-          "Journalistic roles",
-          "News trust",
-          "Audience engagement"
+          "Journalism",
+          "Online harassment",
+          "Self-censorship",
+          "Journalistic practice"
         ],
-        "abstract": "Scholarship on journalism in the digital age has often pointed to a gap between audiences’ expectations of journalism and what journalists actually do in their work as one reason for the global decline in news trust and consumption. Much of this work has, however, evolved from studies of journalistic role perceptions to measure audiences’ expectations of these same roles. In line with the so-called audience turn in (digital) journalism studies, this study takes an audience-centric approach to better understand what it is that audiences want, in the hope of better informing journalistic work. Through an analysis of 35 observations and in-depth interviews with audience members in Austria, we examine audiences’ demands, beliefs, and assessments of journalists, and the relations among these expectation modes. Our findings demonstrate the complex nature of audiences’ expectations and reveal seven dimensions. Four of these aligned partially with normative journalistic roles: expectations of (1) information; (2) interpretation; (3) accountability; and (4) activism. The remaining three extend beyond them, including expectations of (5) emotional connection; (6) interaction; and (7) societal relevance. These insights highlight what audiences value in journalism, offering a foundation for news content that caters to their needs.",
-        "url": "https://doi.org/10.1080/21670811.2025.2558008",
-        "trend_score": 0.489
+        "abstract": "This study investigates the multidimensional factors that shape self-censorship among journalists in the context of online harassment, with particular emphasis on emotional and psychological reactions, professional adaptation mechanisms, and structural support. Drawing on survey data from nearly 3,000 Swedish journalists, the findings show that internalized emotional responses—especially health-related consequences and anticipated regret—are the most decisive predictors of precautionary restraint. While attributes such as professional pride and perceived internal strength offer partial protection, the normalization of harassment within journalistic culture—often framed as adaptation—appears to reinforce rather than mitigate self-censorship. Structural support shows mixed effects: perceived judicial protection is associated with reduced self-censorship, collegial support shows more modest protective associations, and employer support fails to show a significant relationship. These results indicate that self-censorship is not merely a professional strategy, but an affectively driven adjustment shaped by broader organizational and cultural conditions. The study contributes to emerging debates on digital hostility and democratic resilience by clarifying how emotional anticipation interacts with structural vulnerabilities to constrain editorial autonomy.",
+        "url": "https://doi.org/10.1080/21670811.2025.2601961",
+        "trend_score": 0.568
+      },
+      {
+        "doi": "10.1080/21670811.2025.2548795",
+        "title": "“I Empathize With Them”: How Newsroom Leadership Assesses Mental Health and Hostility Toward Their Journalists",
+        "authors": [
+          "Kaitlin C. Miller"
+        ],
+        "year": 2025,
+        "publication_date": "2025-08-20",
+        "citation_count": 12,
+        "topics": [
+          "Journalism",
+          "Online harassment",
+          "Well-being",
+          "News production"
+        ],
+        "abstract": "Journalists have long faced harassment, but recent research shows the issue growing in intensity and impact. With journalists leaving the profession at alarming rates and harassment having lasting effects—like self-censorship and mental health struggles—it is vital scholars explore how newsroom leadership assesses the issue and what actions they take. Using organizational support theory (OST) as a foundation, a survey of U.S. newsroom leaders working at local TV, print, and public radio institutions was conducted, revealing managers see harassment as an issue, and believe it happens more often than reporters do. However, they continue to take a reactionary (and not proactive) approach to mental health among their staffs, relying on journalists to report their struggles and ask for help.",
+        "url": "https://doi.org/10.1080/21670811.2025.2548795",
+        "trend_score": 0.562
+      },
+      {
+        "doi": "10.1080/21670811.2025.2474530",
+        "title": "Digital Journalism (Studies): An Agenda for the Future",
+        "authors": [
+          "Oscar Westlund",
+          "Jan Lauren Boyles",
+          "Лэй Гуо",
+          "Magdalena Saldaña",
+          "Ramón Salaverría",
+          "T.J. Thomson",
+          "Shangyuan Wu"
+        ],
+        "year": 2025,
+        "publication_date": "2025-02-07",
+        "citation_count": 15,
+        "topics": [
+          "Digital journalism",
+          "Journalism studies",
+          "Journalism",
+          "Research methodology"
+        ],
+        "abstract": "Digital Journalism has an important role to play in encouraging and publishing research with societal relevance that advances digital journalism studies as a field. In this article we discuss the multiple types of articles we publish: research articles, conceptual articles, review articles, advancing methods articles and commentaries. We also introduce you to several great examples of such articles, as well as introduce the growing number of articles that have received outstanding article awards over the years. Finally, we present our revised editorial agenda that will guide our priorities for the editorial processing of article submissions in the year(s) to come. The editorial agenda consists of five key thematic areas, each featuring carefully selected bullet points outlining our key research priorities. We set the context for each of these thematic areas by positioning them in relation to some of the research we have published in recent years.",
+        "url": "https://doi.org/10.1080/21670811.2025.2474530",
+        "trend_score": 0.541
+      },
+      {
+        "doi": "10.1080/21670811.2024.2427036",
+        "title": "Dominant Disciplinary and Thematic Approaches to Automated Fact-Checking: A Scoping Review and Reflection",
+        "authors": [
+          "Lasha Kavtaradze"
+        ],
+        "year": 2025,
+        "publication_date": "2025-01-08",
+        "citation_count": 14,
+        "topics": [
+          "Automated journalism",
+          "Fact-checking",
+          "Artificial intelligence in journalism",
+          "Misinformation"
+        ],
+        "abstract": "As artificial intelligence (AI) has become pervasive in journalistic production, the influence of algorithms on media practices has grown. We must always consider the interdisciplinary character of such sociotechnical systems. Otherwise, disciplinary discrepancies might impede the further development of these technologies. This article examines the emerging phenomenon of automated fact-checking in the context of information disorder and the growing demand for scalable solutions for information verification. Here, I identify the dominant disciplinary approaches and themes in research through a scoping review of 199 paper abstracts. My analysis shows that the literature on automated fact-checking is dominated by computer science, while the media perspective remains overlooked. Thematically, abstracts mostly concern the purpose and scope of such systems, their key components, tasks, features, and limits. Based on disciplinary and thematic analysis, I make a distinction between a computational and journalistic understanding of automated fact-checking and offer an interdisciplinary understanding of it. I argue for emphasizing the mundane use of AI technologies instead of striving for the epistemic authority of algorithms by anthropomorphizing them. This study offers the journalism research community new insights into emerging media technologies while suggesting a realistic research agenda for computer scientists by the interdisciplinary conception of automated fact-checking.",
+        "url": "https://doi.org/10.1080/21670811.2024.2427036",
+        "trend_score": 0.488
+      },
+      {
+        "doi": "10.1080/21670811.2024.2436548",
+        "title": "The Relationship Between Incidental News Exposure and Political Participation: A Cross-Country, Multilevel Analysis",
+        "authors": [
+          "Jörg Matthes",
+          "Alon Zoizner",
+          "Andreas Nanz",
+          "David Nicolas Hopmann",
+          "Yannis Theocharis",
+          "Selina Noetzel"
+        ],
+        "year": 2025,
+        "publication_date": "2025-02-16",
+        "citation_count": 13,
+        "topics": [
+          "Political participation",
+          "Incidental news exposure",
+          "Political news",
+          "Cross-national comparison"
+        ],
+        "abstract": "In the modern, networked information environment, incidental exposure (IE) to political news is often theorized to benefit democracy, particularly by fueling political participation. Using cross-national survey data with more than 28,000 respondents from seventeen countries, we distinguished between first-level IE (i.e., the mere scanning of incidentally encountered information) and second-level IE (i.e., effortful processing of incidentally encountered information). We found that first-level IE was negatively related to political participation carried out through social media, while second-level IE was positively associated to both social media-based and offline participation. Furthermore, we found that the association between first-level IE and offline participation turned significantly positive for the healthiest democracies. Overall, findings suggest that the participatory role of first-level IE depend on the current quality state of a democracy.",
+        "url": "https://doi.org/10.1080/21670811.2024.2436548",
+        "trend_score": 0.474
       },
       {
         "doi": "10.1080/21670811.2025.2485255",
@@ -2652,113 +2795,7 @@
         ],
         "abstract": "This paper explores how the journalistic scholarship on Artificial Intelligence (AI) has developed over the last decade by providing a qualitative review of the empirical work on AI in journalism, drawing on Anderson’s sociological approaches to the study of computational and algorithmic journalism. While the review shows that the existing six lenses developed based on the sociology of news production have proven helpful in addressing AI as an object of study in journalism, the paper argues that this framework is no longer sufficient to address all the facets of AI. The paper, therefore, advances a material and epistemological turn in the study of AI. This turn is concretised through three analytical sensitivities inspired by the field of Critical AI Studies (CAIS) that aim to augment the existing approaches outlined by Anderson. These sensitivities include (1) attending to the “technical” in socio-technical, (2) studying the methodologies and histories of AI, and (3) unfolding the wider eco-system of AI. The paper concludes with new directions for future research aimed at tackling political, economic, institutional, organisational, cultural, and technological aspects of AI in journalism and future developments in AI, such as Generative AI.",
         "url": "https://doi.org/10.1080/21670811.2025.2485255",
-        "trend_score": 0.478
-      },
-      {
-        "doi": "10.1080/21670811.2025.2548795",
-        "title": "“I Empathize With Them”: How Newsroom Leadership Assesses Mental Health and Hostility Toward Their Journalists",
-        "authors": [
-          "Kaitlin C. Miller"
-        ],
-        "year": 2025,
-        "publication_date": "2025-08-20",
-        "citation_count": 10,
-        "topics": [
-          "Journalism",
-          "Online harassment",
-          "Well-being",
-          "News production"
-        ],
-        "abstract": "Journalists have long faced harassment, but recent research shows the issue growing in intensity and impact. With journalists leaving the profession at alarming rates and harassment having lasting effects—like self-censorship and mental health struggles—it is vital scholars explore how newsroom leadership assesses the issue and what actions they take. Using organizational support theory (OST) as a foundation, a survey of U.S. newsroom leaders working at local TV, print, and public radio institutions was conducted, revealing managers see harassment as an issue, and believe it happens more often than reporters do. However, they continue to take a reactionary (and not proactive) approach to mental health among their staffs, relying on journalists to report their struggles and ask for help.",
-        "url": "https://doi.org/10.1080/21670811.2025.2548795",
         "trend_score": 0.474
-      },
-      {
-        "doi": "10.1080/21670811.2025.2474530",
-        "title": "Digital Journalism (Studies): An Agenda for the Future",
-        "authors": [
-          "Oscar Westlund",
-          "Jan Lauren Boyles",
-          "Лэй Гуо",
-          "Magdalena Saldaña",
-          "Ramón Salaverría",
-          "T.J. Thomson",
-          "Shangyuan Wu"
-        ],
-        "year": 2025,
-        "publication_date": "2025-02-07",
-        "citation_count": 13,
-        "topics": [
-          "Digital journalism",
-          "Journalism studies",
-          "Journalism",
-          "Research methodology"
-        ],
-        "abstract": "Digital Journalism has an important role to play in encouraging and publishing research with societal relevance that advances digital journalism studies as a field. In this article we discuss the multiple types of articles we publish: research articles, conceptual articles, review articles, advancing methods articles and commentaries. We also introduce you to several great examples of such articles, as well as introduce the growing number of articles that have received outstanding article awards over the years. Finally, we present our revised editorial agenda that will guide our priorities for the editorial processing of article submissions in the year(s) to come. The editorial agenda consists of five key thematic areas, each featuring carefully selected bullet points outlining our key research priorities. We set the context for each of these thematic areas by positioning them in relation to some of the research we have published in recent years.",
-        "url": "https://doi.org/10.1080/21670811.2025.2474530",
-        "trend_score": 0.473
-      },
-      {
-        "doi": "10.1080/21670811.2025.2601961",
-        "title": "Self-Censorship in Journalism: The Role of Emotional, Professional, and Institutional Factors",
-        "authors": [
-          "Oscar Björkenfeldt"
-        ],
-        "year": 2025,
-        "publication_date": "2025-12-12",
-        "citation_count": 8,
-        "topics": [
-          "Journalism",
-          "Online harassment",
-          "Self-censorship",
-          "Journalistic practice"
-        ],
-        "abstract": "This study investigates the multidimensional factors that shape self-censorship among journalists in the context of online harassment, with particular emphasis on emotional and psychological reactions, professional adaptation mechanisms, and structural support. Drawing on survey data from nearly 3,000 Swedish journalists, the findings show that internalized emotional responses—especially health-related consequences and anticipated regret—are the most decisive predictors of precautionary restraint. While attributes such as professional pride and perceived internal strength offer partial protection, the normalization of harassment within journalistic culture—often framed as adaptation—appears to reinforce rather than mitigate self-censorship. Structural support shows mixed effects: perceived judicial protection is associated with reduced self-censorship, collegial support shows more modest protective associations, and employer support fails to show a significant relationship. These results indicate that self-censorship is not merely a professional strategy, but an affectively driven adjustment shaped by broader organizational and cultural conditions. The study contributes to emerging debates on digital hostility and democratic resilience by clarifying how emotional anticipation interacts with structural vulnerabilities to constrain editorial autonomy.",
-        "url": "https://doi.org/10.1080/21670811.2025.2601961",
-        "trend_score": 0.461
-      },
-      {
-        "doi": "10.1080/21670811.2024.2427036",
-        "title": "Dominant Disciplinary and Thematic Approaches to Automated Fact-Checking: A Scoping Review and Reflection",
-        "authors": [
-          "Lasha Kavtaradze"
-        ],
-        "year": 2025,
-        "publication_date": "2025-01-08",
-        "citation_count": 13,
-        "topics": [
-          "Automated journalism",
-          "Fact-checking",
-          "Artificial intelligence in journalism",
-          "Misinformation"
-        ],
-        "abstract": "As artificial intelligence (AI) has become pervasive in journalistic production, the influence of algorithms on media practices has grown. We must always consider the interdisciplinary character of such sociotechnical systems. Otherwise, disciplinary discrepancies might impede the further development of these technologies. This article examines the emerging phenomenon of automated fact-checking in the context of information disorder and the growing demand for scalable solutions for information verification. Here, I identify the dominant disciplinary approaches and themes in research through a scoping review of 199 paper abstracts. My analysis shows that the literature on automated fact-checking is dominated by computer science, while the media perspective remains overlooked. Thematically, abstracts mostly concern the purpose and scope of such systems, their key components, tasks, features, and limits. Based on disciplinary and thematic analysis, I make a distinction between a computational and journalistic understanding of automated fact-checking and offer an interdisciplinary understanding of it. I argue for emphasizing the mundane use of AI technologies instead of striving for the epistemic authority of algorithms by anthropomorphizing them. This study offers the journalism research community new insights into emerging media technologies while suggesting a realistic research agenda for computer scientists by the interdisciplinary conception of automated fact-checking.",
-        "url": "https://doi.org/10.1080/21670811.2024.2427036",
-        "trend_score": 0.457
-      },
-      {
-        "doi": "10.1080/21670811.2024.2436548",
-        "title": "The Relationship Between Incidental News Exposure and Political Participation: A Cross-Country, Multilevel Analysis",
-        "authors": [
-          "Jörg Matthes",
-          "Alon Zoizner",
-          "Andreas Nanz",
-          "David Nicolas Hopmann",
-          "Yannis Theocharis",
-          "Selina Noetzel"
-        ],
-        "year": 2025,
-        "publication_date": "2025-02-16",
-        "citation_count": 12,
-        "topics": [
-          "Political participation",
-          "Incidental news exposure",
-          "Political news",
-          "Cross-national comparison"
-        ],
-        "abstract": "In the modern, networked information environment, incidental exposure (IE) to political news is often theorized to benefit democracy, particularly by fueling political participation. Using cross-national survey data with more than 28,000 respondents from seventeen countries, we distinguished between first-level IE (i.e., the mere scanning of incidentally encountered information) and second-level IE (i.e., effortful processing of incidentally encountered information). We found that first-level IE was negatively related to political participation carried out through social media, while second-level IE was positively associated to both social media-based and offline participation. Furthermore, we found that the association between first-level IE and offline participation turned significantly positive for the healthiest democracies. Overall, findings suggest that the participatory role of first-level IE depend on the current quality state of a democracy.",
-        "url": "https://doi.org/10.1080/21670811.2024.2436548",
-        "trend_score": 0.441
       },
       {
         "doi": "10.1080/21670811.2025.2532509",
@@ -2780,7 +2817,35 @@
         ],
         "abstract": "This study utilizes the concept of “media capture” as a theoretical framework to explore the political and economic control exerted over the media landscape in Morocco. It expands the analysis to include emerging forms of media capture, particularly with the rise of digital platforms and the influence of global tech giants like Google and Meta. These new dimensions of capture transcend traditional notions of media control based solely on economic and political factors and venture into what Nechushtai describes as “infrastructural capture.” News organizations have become dependent on and therefore captured by these platforms for their operations, through the provision of tools for news production, audience analytics, and marketing insights, as much as they are dependent on funding sources and regulatory bodies. To examine the impact of infrastructural capture on Morocco’s media, we conducted in-depth semi-structured interviews with 15 prominent media practitioners. The findings indicate that in a media landscape that is already burdened by substantial political and economic constraints, infrastructural capture worsens the fragility of media business models and significantly impacts the quality of news content.",
         "url": "https://doi.org/10.1080/21670811.2025.2532509",
-        "trend_score": 0.409
+        "trend_score": 0.405
+      },
+      {
+        "doi": "10.1080/21670811.2025.2602870",
+        "title": "How Does GenAI “See” Climate Change: Exploring the Challenges and Opportunities of GenAI for Climate Visual Journalism",
+        "authors": [
+          "Saffron J. O’Neill",
+          "Veronica White",
+          "Tristan J. B. Cann",
+          "Felix M. Simon",
+          "Alastair Johnstone-Hack",
+          "Simon Puttock",
+          "Sylvia Hayes",
+          "Oliver Blewett",
+          "Chico Q. Camargo",
+          "Travis Coan"
+        ],
+        "year": 2025,
+        "publication_date": "2025-12-19",
+        "citation_count": 7,
+        "topics": [
+          "Generative AI",
+          "Climate change communication",
+          "Visual journalism",
+          "Artificial intelligence in journalism"
+        ],
+        "abstract": "Visualising climate change is a challenge for journalists. Climate images can be clichéd, disconnected and even divergent from information communicated by other modalities (such as text); and can represent a missed opportunity to engage audiences. Generative AI could potentially provide transformative opportunities to visually illustrate climate news. However, risks may include reinforcing stereotyped, inaccurate or unethical visual content, with knock-on effects on audience trust and public informedness. Working as a transdisciplinary team of social scientists, computer scientists and journalists, we co-produced three studies designed to represent a spectrum of potential future engagement with generative AI technology. We prompted five generative AI tools (ChatGPT, Stable Diffusion, Midjourney, Microsoft Copilot, Generative AI by Getty Images) with seven typical climate news topics (climate change, flooding, heatwave, migration, Net Zero, COP26, nature) via three prompt styles (simple, detailed, story). These results indicate that there are substantial barriers for generative AI tools to create meaningful images for climate-related stories. We reflect on the implications of these results for both researchers and journalists; in terms of the evolving eye-witnessing role of photojournalism in an age of AI and misinformation, and in how such images may act to constrain transformative climate action.",
+        "url": "https://doi.org/10.1080/21670811.2025.2602870",
+        "trend_score": 0.403
       },
       {
         "doi": "10.1080/21670811.2026.2626737",
@@ -2801,7 +2866,7 @@
         ],
         "abstract": "While TikTok is rapidly growing as a source of news for young people, they appear to have limited interest in news from traditional sources on the platform. Exploring whether there is a place for professional news within TikTok, we seek to capture young people’s experience of TikTok in all its complexity. Our non-news centric approach enabled us to identify one overarching experience: temporality – summarized as the ambivalent experience of concurrent enjoyment and retrospective regret - and four interrelated experiential dimensions: spatiality (TikTok as a place to escape to); positionality (being validated by one’s personal feed), non-sociality (relieved from the duty to interact with social contacts), and disembodiment (being “off” for a while). Our results suggest that while there is potential for professional news media to connect with young people on TikTok by providing engaging, valuable and reliable content that fulfils their informational needs – rather than merely entertaining or distracting them – adhering too closely to the “spirit” of TikTok risks diluting the distinctive role professional news media plays for them: being a readily available, dependable source when they need it.",
         "url": "https://doi.org/10.1080/21670811.2026.2626737",
-        "trend_score": 0.392
+        "trend_score": 0.386
       },
       {
         "doi": "10.1080/21670811.2026.2623275",
@@ -2820,7 +2885,7 @@
         ],
         "abstract": "Publishers have both principled and practical reasons to want to disentangle themselves from platforms and the companies behind them, but in most cases do not prioritize this, because there are other things they want more, in particular audience reach and incremental revenue. That is the hypothesis I offer here, where I briefly outline why the fraught entanglements that publishers and journalists often express their frustration with are often in practice reproduced, reinforced, and replicated. I Illustrate how publishers exercise the agency they have (despite the pronounced structural asymmetry between most publishers and many platforms) with the example of the BBC and the New York Times, both unusually privileged publishers who despite the agency their strong position enables continue to engage. I suggest such continued engagement is not hypocrisy, but an example of how publishers navigate complex tradeoffs, choosing “freedom to” leverage platform opportunities for audience reach and revenue over “freedom from” platform dependencies and the accompanying contingency. My hypothesis is that most publishers, their principled objections notwithstanding, in practice continue to work with platforms because they have other priorities they value more than disentanglement, and suggest the balance between entanglement and disentanglement is an important area for further empirical work.",
         "url": "https://doi.org/10.1080/21670811.2026.2623275",
-        "trend_score": 0.382
+        "trend_score": 0.377
       },
       {
         "doi": "10.1080/21670811.2025.2472313",
@@ -2842,26 +2907,28 @@
         ],
         "abstract": "The Internet and particularly social media offer opportunities for exposure to political information even when individuals were not looking for such information. This phenomenon is called incidental exposure to news (IE). However, whether individuals thoroughly process such incidentally encountered information (second-level IE) or whether they just skim and skip such information online (first-level IE) is theorized to affect political outcomes differently. In this study, we investigate how crucial political predispositions (i.e., political interest and intentional news avoidance) as well as how perceptions of content characteristics predict the two levels of IE. We conducted two two-wave panel surveys (N1 = 524, N2 = 897). Across both studies, we found that political interest increases second-level IE over time while intentional news avoidance did not affect the two levels. In Study 2, we found that personal relevance of IE content boosts second-level IE while perceiving content as cross-cutting fosters first-level IE. Implications are discussed.",
         "url": "https://doi.org/10.1080/21670811.2025.2472313",
-        "trend_score": 0.378
+        "trend_score": 0.375
       },
       {
-        "doi": "10.1080/21670811.2025.2610612",
-        "title": "Conceptualising Youth Media Strategies: Balancing Platforms, Profiles, and People",
+        "doi": "10.1080/21670811.2025.2604740",
+        "title": "Inequalities in Offline and Online News Media Environments Across Six Countries: The Role of Social Class and Interest in News",
         "authors": [
-          "Vilde Schanke Sundet"
+          "Antonis Kalogeropoulos",
+          "Richard Fletcher",
+          "Rasmus Kleis Nielsen"
         ],
         "year": 2026,
-        "publication_date": "2026-01-07",
+        "publication_date": "2026-01-05",
         "citation_count": 6,
         "topics": [
-          "Public service media",
-          "Social media platforms",
-          "Media use",
-          "News production"
+          "Digital news consumption",
+          "Digital divide",
+          "News media",
+          "Digital inequality"
         ],
-        "abstract": "Young people’s media consumption has shifted from traditional mass media towards social media, fostering an industry view of youth as a “lost generation” and promoting media organisations to broaden their presence across platforms. However, platform expansion comes with risks, and many now take a more cautious approach. This article draws on interviews with twenty Norwegian media executives to explore strategies for reaching young audiences with and without third-party platforms. The article identifies three common strategies for engaging youth, conceptualised as the three Ps: Platforms, Profiles, and People. Across these Ps, there is a prevalent perception that young people constitute a distinct media generation, necessitating new editorial Practices (a fourth P) to ensure they are informed, engaged, and entertained. The article also highlights a Catch-22 dilemma: media organisations must balance democratic responsibility with the need to engage youth. This emphasises the urgent need for media organisations to navigate these challenges to remain relevant and trustworthy for future generations.",
-        "url": "https://doi.org/10.1080/21670811.2025.2610612",
-        "trend_score": 0.363
+        "abstract": "In this article, we present a comparative analysis of inequalities in online and offline news media systems across a strategic sample of six countries. Using survey data from 10 annual Digital News Report surveys (2015–2024), we compare inequalities in news use in traditional offline and online news media environments over time among internet users. Our results show that: (1) across all countries in our sample, the online news environment is more unequal than offline in terms of the number of news sources used, (2) a substantial share of the online sample does not access any news online, and (3) that education is a key driver of these inequalities. In most instances across ten annual surveys in six countries, education is a significantly stronger predictor of online news use over offline news use across all countries. However, (4) we find a mixed picture regarding the role of interest in news in fuelling inequalities. Although the ability to access news online benefits many people, these findings suggest that the ongoing shift towards more online news environments could widen the gaps between the information rich and the information poor and reinforce longstanding social inequalities in news consumption.",
+        "url": "https://doi.org/10.1080/21670811.2025.2604740",
+        "trend_score": 0.357
       },
       {
         "doi": "10.1080/21670811.2025.2452873",
@@ -2883,119 +2950,45 @@
         ],
         "abstract": "Violence against journalists is on the increase around the world: murders, physical assaults, verbal abuse, etc. (Brambila and Hughes Citation2019; Waisbord Citation2020). As this has been more likely to occur in countries in extreme risk situations (Frère Citation2015), the situation in Belgium has never quite been a cause for concern. However, in recent years, Belgian journalists have also been experiencing situations of violence. In a national survey, 5069 Belgian journalists were questioned, 27.5% of whom responded. This article focuses on three specific points: (a) considering the importance of diverse forms of violence (intimidation, verbal violence, physical assault and sexual transgressive behaviours); (b) identifying to what extent certain social and professional identities are more affected, by looking at the gender, age and professional status; (c) analysing the psychological, physical, professional, and legal consequences of this violence and the ways in which journalists react to and cope. Our contribution suggests to study violence against journalists as a whole, not just in public terms but also organisational terms. Finally, we discuss the different dimensions of violence: the experience of, the production of, the resignation to, and the resistance to violence in journalism.",
         "url": "https://doi.org/10.1080/21670811.2025.2452873",
-        "trend_score": 0.358
+        "trend_score": 0.355
       },
       {
-        "doi": "10.1080/21670811.2025.2602870",
-        "title": "How Does GenAI “See” Climate Change: Exploring the Challenges and Opportunities of GenAI for Climate Visual Journalism",
+        "doi": "10.1080/21670811.2025.2567342",
+        "title": "‘It’s All About Money’ – News Users’ Folk Theory of Audience Data Utilisation in Journalism",
         "authors": [
-          "Saffron J. O’Neill",
-          "Veronica White",
-          "Tristan J. B. Cann",
-          "Felix M. Simon",
-          "Alastair Johnstone-Hack",
-          "Simon Puttock",
-          "Sylvia Hayes",
-          "Oliver Blewett",
-          "Chico Q. Camargo",
-          "Travis Coan"
+          "Liisa Ovaska"
         ],
         "year": 2025,
-        "publication_date": "2025-12-19",
-        "citation_count": 6,
+        "publication_date": "2025-09-29",
+        "citation_count": 7,
         "topics": [
-          "Generative AI",
-          "Climate change communication",
-          "Visual journalism",
-          "Artificial intelligence in journalism"
+          "Audience engagement",
+          "Journalism",
+          "Digital media",
+          "Audience perception"
         ],
-        "abstract": "Visualising climate change is a challenge for journalists. Climate images can be clichéd, disconnected and even divergent from information communicated by other modalities (such as text); and can represent a missed opportunity to engage audiences. Generative AI could potentially provide transformative opportunities to visually illustrate climate news. However, risks may include reinforcing stereotyped, inaccurate or unethical visual content, with knock-on effects on audience trust and public informedness. Working as a transdisciplinary team of social scientists, computer scientists and journalists, we co-produced three studies designed to represent a spectrum of potential future engagement with generative AI technology. We prompted five generative AI tools (ChatGPT, Stable Diffusion, Midjourney, Microsoft Copilot, Generative AI by Getty Images) with seven typical climate news topics (climate change, flooding, heatwave, migration, Net Zero, COP26, nature) via three prompt styles (simple, detailed, story). These results indicate that there are substantial barriers for generative AI tools to create meaningful images for climate-related stories. We reflect on the implications of these results for both researchers and journalists; in terms of the evolving eye-witnessing role of photojournalism in an age of AI and misinformation, and in how such images may act to constrain transformative climate action.",
-        "url": "https://doi.org/10.1080/21670811.2025.2602870",
+        "abstract": "Journalism scholars have extensively explored the implications of audience analytics for journalistic work and content. However, the audience’s perspective on this issue has received relatively little scholarly attention. This study investigates news users’ understandings of the role of audience data in journalism by employing folk theories as an analytical approach. In particular, it highlights news users’ beliefs regarding why audience data are collected and the resulting implications for journalism. The research material consists of five focus group interviews and instant messaging group chats conducted with 21 readers of the Finnish tabloid Iltalehti. The findings reveal that participants primarily perceive the utilisation of audience data as commercially driven. Consequently, in their view, this influences journalists’ relationships with both advertisers and audiences, as well as the production of journalistic content. Notably, news users associate the increased influence of advertisers and news business owners with the utilisation of user data, leading to a heightened commercial role for the audience. Furthermore, they see that commercial motivations negatively impact the quality of journalistic content. This research highlights the complex interplay among audience data, commercial interests, and journalistic practices, emphasising the need for a more nuanced understanding of audience analytics in contemporary journalism.",
+        "url": "https://doi.org/10.1080/21670811.2025.2567342",
         "trend_score": 0.35
       },
       {
-        "doi": "10.1080/21670811.2024.2434917",
-        "title": "Communicating a Local Journalism Crisis Online: How Media Workers Frame Industry Changes",
+        "doi": "10.1080/21670811.2025.2564165",
+        "title": "Is TikTok News Less “News-Like”? Investigating News Organizations’ Stories on TikTok and Their Alignment/ Divergence with Traditional News Values, Norms, Routines, and Roles",
         "authors": [
-          "Errol Salamon"
+          "Shangyuan Wu"
         ],
         "year": 2025,
-        "publication_date": "2025-01-08",
-        "citation_count": 9,
+        "publication_date": "2025-09-24",
+        "citation_count": 7,
         "topics": [
-          "Local journalism",
-          "Labor unions",
-          "Frame analysis",
-          "Digital communication"
+          "TikTok",
+          "News organizations",
+          "News values",
+          "Journalistic practice"
         ],
-        "abstract": "This article examines how newsworkers’ trade unions framed industry and newswork changes on their websites and Twitter in the United States between 2015 and 2022 as unionization increased. Grounded in critical political economy of journalism and social movement studies of industrial relations, this study conducts a frame analysis of unionization announcements (N = 141) from the Writers Guild of America, East, and The NewsGuild. This analysis is supported by interviews (N = 32) with unionized newsworkers and a union organizer. Unionization announcements are aimed at employers, newsworkers, and the general public. This article builds an integrated conceptual framework on how unions use online communicative framing to strategically express a local journalism crisis narrative online in these announcements and the internal organizational process shaping their narrative. The analysis reveals a hybrid union-oriented narrative, reflecting unions’ unique circumstances and heterogeneous perceptions of industry and workforce changes. This narrative blends elements from the competing business-oriented, financialization, and labor-oriented narratives, emphasizing labor concerns. These findings offer insights into unions’ conciliatory communication strategies that have the potential to shape their power struggles with management. They highlight the need to consider the influence of online organizing and social media on framing narratives since the digital era.",
-        "url": "https://doi.org/10.1080/21670811.2024.2434917",
-        "trend_score": 0.316
-      },
-      {
-        "doi": "10.1080/21670811.2026.2752405",
-        "title": "AI for Democracy? How Public Service Media Around the World Use Artificial Intelligence to Produce Journalism",
-        "authors": [
-          "Kate Wright",
-          "Melissa Terras"
-        ],
-        "year": 2026,
-        "publication_date": "2026-11-11",
-        "citation_count": 2,
-        "topics": [
-          "Public service media",
-          "Artificial intelligence in journalism",
-          "Journalistic practice",
-          "Democratic discourse"
-        ],
-        "abstract": "We examine how public service media (PSM) around the world use AI to assist journalism production. Using surveys, organizational documents, and interviews with senior managers from PSMs in Africa, Asia, Europe, Oceania, and the Caribbean, we map which AI tools PSMs use, how they use them, and how they navigate the relationship between efficiency, PSM values, and their broader democratic purpose. We analyze participating PSMs’ use of AI in transcription, image generation/editing, and content customization for online and social media. Other uses, including translation, synthetic voices, and Retrieval-Augmented Generation, AI “presenters,” and facial recognition, are also discussed. We argue that participants’ uses of AI, and the tools they deploy, are not particularly distinctive: a key driver is also time and cost savings. However, we argue that the use of AI by these PSMs does involve uniquely complex challenges relating to marked tensions between efficiency objectives and PSM values, between PSM values themselves, and between PSMs’ efforts to fulfil their statutory obligations to audiences and their broader democratic mission. This study provides the first broadly-based international study on PSMs’ use of AI, highlighting the difficulties they face in safeguarding democratic journalistic values despite rising costs and budget cuts.",
-        "url": "https://doi.org/10.1080/21670811.2026.2752405",
-        "trend_score": 0.313
-      },
-      {
-        "doi": "10.1080/21670811.2025.2485257",
-        "title": "Are News Media Biting Hard Enough? Public Watchdog Role Expectations and Performance Evaluations in the Era of Big Tech",
-        "authors": [
-          "Alexandra Schwinges",
-          "Toni G.L.A. van der Meer",
-          "Rens Vliegenthart"
-        ],
-        "year": 2025,
-        "publication_date": "2025-03-31",
-        "citation_count": 8,
-        "topics": [
-          "Journalism",
-          "Digital platforms",
-          "Media trust",
-          "Public opinion"
-        ],
-        "abstract": "In the digital age, concerns have been raised about journalism’s watchdog role over Big Tech corporations in particular. Exploring the evolving watchdog role of journalism from an audience perspective, we examine audience expectations and performance evaluations towards news media’s role in Big Tech accountability. Drawing upon a cross-national online survey (n = 2737) conducted in the Netherlands, Germany, France, United Kingdom, United States, Poland, and India, we demonstrate how journalism’s monitorial role towards Big Tech differs from its traditional watchdog role. Compared to the media’s traditional watchdog role, audiences’ higher expectations towards the media’s critical scrutiny of Big Tech go more persistently unfulfilled, highlighting the particularly complex challenge in holding these powerful digital players accountable. These expectation-performance evaluation discrepancies positively correlate with perceptions of the media’s relative role in Big Tech accountability and general media trust. Additionally, we show how discrepancies are associated with traditional news consumption, while social media news consumers’ expectations are more frequently met by their performance evaluations. Overall, our study rehearses the importance scholars, and not least publics, place on the role of news media for Big Tech accountability, and the need to further adapt specialized digital accountability reporting.",
-        "url": "https://doi.org/10.1080/21670811.2025.2485257",
-        "trend_score": 0.31
-      },
-      {
-        "doi": "10.1080/21670811.2026.2700592",
-        "title": "“Transparency is More Than a Label”: Audiences’ Information Needs for AI Use Disclosures in News",
-        "authors": [
-          "Hannes Cools",
-          "Sophie Morosoli",
-          "Laurens Naudts",
-          "Karthikeya Puttur Venkatraj",
-          "Claes H. de Vreese",
-          "Natali Helberger"
-        ],
-        "year": 2026,
-        "publication_date": "2026-08-01",
-        "citation_count": 3,
-        "topics": [
-          "Artificial intelligence in journalism",
-          "Generative AI",
-          "Journalism",
-          "Trust"
-        ],
-        "abstract": "This study evaluates the role of disclosure transparency in rebuilding trust in journalism amid the increasing integration of generative AI (GenAI) tools in news production. While AI technologies enhance journalistic workflows by automating and augmenting content creation, they also introduce opacity in professional decisions, complicating traditional disclosure transparency norms and its practices. The paper maps citizens’ perceptions regarding disclosure transparency of AI use in journalism, addressing two key themes: (1) the practical information needs of news consumers about AI-generated content and (2) the specific rationales when exposed to (disclosures of) AI-generated news content. Through qualitative focus groups (N = 21), the exploratory research reveals a strong demand for clear, visible, and detailed disclosures about AI-generated content. Participants emphasized the necessity of including general source references akin to traditional authorship attributions, explicitly stating AI involvement - for example, a label such as ‘generated by AI’ alongside author and publication details. Visual indicators like logos or watermarks in contrasting colors were preferred to ensure AI disclosures are noticeable and not easily overlooked. This study contributes to developing more granular audience-centered, practical guidelines for AI transparency in journalism that goes beyond the mere ‘label’, emphasizing that effective disclosure transparency requires more than simply ‘informing’ audiences.",
-        "url": "https://doi.org/10.1080/21670811.2026.2700592",
-        "trend_score": 0.308
+        "abstract": "TikTok is increasingly used by young people to obtain the news, and news organizations have utilized it to reinvent themselves to reach millions of followers. There are concerns, however, that news on TikTok is more sensationalist and frivolous, and hinders journalism from playing its public service role. This study investigates if established legacy news organizations adapting to TikTok logics have indeed unanchored their news from traditional news values, norms, routines and roles and whether or not that is concerning, through a content analysis of 200 TikTok videos produced by 10 leading news organizations on that platform. Results show these news outlets continuing to adhere to their news agendas to present stories on both hard and soft news topics relevant to their audiences. There is also, notably, a tendency towards increasing the shareability of stories, where narratives feature a “human interest” element to focus on human impacts and appeal to emotions. That said, stories have mostly seen journalists remain objective, and transparent in revealing their sources and processes. Of concern however is news on TikTok tending to present singular sides to stories. More should also be done to feature voices of ordinary people; “government” continues to be their most cited source.",
+        "url": "https://doi.org/10.1080/21670811.2025.2564165",
+        "trend_score": 0.347
       }
     ]
   }
