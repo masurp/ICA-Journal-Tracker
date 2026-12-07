@@ -62,8 +62,7 @@ function topicColor(topic) {
 function renderTopics(topics) {
   if (!topics || topics.length === 0) return '';
   const chips = topics.slice(0, 3).map(topic => {
-    const { bg, text } = topicColor(topic);
-    return `<span class="topic-chip" data-topic="${escapeHtml(topic)}" style="background:${bg};color:${text}" title="Search all papers tagged '${escapeHtml(topic)}'">${escapeHtml(topic)}</span>`;
+    return `<span class="topic-chip" data-topic="${escapeHtml(topic)}" title="Search all papers tagged '${escapeHtml(topic)}'">${escapeHtml(topic)}</span>`;
   });
   return `<div class="paper-topics">${chips.join('')}</div>`;
 }
@@ -84,18 +83,38 @@ const byCitations = (a, b) => (b.citation_count || 0) - (a.citation_count || 0);
 const byNewest = (a, b) => String(b.publication_date || b.year || '').localeCompare(String(a.publication_date || a.year || ''));
 const byTrend = (a, b) => (b.trend_score ?? -1) - (a.trend_score ?? -1) || byCitations(a, b);
 
-function renderCard(paper, rank, { terms = null } = {}) {
+function formatPubDate(paper) {
+  const d = paper.publication_date ? new Date(`${paper.publication_date}T00:00:00`) : null;
+  if (!d || isNaN(d)) return String(paper.year || '—');
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+function renderPaperActions(paper) {
+  const doiAttr = escapeHtml(paper.doi || '');
+  const saved = isSaved(paper.doi);
+  return `
+        <div class="paper-actions">
+          <button class="card-cite-btn cite-btn" data-doi="${doiAttr}" title="Copy APA citation">Cite</button>
+          <button class="icon-btn save-btn${saved ? ' is-saved' : ''}" data-doi="${doiAttr}" aria-pressed="${saved}" aria-label="${saved ? 'Remove from reading list' : 'Save to reading list'}" title="${saved ? 'Remove from reading list' : 'Save to reading list'}">${ICONS.bookmark}</button>
+          <button class="paper-details-btn" data-doi="${doiAttr}">${paper.abstract ? 'Abstract' : 'Details'}</button>
+        </div>`;
+}
+
+// `latest` cards are sorted by date: no rank, the full publication date instead
+// of the year, and no citation count while it is still zero.
+function renderCard(paper, rank, { terms = null, latest = false, showRank = !latest } = {}) {
   const rankStr = String(rank).padStart(2, '0');
-  const yearStr = paper.year || '—';
+  const yearStr = latest ? formatPubDate(paper) : (paper.year || '—');
   const citStr = paper.citation_count != null ? paper.citation_count.toLocaleString() : '—';
+  const showCitations = !latest || paper.citation_count > 0;
   const journalStr = paper._journalName
     ? `<span class="meta-badge meta-badge-journal">${escapeHtml(paper._journalName)}</span>`
     : '';
-  const doiAttr = escapeHtml(paper.doi || '');
+  const isNew = newDois.has((paper.doi || '').toLowerCase());
 
   return `
-    <article class="paper-card">
-      <span class="paper-rank">${rankStr}</span>
+    <article class="paper-card${showRank ? '' : ' no-rank'}">
+      ${showRank ? `<span class="paper-rank">${rankStr}</span>` : ''}
       ${renderTopics(paper.topics)}
       <div class="paper-title">
         <a href="${escapeHtml(paper.url)}" target="_blank" rel="noopener noreferrer">
@@ -103,14 +122,17 @@ function renderCard(paper, rank, { terms = null } = {}) {
         </a>
       </div>
       <div class="paper-authors">${renderAuthorLinks(paper.authors, terms)}</div>
+      ${paper._reasons ? `<div class="match-reason">Matches ${paper._reasons.map(r => `<strong>${escapeHtml(r)}</strong>`).join(', ')}</div>` : ''}
       ${terms ? renderAbstractSnippet(paper, terms) : ''}
       <div class="paper-footer">
         <div class="paper-meta">
+          ${isNew ? '<span class="meta-badge new-badge" title="Added since your last visit">New</span>' : ''}
           <span class="meta-badge">${yearStr}</span>
-          <span class="meta-badge">${citStr} citations</span>
+          ${showCitations ? `<span class="meta-badge">${citStr} citation${paper.citation_count === 1 ? '' : 's'}</span>` : ''}
+          ${paper.is_oa ? '<span class="meta-badge oa-badge" title="Free to read">Open access</span>' : ''}
           ${journalStr}
         </div>
-        ${paper.abstract ? `<button class="paper-details-btn" data-doi="${doiAttr}" aria-label="Show abstract">Abstract</button>` : ''}
+        ${renderPaperActions(paper)}
       </div>
     </article>
   `;
@@ -125,7 +147,7 @@ function indexPaper(paper) {
 }
 
 function openPaperModal(doi) {
-  const paper = paperIndex.get(doi.toLowerCase());
+  const paper = getPaper(doi);
   if (!paper) return;
 
   const yearStr = paper.year || '—';
@@ -134,6 +156,16 @@ function openPaperModal(doi) {
   const abstractHtml = paper.abstract
     ? `<p class="modal-abstract">${escapeHtml(paper.abstract)}</p>`
     : `<p class="modal-abstract modal-abstract-empty">No abstract available.</p>`;
+  const doiAttr = escapeHtml(paper.doi || '');
+  const saved = isSaved(paper.doi);
+  // Only offer a separate free link when it leads somewhere other than the DOI page
+  const freeLink = paper.is_oa && paper.oa_url && paper.oa_url !== paper.url
+    ? `<a class="action-btn" href="${escapeHtml(paper.oa_url)}" target="_blank" rel="noopener noreferrer">Free full text ↗</a>`
+    : '';
+  const followChips = [
+    ...(paper.topics || []).map(t => renderFollowChip('topics', t)),
+    ...(paper.authors || []).map(a => renderFollowChip('authors', a)),
+  ].join('');
 
   const modal = document.getElementById('paper-modal');
   document.getElementById('modal-title').textContent = paper.title;
@@ -141,11 +173,20 @@ function openPaperModal(doi) {
   document.getElementById('modal-meta').innerHTML = `
     <span class="meta-badge">${yearStr}</span>
     <span class="meta-badge">${citStr} citations</span>
+    ${paper.is_oa ? '<span class="meta-badge oa-badge">Open access</span>' : ''}
     ${paper._journalName ? `<span class="meta-badge meta-badge-journal">${escapeHtml(paper._journalName)}</span>` : ''}
   `;
   document.getElementById('modal-topics').innerHTML = topicsHtml;
   document.getElementById('modal-abstract-wrap').innerHTML = abstractHtml;
-  document.getElementById('modal-link').href = paper.url || '#';
+  document.getElementById('modal-follow').innerHTML = followChips
+    ? `<div class="modal-follow-label">Follow topics and authors</div><div class="follow-chips">${followChips}</div>`
+    : '';
+  document.getElementById('modal-actions').innerHTML = `
+    <a class="action-btn action-primary" href="${escapeHtml(paper.url || '#')}" target="_blank" rel="noopener noreferrer">Open paper ↗</a>
+    ${freeLink}
+    <button class="action-btn cite-btn" data-doi="${doiAttr}">Copy APA citation</button>
+    <button class="action-btn save-btn${saved ? ' is-saved' : ''}" data-doi="${doiAttr}" aria-pressed="${saved}">${ICONS.bookmark}<span class="btn-text">${saved ? 'Saved' : 'Save'}</span></button>
+  `;
 
   modal.classList.add('open');
   document.body.style.overflow = 'hidden';
@@ -167,12 +208,13 @@ function initModal() {
 
     const showMore = e.target.closest('.show-more-btn');
     if (showMore) {
-      const container = showMore.closest('.section-col') || showMore.parentElement;
+      const container = showMore.closest('.section-col, .paper-list') || showMore.parentElement;
       const hiddenSlots = [...container.querySelectorAll('.paper-slot[hidden]')];
-      hiddenSlots.slice(0, SHOW_MORE_STEP).forEach(s => s.removeAttribute('hidden'));
+      const step = Number(showMore.dataset.step) || SHOW_MORE_STEP;
+      hiddenSlots.slice(0, step).forEach(s => s.removeAttribute('hidden'));
       const remaining = container.querySelectorAll('.paper-slot[hidden]').length;
       if (remaining === 0) showMore.remove();
-      else showMore.textContent = `Show ${Math.min(SHOW_MORE_STEP, remaining)} more`;
+      else showMore.textContent = `Show ${Math.min(step, remaining)} more`;
     }
   });
   document.addEventListener('keydown', e => {
@@ -183,13 +225,13 @@ function initModal() {
 const INITIAL_VISIBLE = 6;
 const SHOW_MORE_STEP = 4;
 
-function renderPapersWithShowMore(papers) {
+function renderPapersWithShowMore(papers, cardOptions = {}, { initial = INITIAL_VISIBLE, step = SHOW_MORE_STEP } = {}) {
   const html = papers.map((p, i) =>
-    `<div class="paper-slot"${i >= INITIAL_VISIBLE ? ' hidden' : ''}>${renderCard(p, i + 1)}</div>`
+    `<div class="paper-slot"${i >= initial ? ' hidden' : ''}>${renderCard(p, i + 1, cardOptions)}</div>`
   ).join('');
-  const remaining = papers.length - INITIAL_VISIBLE;
+  const remaining = papers.length - initial;
   if (remaining <= 0) return html;
-  return html + `<button class="show-more-btn">Show ${Math.min(SHOW_MORE_STEP, remaining)} more</button>`;
+  return html + `<button class="show-more-btn" data-step="${step}">Show ${Math.min(step, remaining)} more</button>`;
 }
 
 // Trending is the default view, unless a journal has too few trending papers to fill it
@@ -237,7 +279,7 @@ function renderCiteSection(data, journalId, journalColor) {
 function renderLatestSection(data, journalColor) {
   const papers = data.sections?.[LATEST_SECTION.key] || [];
   const cardsHtml = papers.length > 0
-    ? renderPapersWithShowMore(papers)
+    ? renderPapersWithShowMore(papers, { latest: true })
     : '<div class="empty-card">No data available</div>';
 
   return `
@@ -774,7 +816,7 @@ async function renderOverview(seq) {
     <div class="overview-view">
       <div class="overview-header">
         <h2 class="overview-title">All Journals — Overview</h2>
-        <p class="overview-sub">Top papers across all ${totalJournals} journals &nbsp;·&nbsp; <button class="trends-anchor-btn" id="trends-anchor-btn">Keyword Trends ↓</button></p>
+        <p class="overview-sub">Top papers across all ${totalJournals} journals${totalNewCount() ? ` &nbsp;·&nbsp; <span class="new-note">${totalNewCount()} new since your last visit</span>` : ''} &nbsp;·&nbsp; <button class="trends-anchor-btn" id="trends-anchor-btn">Keyword Trends ↓</button></p>
       </div>
       <div class="sections-grid">
         ${renderLatestSection(overviewData, accentColor)}
@@ -1169,6 +1211,7 @@ function renderSearchResults() {
     <div class="search-results-header">
       <div class="search-results-count">
         ${results.length} paper${results.length !== 1 ? 's' : ''}${matching} ${scope}
+        ${params.q ? renderFollowChip('topics', params.q.replace(/"/g, '').trim()) : ''}
       </div>
       <div class="search-filter-tabs" role="group" aria-label="Filter results">${tabsHtml}</div>
       <div class="search-controls">
@@ -1204,6 +1247,498 @@ function updateSearchParams(changes) {
   navigate({ ...currentRoute, ...changes }, { replace: true });
 }
 
+// ── Browser storage ──────────────────────────────────────────────────────────
+// Saved papers, follows and the "seen" list live in this browser's localStorage
+// only. Nothing is sent anywhere. All access is wrapped: storage can be blocked.
+
+const store = {
+  get(key, fallback) {
+    try {
+      const raw = localStorage.getItem(`jt.${key}`);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch { return fallback; }
+  },
+  set(key, value) {
+    try { localStorage.setItem(`jt.${key}`, JSON.stringify(value)); } catch { /* lasts for this page view */ }
+  },
+};
+
+const cssEscape = value => (window.CSS?.escape ? CSS.escape(value) : String(value).replace(/["\\]/g, '\\$&'));
+
+// A paper by DOI: fresh data when its journal is loaded, else the saved copy
+function getPaper(doi) {
+  const key = (doi || '').toLowerCase();
+  return paperIndex.get(key) || savedPapers.get(key) || null;
+}
+
+let toastTimer = null;
+function toast(message) {
+  let el = document.getElementById('toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'toast';
+    el.className = 'toast';
+    el.setAttribute('role', 'status');
+    document.body.appendChild(el);
+  }
+  el.textContent = message;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2000);
+}
+
+const ICONS = {
+  bookmark: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2-6.5 4.2v-16a1 1 0 0 1 1-1z"/></svg>',
+};
+
+// ── New since last visit ─────────────────────────────────────────────────────
+// For each journal the browser remembers which DOIs were in `latest`. Papers
+// not in that list on a later visit are marked new. The list to compare against
+// is frozen per tab session (max 12 h), so the markers survive reloads and
+// navigation during a visit while localStorage already holds the current state.
+
+const NEW_BASELINE_TTL = 12 * 60 * 60 * 1000;
+const seenLatest = store.get('seen', {});   // journal id → DOIs, kept current
+const newBaseline = loadNewBaseline();      // what "seen" was when this visit began
+const newDois = new Set();
+const newCounts = {};                        // journal id → number of new papers
+
+function loadNewBaseline() {
+  try {
+    const saved = JSON.parse(sessionStorage.getItem('jt.baseline'));
+    if (saved && Date.now() - saved.at < NEW_BASELINE_TTL) return saved.seen;
+  } catch { /* fall through */ }
+  const seen = store.get('seen', {});
+  try { sessionStorage.setItem('jt.baseline', JSON.stringify({ at: Date.now(), seen })); } catch { /* ignore */ }
+  return seen;
+}
+
+function trackNewPapers(journalId, data) {
+  const latest = (data.sections?.latest || []).map(p => (p.doi || '').toLowerCase()).filter(Boolean);
+  const before = newBaseline[journalId];
+  if (before) {
+    const known = new Set(before);
+    const fresh = latest.filter(doi => !known.has(doi));
+    fresh.forEach(doi => newDois.add(doi));
+    newCounts[journalId] = fresh.length;
+  }
+  seenLatest[journalId] = latest;
+  store.set('seen', seenLatest);
+  refreshNewBadges();
+}
+
+function totalNewCount() {
+  return Object.values(newCounts).reduce((sum, n) => sum + n, 0);
+}
+
+function refreshNewBadges() {
+  const setBadge = (el, count) => {
+    el.hidden = !count;
+    el.textContent = count ? `${count} new` : '';
+    el.title = count ? `${count} new paper${count !== 1 ? 's' : ''} since your last visit` : '';
+  };
+  document.querySelectorAll('[data-new-journal]').forEach(el => setBadge(el, newCounts[el.dataset.newJournal] || 0));
+  document.querySelectorAll('[data-new-publisher]').forEach(el => {
+    const pub = publishers.find(p => p.id === el.dataset.newPublisher);
+    setBadge(el, (pub?.journals || []).reduce((sum, j) => sum + (newCounts[j.id] || 0), 0));
+  });
+}
+
+// ── Saved papers (reading list) ──────────────────────────────────────────────
+
+const savedPapers = new Map(  // doi → paper (+ _journalName, _savedAt)
+  store.get('saved', []).filter(p => p?.doi).map(p => [p.doi.toLowerCase(), p])
+);
+
+const isSaved = doi => savedPapers.has((doi || '').toLowerCase());
+
+function toggleSaved(doi) {
+  const key = doi.toLowerCase();
+  if (savedPapers.has(key)) {
+    savedPapers.delete(key);
+  } else {
+    const paper = getPaper(key);
+    if (!paper) return;
+    savedPapers.set(key, { ...paper, _savedAt: Date.now() });
+  }
+  store.set('saved', [...savedPapers.values()]);
+  const saved = savedPapers.has(key);
+  document.querySelectorAll(`.save-btn[data-doi="${cssEscape(doi)}"]`).forEach(btn => setSaveButtonState(btn, saved));
+  refreshSavedCount();
+  toast(saved ? 'Saved to your reading list' : 'Removed from your reading list');
+}
+
+function setSaveButtonState(btn, saved) {
+  btn.classList.toggle('is-saved', saved);
+  btn.setAttribute('aria-pressed', String(saved));
+  const label = saved ? 'Remove from reading list' : 'Save to reading list';
+  btn.setAttribute('aria-label', label);
+  btn.title = label;
+  const text = btn.querySelector('.btn-text');
+  if (text) text.textContent = saved ? 'Saved' : 'Save';
+}
+
+function refreshSavedCount() {
+  const el = document.getElementById('saved-count');
+  if (!el) return;
+  el.textContent = savedPapers.size;
+  el.hidden = savedPapers.size === 0;
+}
+
+function savedList() {
+  // Prefer fresh data (current citation counts) when the journal is loaded
+  return [...savedPapers.values()]
+    .sort((a, b) => (b._savedAt || 0) - (a._savedAt || 0))
+    .map(p => ({ ...p, ...(paperIndex.get(p.doi.toLowerCase()) || {}) }));
+}
+
+function renderSavedView() {
+  const papers = savedList();
+  const main = document.getElementById('main-content');
+  const body = papers.length
+    ? `<div class="paper-list">${renderPapersWithShowMore(papers, { showRank: false }, { initial: 20, step: 20 })}</div>`
+    : `<div class="empty-card">Nothing saved yet. Use the bookmark button on any paper to add it here.</div>`;
+  main.innerHTML = `
+    <div class="list-view">
+      <div class="overview-header">
+        <h2 class="overview-title">Reading list</h2>
+        <p class="overview-sub">${papers.length} saved paper${papers.length !== 1 ? 's' : ''} · kept in this browser only, nothing is sent anywhere</p>
+      </div>
+      <details class="how-it-works"${papers.length ? '' : ' open'}>
+        <summary>How the reading list works</summary>
+        <ul>
+          <li>Click the bookmark on any paper, on a card or in its detail view, to save it here. Click it again to remove it.</li>
+          <li>Export the list as BibTeX or RIS to import it into Zotero or another reference manager, or copy it as APA references.</li>
+          <li>The list is kept in this browser only. It is not sent anywhere and not synced to your other devices, and clearing your browser data deletes it.</li>
+        </ul>
+        <a href="privacy.html">Privacy policy</a>
+      </details>
+      ${papers.length ? `<div class="list-actions">
+        <button class="action-btn" data-export="bibtex">Export BibTeX</button>
+        <button class="action-btn" data-export="ris">Export RIS</button>
+        <button class="action-btn" data-export="apa">Copy all as APA</button>
+      </div>` : ''}
+      ${body}
+    </div>
+  `;
+}
+
+// ── Citations ────────────────────────────────────────────────────────────────
+
+const NAME_PARTICLES = new Set(['van', 'von', 'de', 'der', 'den', 'del', 'della', 'di', 'da', 'dos', 'du', 'la', 'le', 'ten', 'ter', 'bin', 'al']);
+
+// "Alice Emily Marwick" → { family: "Marwick", given: "Alice Emily" }.
+// Lowercase particles before the last word stay with the family name (van der Meer).
+function splitName(name) {
+  const parts = String(name).trim().split(/\s+/);
+  if (parts.length < 2) return { family: parts[0] || '', given: '' };
+  let start = parts.length - 1;
+  while (start > 1 && NAME_PARTICLES.has(parts[start - 1]) ) start--;
+  return { family: parts.slice(start).join(' '), given: parts.slice(0, start).join(' ') };
+}
+
+function initials(given) {
+  return given.split(/\s+/).filter(Boolean)
+    .map(part => part.split('-').filter(Boolean).map(piece => `${piece[0].toUpperCase()}.`).join('-'))
+    .join(' ');
+}
+
+function apaAuthors(paper) {
+  const names = (paper.authors || []).map(name => {
+    const { family, given } = splitName(name);
+    return given ? `${family}, ${initials(given)}` : family;
+  });
+  if (!names.length) return '';
+  // The data stores a capped author list; say so instead of pretending it is complete
+  if ((paper.author_count || 0) > names.length) return `${names.join(', ')}, et al.`;
+  if (names.length === 1) return names[0];
+  if (names.length === 2) return `${names[0]}, & ${names[1]}`;
+  return `${names.slice(0, -1).join(', ')}, & ${names[names.length - 1]}`;
+}
+
+function pageRange(paper) {
+  if (paper.first_page && paper.last_page) return `${paper.first_page}–${paper.last_page}`;
+  if (paper.first_page) return /^\d+$/.test(paper.first_page) ? paper.first_page : `Article ${paper.first_page}`;
+  return '';
+}
+
+// APA 7 reference as { text, html }; the html version carries the italics
+function apaCitation(paper) {
+  const authors = apaAuthors(paper);
+  const year = `(${paper.year || 'n.d.'}).`;
+  const title = (paper.title || '').trim();
+  const titleEnd = /[.?!]$/.test(title) ? '' : '.';
+  const journal = paper._journalName || '';
+  const volume = paper.volume || '';
+  const issue = paper.issue ? `(${paper.issue})` : '';
+  const pages = pageRange(paper);
+  const doi = paper.doi ? `https://doi.org/${paper.doi}` : (paper.url || '');
+
+  const build = (italic, esc) => {
+    const authorPart = authors ? esc(authors.endsWith('.') ? authors : `${authors}.`) : '';
+    let source = '';
+    if (journal) {
+      source = italic(esc(journal) + (volume ? `, ${esc(volume)}` : '')) + esc(issue) + (pages ? `, ${esc(pages)}` : '') + '.';
+    }
+    return [authorPart, esc(year), esc(title + titleEnd), source, esc(doi)].filter(Boolean).join(' ');
+  };
+  return {
+    text: build(s => s, s => s),
+    html: build(s => `<i>${s}</i>`, escapeHtml),
+  };
+}
+
+function copyRich(text, html) {
+  if (navigator.clipboard?.write && window.ClipboardItem) {
+    return navigator.clipboard.write([new ClipboardItem({
+      'text/plain': new Blob([text], { type: 'text/plain' }),
+      'text/html': new Blob([html], { type: 'text/html' }),
+    })]).catch(() => navigator.clipboard.writeText(text));
+  }
+  return navigator.clipboard?.writeText(text) ?? Promise.reject(new Error('no clipboard'));
+}
+
+function copyCitation(doi) {
+  const paper = getPaper(doi);
+  if (!paper) return;
+  const { text, html } = apaCitation(paper);
+  copyRich(text, html)
+    .then(() => toast('APA citation copied'))
+    .catch(() => window.prompt('Copy this citation:', text));
+}
+
+function bibtexKey(paper, used) {
+  const ascii = s => s.normalize('NFD').replace(/[^\x00-\x7f]/g, '').replace(/[^A-Za-z0-9]/g, '').toLowerCase();
+  const family = ascii(splitName(paper.authors?.[0] || 'anon').family) || 'anon';
+  const word = ascii((paper.title || '').split(/\s+/).find(w => ascii(w).length > 3) || '');
+  const base = `${family}${paper.year || ''}${word}`;
+  let key = base;
+  for (let i = 2; used.has(key); i++) key = `${base}${i}`;
+  used.add(key);
+  return key;
+}
+
+function toBibtex(papers) {
+  const used = new Set();
+  const esc = s => String(s).replace(/([&%$#_])/g, '\\$1');
+  return papers.map(paper => {
+    const authors = (paper.authors || []).map(name => {
+      const { family, given } = splitName(name);
+      return given ? `${family}, ${given}` : family;
+    });
+    if ((paper.author_count || 0) > authors.length) authors.push('others');
+    const pages = paper.first_page && paper.last_page ? `${paper.first_page}--${paper.last_page}` : (paper.first_page || '');
+    const fields = [
+      ['author', authors.join(' and ')],
+      ['title', `{${esc(paper.title || '')}}`],
+      ['journal', esc(paper._journalName || '')],
+      ['year', paper.year],
+      ['volume', paper.volume],
+      ['number', paper.issue],
+      ['pages', pages],
+      ['doi', paper.doi],
+      ['url', paper.url],
+    ].filter(([, value]) => value);
+    return `@article{${bibtexKey(paper, used)},\n${fields.map(([k, v]) => `  ${k} = {${v}}`).join(',\n')}\n}`;
+  }).join('\n\n') + '\n';
+}
+
+function toRis(papers) {
+  return papers.map(paper => [
+    'TY  - JOUR',
+    ...(paper.authors || []).map(name => {
+      const { family, given } = splitName(name);
+      return `AU  - ${given ? `${family}, ${given}` : family}`;
+    }),
+    `TI  - ${paper.title || ''}`,
+    paper._journalName && `JO  - ${paper._journalName}`,
+    paper.year && `PY  - ${paper.year}`,
+    paper.volume && `VL  - ${paper.volume}`,
+    paper.issue && `IS  - ${paper.issue}`,
+    paper.first_page && `SP  - ${paper.first_page}`,
+    paper.last_page && `EP  - ${paper.last_page}`,
+    paper.doi && `DO  - ${paper.doi}`,
+    paper.url && `UR  - ${paper.url}`,
+    paper.abstract && `AB  - ${paper.abstract.replace(/\s+/g, ' ')}`,
+    'ER  - ',
+  ].filter(Boolean).join('\r\n')).join('\r\n\r\n') + '\r\n';
+}
+
+function downloadFile(filename, content, type) {
+  const url = URL.createObjectURL(new Blob([content], { type }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportSaved(format) {
+  const papers = savedList();
+  if (!papers.length) return;
+  if (format === 'bibtex') downloadFile('reading-list.bib', toBibtex(papers), 'application/x-bibtex');
+  else if (format === 'ris') downloadFile('reading-list.ris', toRis(papers), 'application/x-research-info-systems');
+  else {
+    const cites = papers.map(apaCitation);
+    copyRich(cites.map(c => c.text).join('\n\n'), cites.map(c => `<p>${c.html}</p>`).join(''))
+      .then(() => toast(`${papers.length} citation${papers.length !== 1 ? 's' : ''} copied`))
+      .catch(() => toast('Copying is not available in this browser'));
+  }
+}
+
+// ── Following (topics and authors) ───────────────────────────────────────────
+
+const follows = { topics: [], authors: [], ...store.get('follows', {}) };
+
+const sameText = (a, b) => a.toLowerCase() === b.toLowerCase();
+const isFollowing = (kind, value) => follows[kind].some(v => sameText(v, value));
+
+function toggleFollow(kind, value) {
+  value = value.trim();
+  if (!value || !follows[kind]) return;
+  const following = isFollowing(kind, value);
+  follows[kind] = following
+    ? follows[kind].filter(v => !sameText(v, value))
+    : [...follows[kind], value];
+  store.set('follows', follows);
+  document.querySelectorAll(`.follow-chip[data-kind="${kind}"]`).forEach(chip => {
+    if (sameText(chip.dataset.value, value)) setFollowChipState(chip, !following);
+  });
+  toast(following ? `Unfollowed ${value}` : `Following ${value}`);
+}
+
+function setFollowChipState(chip, following) {
+  chip.classList.toggle('is-following', following);
+  chip.setAttribute('aria-pressed', String(following));
+  chip.title = following ? 'Click to unfollow' : 'Click to follow';
+}
+
+function renderFollowChip(kind, value) {
+  const following = isFollowing(kind, value);
+  return `<button class="follow-chip${following ? ' is-following' : ''}" data-kind="${kind}" data-value="${escapeHtml(value)}" aria-pressed="${following}" title="${following ? 'Click to unfollow' : 'Click to follow'}"><span class="follow-mark" aria-hidden="true"></span>${escapeHtml(value)}</button>`;
+}
+
+// A followed topic matches a paper's topic keywords or its title; an author matches by name
+function buildFollowMatcher() {
+  const topicTests = follows.topics.map(topic => ({ label: topic, re: termRegex(topic.toLowerCase()) }));
+  const authorSet = new Map(follows.authors.map(a => [a.toLowerCase(), a]));
+  return paper => {
+    const reasons = [];
+    for (const { label, re } of topicTests) {
+      if (re.test(paper.title || '') || (paper.topics || []).some(t => re.test(t))) reasons.push(label);
+    }
+    for (const name of paper.authors || []) {
+      const followed = authorSet.get(name.toLowerCase());
+      if (followed) reasons.push(followed);
+    }
+    return reasons;
+  };
+}
+
+async function renderFollowingView(seq) {
+  const main = document.getElementById('main-content');
+  const count = follows.topics.length + follows.authors.length;
+  if (count && !allJournals().every(j => dataCache[j.id])) {
+    main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Collecting papers across all journals…</p></div>`;
+  }
+  if (count) {
+    await loadAllJournals();
+    if (seq !== renderSeq) return;
+    ensureSearchIndex();
+  }
+
+  let papers = [];
+  if (count) {
+    const match = buildFollowMatcher();
+    for (const { paper } of searchIndex) {
+      const reasons = match(paper);
+      if (reasons.length) papers.push({ ...paper, _reasons: reasons });
+    }
+    papers.sort(byNewest);
+  }
+
+  const manageChips = [
+    ...follows.topics.map(t => ['topics', t]),
+    ...follows.authors.map(a => ['authors', a]),
+  ].map(([kind, value]) =>
+    `<span class="follow-item"><span class="follow-kind">${kind === 'topics' ? 'Topic' : 'Author'}</span>${escapeHtml(value)}<button class="follow-remove" data-kind="${kind}" data-value="${escapeHtml(value)}" aria-label="Unfollow ${escapeHtml(value)}">✕</button></span>`
+  ).join('');
+
+  let body;
+  if (!count) {
+    body = `<div class="empty-card">You are not following anything yet.</div>`;
+  } else if (!papers.length) {
+    body = `<div class="empty-card">No papers match what you follow at the moment.</div>`;
+  } else {
+    body = `<div class="paper-list">${renderPapersWithShowMore(papers, { latest: true }, { initial: 20, step: 20 })}</div>`;
+  }
+
+  main.innerHTML = `
+    <div class="list-view">
+      <div class="overview-header">
+        <h2 class="overview-title">Following</h2>
+        <p class="overview-sub">Newest papers across all ${allJournals().length} journals that match your topics and authors · kept in this browser only</p>
+      </div>
+      <details class="how-it-works"${count ? '' : ' open'}>
+        <summary>How following works</summary>
+        <ul>
+          <li>Follow topics and authors to get one list of matching papers from all ${allJournals().length} journals, newest first.</li>
+          <li>To follow: open a paper (Abstract button) and pick its topics or authors, click Follow next to the result count of a search, or type a topic below.</li>
+          <li>A topic matches papers that have it as a topic keyword or in the title. An author matches by name.</li>
+          <li>To stop following, click the ✕ next to an entry.</li>
+          <li>Your choices are kept in this browser only. They are not sent anywhere and not synced to your other devices, and clearing your browser data deletes them.</li>
+        </ul>
+        <a href="privacy.html">Privacy policy</a>
+      </details>
+      <div class="follow-manage">
+        ${manageChips}
+        <form class="follow-add" id="follow-add-form">
+          <input type="text" id="follow-add-input" placeholder="Add a topic, e.g. privacy" aria-label="Add a topic to follow" autocomplete="off" />
+          <button type="submit" class="action-btn">Follow</button>
+        </form>
+      </div>
+      ${count ? `<p class="list-count">${papers.length} matching paper${papers.length !== 1 ? 's' : ''}</p>` : ''}
+      ${body}
+    </div>
+  `;
+}
+
+// ── Actions shared by cards, the paper pop-up and the list views ─────────────
+
+function initPaperActions() {
+  document.addEventListener('click', e => {
+    const save = e.target.closest('.save-btn[data-doi]');
+    if (save) { toggleSaved(save.dataset.doi); return; }
+
+    const cite = e.target.closest('.cite-btn[data-doi]');
+    if (cite) { copyCitation(cite.dataset.doi); return; }
+
+    const chip = e.target.closest('.follow-chip[data-kind]');
+    if (chip) { toggleFollow(chip.dataset.kind, chip.dataset.value); return; }
+
+    const remove = e.target.closest('.follow-remove[data-kind]');
+    if (remove) {
+      toggleFollow(remove.dataset.kind, remove.dataset.value);
+      if (currentRoute.view === 'following') renderFollowingView(++renderSeq);
+      return;
+    }
+
+    const exportBtn = e.target.closest('[data-export]');
+    if (exportBtn) exportSaved(exportBtn.dataset.export);
+  });
+
+  document.addEventListener('submit', e => {
+    if (e.target.id !== 'follow-add-form') return;
+    e.preventDefault();
+    const value = document.getElementById('follow-add-input').value.trim();
+    if (!value) return;
+    if (!isFollowing('topics', value)) toggleFollow('topics', value);
+    renderFollowingView(++renderSeq);
+  });
+}
+
 // ── Data loading ─────────────────────────────────────────────────────────────
 
 const journalRequests = {}; // journal id → in-flight fetch, shared by concurrent callers
@@ -1219,6 +1754,7 @@ function fetchJournalData(journal) {
       .then(data => {
         dataCache[journal.id] = data;
         indexJournalData(data, journal.name);
+        trackNewPapers(journal.id, data);
         return data;
       })
       .finally(() => { delete journalRequests[journal.id]; });
@@ -1244,6 +1780,8 @@ function indexJournalData(data, journalName) {
 //   (no hash)                overview
 //   #/journal/<id>           journal view
 //   #/search?q=…&section=…&journal=…&from=…&to=…&sort=…
+//   #/saved                  reading list
+//   #/following              papers matching followed topics and authors
 
 const SEARCH_DEFAULTS = { q: '', section: 'all', journal: '', from: '', to: '', sort: 'relevance' };
 
@@ -1262,10 +1800,12 @@ function parseRoute(hash = location.hash) {
     for (const [key, fallback] of Object.entries(SEARCH_DEFAULTS)) route[key] = params.get(key) ?? fallback;
     return route;
   }
+  if (parts[0] === 'saved' || parts[0] === 'following') return { view: parts[0] };
   return { view: 'overview' };
 }
 
 function routeToHash(route) {
+  if (route.view === 'saved' || route.view === 'following') return `#/${route.view}`;
   if (route.view === 'journal') return `#/journal/${encodeURIComponent(route.journalId)}`;
   if (route.view === 'search') {
     const params = new URLSearchParams();
@@ -1290,10 +1830,21 @@ function searchFor(query) {
   navigate({ ...SEARCH_DEFAULTS, view: 'search', q: query });
 }
 
+// Overview, Following and Saved are tabs without a publisher
+function setActiveViewTab(view) {
+  for (const name of ['overview', 'following', 'saved']) {
+    const btn = document.getElementById(`${name}-btn`);
+    if (!btn) continue;
+    btn.classList.toggle('active', name === view);
+    btn.setAttribute('aria-selected', String(name === view));
+  }
+}
+
 function renderRoute(route) {
   const seq = ++renderSeq;
   closePaperModal();
   const input = document.getElementById('search-input');
+  setActiveViewTab(route.view);
 
   if (route.view === 'search') {
     currentRoute = route;
@@ -1305,6 +1856,18 @@ function renderRoute(route) {
 
   clearTimeout(searchDebounce);
   if (input) input.value = '';
+
+  if (route.view === 'saved' || route.view === 'following') {
+    currentRoute = lastBrowseRoute = route;
+    renderedHash = location.hash;
+    activeJournalId = activePublisherId = null;
+    setActivePublisherTab(null);
+    document.getElementById('journal-tabs').innerHTML = '';
+    document.documentElement.style.setProperty('--journal-color', 'var(--accent)');
+    if (route.view === 'saved') renderSavedView();
+    else renderFollowingView(seq);
+    return;
+  }
 
   if (route.view === 'journal') {
     const publisher = publishers.find(p => p.journals.some(j => j.id === route.journalId));
@@ -1352,7 +1915,9 @@ function initNavigation() {
     if (select) updateSearchParams({ [select.dataset.param]: select.value });
   });
 
-  document.getElementById('overview-btn')?.addEventListener('click', () => navigate({ view: 'overview' }));
+  for (const view of ['overview', 'following', 'saved']) {
+    document.getElementById(`${view}-btn`)?.addEventListener('click', () => navigate({ view }));
+  }
 }
 
 // ── App State ────────────────────────────────────────────────────────────────
@@ -1415,8 +1980,12 @@ async function init() {
     initSubscribe();
     initSearch();
     initModal();
+    initPaperActions();
     initNavigation();
+    refreshSavedCount();
     renderRoute(parseRoute());
+    // Returning visitors: load every journal in the background so the "new" counts are complete
+    if (Object.keys(newBaseline).length) loadAllJournals();
   } catch (err) {
     showError(`Failed to load journal config: ${err.message}`);
   }
@@ -1492,9 +2061,21 @@ function renderPublisherTabs() {
     >
       <span class="pub-name">${escapeHtml(p.name)}</span>
       <span class="pub-count">${p.journals.length}</span>
+      <span class="new-count" data-new-publisher="${escapeHtml(p.id)}" hidden></span>
     </button>
   `).join('');
-  nav.innerHTML = overviewBtn + pubBtns;
+  const personalBtns = `
+    <span class="nav-spacer" aria-hidden="true"></span>
+    <button class="publisher-btn" role="tab" id="following-btn" style="--pub-color: var(--accent)" aria-selected="false">
+      <span class="pub-name">Following</span>
+    </button>
+    <button class="publisher-btn" role="tab" id="saved-btn" style="--pub-color: var(--accent)" aria-selected="false">
+      <span class="pub-name">Saved</span>
+      <span class="pub-count" id="saved-count" hidden></span>
+    </button>
+  `;
+  nav.innerHTML = overviewBtn + pubBtns + personalBtns;
+  refreshNewBadges();
 
   nav.querySelectorAll('.publisher-btn[data-publisher-id]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1526,8 +2107,10 @@ function renderJournalTabs(publisher) {
     >
       <span class="tab-short">${escapeHtml(j.short)}</span>
       <span class="tab-name">${escapeHtml(j.name)}</span>
+      <span class="new-count" data-new-journal="${escapeHtml(j.id)}" hidden></span>
     </button>
   `).join('');
+  refreshNewBadges();
 
   nav.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => navigate({ view: 'journal', journalId: btn.dataset.journalId }));

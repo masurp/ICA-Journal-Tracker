@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy — Journal Tracker</title>
+  <script>
+    // Same theme as the main page: saved choice, else the OS setting
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css?v=2026-12-07f" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-title-group">
+        <a class="header-home" href="./"><span class="header-title">Journal Tracker</span></a>
+        <p class="header-sub">Most cited &amp; latest papers across 25 comm journals — updated weekly</p>
+      </div>
+      <a class="action-btn" href="./">← Back to the tracker</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <article class="prose">
+      <h1>Privacy policy</h1>
+      <p class="prose-meta">Last updated: 7 December 2026</p>
+
+      <p class="prose-lead">
+        Journal Tracker does not collect, store or share any personal data about its visitors.
+        There are no accounts, no cookies, no analytics and no advertising. The features that
+        remember something about you (your reading list, the topics and authors you follow, and
+        the “new” markers) keep that information in your own browser and nowhere else.
+      </p>
+
+      <h2>Who is responsible</h2>
+      <p>
+        This site is a non-commercial project built and maintained by Philipp K. Masur.
+        For questions about this policy, use the contact details on
+        <a href="https://www.philippmasur.de" target="_blank" rel="noopener">philippmasur.de</a>.
+      </p>
+
+      <h2>What happens when you open the site</h2>
+      <p>
+        The site consists of static files hosted on GitHub Pages, a service of GitHub, Inc. (USA).
+        As with any website, your browser sends your IP address and some technical details
+        (browser type, the page requested) to the host so that the page can be delivered. GitHub
+        may keep these in server logs for security and operational purposes. I have no access to
+        these logs and cannot see who visits the site. The legal basis is the legitimate interest
+        in delivering a website securely (Art. 6(1)(f) GDPR). Details are in the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub privacy statement</a>.
+      </p>
+      <p>
+        Everything the page needs (scripts, styles, fonts and the paper data) is loaded from this
+        site itself. No third-party services are contacted when you browse: no font providers,
+        no content delivery networks, no trackers, no embedded media.
+      </p>
+
+      <h2>Cookies and tracking</h2>
+      <p>
+        The site sets no cookies and uses no analytics, fingerprinting or tracking of any kind.
+        I do not know how many people visit, what they search for, or which papers they open.
+      </p>
+
+      <h2>Features that remember things in your browser</h2>
+      <p>
+        Some features need to remember something between visits. They use your browser's
+        local storage, a small store that belongs to this site on your device. This information
+        never leaves your device: it is not sent to me, to GitHub, or to anyone else, and it
+        is not synced between your devices or browsers.
+      </p>
+
+      <h3>Saved (reading list)</h3>
+      <p>
+        The bookmark button on a paper adds it to your reading list, which you find under the
+        <a href="./#/saved">Saved</a> tab. From there you can export the list as BibTeX or RIS for a reference
+        manager such as Zotero, or copy it as APA references. The browser stores the details of each
+        saved paper (title, authors, journal, year, abstract, link) and when you saved it.
+        To remove a paper, click its bookmark again.
+      </p>
+
+      <h3>Following</h3>
+      <p>
+        You can follow topics and authors. The <a href="./#/following">Following</a> tab then shows the newest papers
+        across all journals that match them. You follow a topic or author from a paper's detail
+        view, with the Follow button on a search, or by typing a topic on the Following page.
+        The browser stores only the list of topic and author names you chose. The matching happens
+        in your browser; your choices are not transmitted. To stop following, click the ✕ next to
+        an entry on the Following page.
+      </p>
+
+      <h3>“New since your last visit”</h3>
+      <p>
+        So that the site can mark papers that were added since you last came, the browser keeps a
+        list of the paper identifiers (DOIs) shown in each journal's “Latest” list at your previous
+        visit. This is stored automatically, without you switching it on. It contains no information
+        about you, only about which papers the site listed.
+      </p>
+
+      <h3>Light or dark theme</h3>
+      <p>
+        If you switch the theme with the sun/moon button, the browser remembers your choice.
+        Without a choice, the site follows your system setting and stores nothing.
+      </p>
+
+      <div class="prose-table-wrap">
+        <table class="prose-table">
+          <thead>
+            <tr><th>Stored item</th><th>Contains</th><th>Kept until</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>jt.saved</code></td><td>Papers on your reading list</td><td>You remove them or clear the data</td></tr>
+            <tr><td><code>jt.follows</code></td><td>Topics and authors you follow</td><td>You unfollow or clear the data</td></tr>
+            <tr><td><code>jt.seen</code></td><td>DOIs listed at your last visit</td><td>Replaced at each visit, or you clear the data</td></tr>
+            <tr><td><code>jt.baseline</code> (session)</td><td>Copy of the above for the current visit</td><td>You close the tab</td></tr>
+            <tr><td><code>theme</code></td><td>“light” or “dark”</td><td>You switch back to your system's theme or clear the data</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Storing this information is either necessary for a feature you asked for (reading list,
+        following, theme) or a low-impact convenience that stays on your device (“new” markers).
+        You can delete all of it at any time, here or through your browser's settings
+        (“clear site data”). The site keeps working without it.
+      </p>
+
+      <div class="prose-box">
+        <p id="stored-summary">Checking what this browser has stored…</p>
+        <button class="action-btn" id="clear-data-btn" type="button">Delete everything stored in this browser</button>
+      </div>
+
+      <h2>Search</h2>
+      <p>
+        Searching happens entirely in your browser, on data the page has already loaded.
+        Your search terms are not sent anywhere. They do appear in the page address
+        (for example <code>#/search?q=privacy</code>) so that you can bookmark or share a search;
+        this part of the address is not sent to the server.
+      </p>
+
+      <h2>Links to other sites</h2>
+      <p>
+        Paper titles link to the publisher via doi.org, author names link to a Google Scholar
+        search, and “Free full text” links lead to the open-access copy listed by OpenAlex.
+        Nothing is sent to those sites until you click such a link. From then on, their own
+        privacy policies apply. Copying a citation uses your clipboard only when you click the button.
+      </p>
+
+      <h2>RSS feeds</h2>
+      <p>
+        The feeds are static files on this site. If you subscribe, your feed reader requests
+        them from GitHub Pages in the same way a browser would; see “What happens when you open
+        the site” above.
+      </p>
+
+      <h2>Information about researchers shown on the site</h2>
+      <p>
+        The site displays bibliographic information about published journal articles: titles,
+        author names, abstracts, publication dates and citation counts. This comes from
+        <a href="https://openalex.org/" target="_blank" rel="noopener">OpenAlex</a>, an open catalogue of
+        scholarly works, and is refreshed weekly. It is shown on the basis of the legitimate
+        interest in making the published scholarly record easier to follow (Art. 6(1)(f) GDPR).
+        Topic keywords are generated by an AI model (Claude, by Anthropic) from each paper's title
+        and abstract; no information about visitors is involved.
+      </p>
+      <p>
+        If you are an author and something about your work is shown incorrectly, the lasting fix is
+        to correct the record at OpenAlex, since this site updates from there. You can also contact
+        me through the address above with a correction or objection.
+      </p>
+
+      <h2>Your rights</h2>
+      <p>
+        Under the GDPR you have the right to access, correct or erase personal data held about you,
+        to restrict or object to its processing, and to complain to a data protection authority.
+        As a visitor, there is nothing for me to hand over or erase: no data about you reaches me,
+        and what your browser stores is under your control (see the button above). For the hosting
+        logs, GitHub is the party to contact.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        If the site starts to handle data differently, this page will be updated and the date at
+        the top changed. The site's code is public, so every statement here can be checked in the
+        <a href="https://github.com/masurp/ICA-Journal-Tracker" target="_blank" rel="noopener">source on GitHub</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-text">No cookies, no tracking. Not affiliated with any publisher.</p>
+      <p class="footer-source"><a href="./">Back to the tracker</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var KEYS = ['jt.saved', 'jt.follows', 'jt.seen', 'theme'];
+      var summary = document.getElementById('stored-summary');
+      var btn = document.getElementById('clear-data-btn');
+
+      function read(key, fallback) {
+        try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch (e) { return fallback; }
+      }
+
+      function describe() {
+        var saved = read('jt.saved', []).length;
+        var follows = read('jt.follows', {});
+        var followed = (follows.topics || []).length + (follows.authors || []).length;
+        var seen = Object.keys(read('jt.seen', {})).length;
+        var theme = null;
+        try { theme = localStorage.getItem('theme'); } catch (e) {}
+        var parts = [];
+        if (saved) parts.push(saved + ' saved paper' + (saved !== 1 ? 's' : ''));
+        if (followed) parts.push(followed + ' followed topic' + (followed !== 1 ? 's' : '') + ' or author' + (followed !== 1 ? 's' : ''));
+        if (seen) parts.push('the “last visit” list for ' + seen + ' journal' + (seen !== 1 ? 's' : ''));
+        if (theme) parts.push('your theme choice (' + theme + ')');
+        summary.textContent = parts.length
+          ? 'This browser currently stores: ' + parts.join(', ') + '.'
+          : 'This browser currently stores nothing for this site.';
+        btn.disabled = !parts.length;
+      }
+
+      btn.addEventListener('click', function () {
+        if (!window.confirm('Delete your reading list, follows and other stored settings from this browser? This cannot be undone.')) return;
+        try {
+          KEYS.forEach(function (key) { localStorage.removeItem(key); });
+          sessionStorage.removeItem('jt.baseline');
+        } catch (e) {}
+        describe();
+      });
+
+      describe();
+    })();
+  </script>
+</body>
+</html>

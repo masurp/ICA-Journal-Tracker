@@ -1,3 +1,52 @@
+/* ── Fonts ────────────────────────────────────────────────────────────────── */
+/* Inter and JetBrains Mono (variable fonts, SIL Open Font License) are served
+   from this site, so no visitor data goes to a font provider. */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/inter-vietnamese.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/inter-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url('fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* ── Reset & Base ─────────────────────────────────────────────────────────── */
 
 *, *::before, *::after {
@@ -33,14 +82,12 @@
   --tooltip-bg: #1a1a26;
   --on-tint: #fff;
   --danger: #f87171;
-  --header-bg: linear-gradient(180deg, rgba(8,8,14,1) 0%, rgba(8,8,14,0.9) 100%);
-  --header-glow: rgba(79, 142, 247, 0.12);
-  --title-gradient: linear-gradient(135deg, #f0f0f8 30%, #8892a4 100%);
   --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
   --overlay: rgba(0, 0, 0, 0.7);
   --scroll-thumb: rgba(255, 255, 255, 0.1);
   --scroll-thumb-hover: rgba(255, 255, 255, 0.18);
   --heat: #6366f1;
+  --ok: #3ecf8e;
 
   /* Topic chip palette (indexed by hash in app.js) */
   --tc0-bg: rgba(79,142,247,0.18);  --tc0-text: #7eb8ff;
@@ -71,14 +118,12 @@
   --tooltip-bg: #ffffff;
   --on-tint: var(--text-primary);
   --danger: #c62828;
-  --header-bg: linear-gradient(180deg, #ffffff 0%, #f8f9fb 100%);
-  --header-glow: rgba(37, 99, 217, 0.07);
-  --title-gradient: linear-gradient(135deg, #14161f 30%, #5a6378 100%);
   --card-shadow: 0 2px 10px rgba(20, 24, 40, 0.07);
   --overlay: rgba(20, 24, 40, 0.35);
   --scroll-thumb: rgba(20, 24, 40, 0.15);
   --scroll-thumb-hover: rgba(20, 24, 40, 0.28);
   --heat: #4f46e5;
+  --ok: #0f8a5f;
 
   --tc0-bg: rgba(37,99,235,0.10);   --tc0-text: #1d4ed8;
   --tc1-bg: rgba(5,150,105,0.10);   --tc1-text: #047857;
@@ -118,57 +163,33 @@ a:hover {
 /* ── Header ────────────────────────────────────────────────────────────────── */
 
 .site-header {
-  background: var(--header-bg);
+  background: var(--bg);
   border-bottom: 1px solid var(--border);
-  padding: 2.5rem 1.5rem 2rem;
-  position: relative;
-  overflow: hidden;
-}
-
-.site-header::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 80% 60% at 50% -20%, var(--header-glow) 0%, transparent 70%);
-  pointer-events: none;
+  padding: 1.1rem 1.5rem;
 }
 
 .header-inner {
   max-width: 1280px;
   margin: 0 auto;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.75rem 1.25rem;
   flex-wrap: wrap;
 }
 
-.header-eyebrow {
-  display: block;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--journal-color);
-  margin-bottom: 0.4rem;
-  opacity: 0.9;
-}
-
 .header-title {
-  font-size: clamp(2rem, 5vw, 3.25rem);
-  font-weight: 900;
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.05;
-  background: var(--title-gradient);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  line-height: 1.1;
+  color: var(--text-primary);
 }
 
 .header-sub {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
   font-weight: 400;
 }
 
@@ -332,8 +353,7 @@ a:hover {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #3ecf8e;
-  box-shadow: 0 0 6px #3ecf8e;
+  background: var(--ok);
   flex-shrink: 0;
 }
 
@@ -424,6 +444,23 @@ a:hover {
 
 .journal-nav::-webkit-scrollbar { display: none; }
 
+/* Wide screens: wrap so every journal is visible. Narrow screens: one
+   scrolling row that fades out on the right to show there is more. */
+@media (min-width: 640px) {
+  .journal-nav {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
+@media (max-width: 639px) {
+  .journal-nav {
+    padding-right: 3rem;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+  }
+}
+
 .tab-btn {
   flex-shrink: 0;
   background: transparent;
@@ -453,7 +490,6 @@ a:hover {
   color: var(--on-tint);
   border-color: var(--journal-color);
   background: color-mix(in srgb, var(--journal-color) 15%, transparent);
-  box-shadow: 0 0 12px color-mix(in srgb, var(--journal-color) 25%, transparent);
 }
 
 .tab-short {
@@ -653,7 +689,6 @@ a:hover {
 .cite-toggle-btn.active {
   background: color-mix(in srgb, var(--toggle-color) 18%, transparent);
   color: var(--toggle-color);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--toggle-color) 20%, transparent);
 }
 
 /* ── ──────────────────────────────────────────────────────────────────────── */
@@ -747,21 +782,20 @@ a:hover {
 
 .topic-chip {
   display: inline-block;
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  padding: 0.2rem 0.55rem;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.15rem 0.55rem;
   border-radius: var(--radius-pill);
-  opacity: 0.9;
+  background: var(--surface-2);
+  color: var(--text-secondary);
   white-space: nowrap;
-  text-transform: uppercase;
   cursor: pointer;
-  transition: opacity var(--transition), filter var(--transition);
+  transition: color var(--transition), background var(--transition);
 }
 
 .topic-chip:hover {
-  opacity: 1;
-  filter: brightness(1.2);
+  color: var(--journal-color);
+  background: color-mix(in srgb, var(--journal-color) 12%, transparent);
 }
 
 .paper-title {
@@ -770,6 +804,10 @@ a:hover {
   line-height: 1.45;
   color: var(--text-primary);
   padding-right: 1.2rem; /* room for rank badge */
+}
+
+.paper-card.no-rank .paper-title {
+  padding-right: 0;
 }
 
 .paper-title a {
@@ -1140,7 +1178,6 @@ mark {
 .trends-toggle-btn.active {
   background: color-mix(in srgb, var(--accent) 18%, transparent);
   color: var(--accent);
-  box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 20%, transparent);
 }
 
 .chart-bars {
@@ -1272,7 +1309,8 @@ mark {
 
 /* ── Paper Details Button ─────────────────────────────────────────────────── */
 
-.paper-details-btn {
+.paper-details-btn,
+.card-cite-btn {
   background: transparent;
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
@@ -1284,11 +1322,11 @@ mark {
   cursor: pointer;
   white-space: nowrap;
   transition: color var(--transition), border-color var(--transition), background var(--transition);
-  margin-left: auto;
   flex-shrink: 0;
 }
 
-.paper-details-btn:hover {
+.paper-details-btn:hover,
+.card-cite-btn:hover {
   color: var(--journal-color);
   border-color: var(--journal-color);
   background: color-mix(in srgb, var(--journal-color) 8%, transparent);
@@ -1380,27 +1418,365 @@ mark {
   font-style: italic;
 }
 
-.modal-link-btn {
+.modal-follow:empty,
+.modal-actions:empty {
+  display: none;
+}
+
+.modal-follow-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.45rem;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.25rem;
+}
+
+/* ── Paper actions (cite, save) ───────────────────────────────────────────── */
+
+.paper-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.icon-btn svg,
+.action-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon-btn:hover {
+  color: var(--journal-color);
+  border-color: var(--border-hover);
+}
+
+.save-btn.is-saved {
+  color: var(--journal-color);
+}
+
+.save-btn.is-saved svg {
+  fill: currentColor;
+}
+
+.action-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  align-self: flex-start;
-  background: color-mix(in srgb, var(--accent) 15%, transparent);
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  background: transparent;
+  border: 1px solid var(--border-hover);
   border-radius: var(--radius-pill);
-  padding: 0.45rem 1.1rem;
-  font-size: 0.8rem;
+  padding: 0.4rem 0.95rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--text-secondary);
   text-decoration: none;
-  transition: background var(--transition), border-color var(--transition);
-  margin-top: 0.25rem;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
 }
 
-.modal-link-btn:hover {
-  background: color-mix(in srgb, var(--accent) 25%, transparent);
-  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+.action-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--text-muted);
   text-decoration: none;
+}
+
+.action-btn.action-primary {
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--accent);
+}
+
+.action-btn.action-primary:hover {
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.action-btn.save-btn.is-saved {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+/* ── Card badges ──────────────────────────────────────────────────────────── */
+
+.new-badge {
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-radius: var(--radius-pill);
+  padding: 0.1rem 0.45rem;
+  margin-right: 0.2rem;
+}
+
+.new-badge + .meta-badge::before {
+  content: none;
+}
+
+.oa-badge {
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--ok);
+}
+
+.match-reason {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.match-reason strong {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.new-note {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* "3 new" counters on publisher and journal tabs */
+.new-count {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border-radius: var(--radius-pill);
+  padding: 0.08rem 0.4rem;
+  white-space: nowrap;
+}
+
+.new-count[hidden],
+.pub-count[hidden] {
+  display: none;
+}
+
+.nav-spacer {
+  flex: 1 0 1rem;
+}
+
+/* ── Following ────────────────────────────────────────────────────────────── */
+
+.follow-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.follow-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: transparent;
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-pill);
+  padding: 0.18rem 0.6rem 0.18rem 0.45rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.follow-mark::before {
+  content: '+';
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.follow-chip:hover {
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+}
+
+.follow-chip.is-following {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.follow-chip.is-following .follow-mark::before {
+  content: '✓';
+  color: inherit;
+}
+
+.search-results-count .follow-chip {
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.search-results-count .follow-chip::before {
+  content: 'Follow';
+  font-weight: 600;
+}
+
+.search-results-count .follow-chip.is-following::before {
+  content: 'Following';
+}
+
+.search-results-count .follow-chip .follow-mark {
+  display: none;
+}
+
+.follow-manage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.follow-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--surface-2);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.35rem 0.25rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.follow-kind {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.follow-remove {
+  background: none;
+  border: none;
+  border-radius: 50%;
+  width: 1.2rem;
+  height: 1.2rem;
+  font-size: 0.6rem;
+  line-height: 1;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color var(--transition), background var(--transition);
+}
+
+.follow-remove:hover {
+  color: var(--text-primary);
+  background: var(--surface-2);
+}
+
+.follow-add {
+  display: inline-flex;
+  gap: 0.4rem;
+}
+
+.follow-add input {
+  width: 13rem;
+  max-width: 100%;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 0.38rem 0.85rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.follow-add input::placeholder {
+  color: var(--text-muted);
+}
+
+.follow-add input:focus {
+  border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
+}
+
+/* ── List views (Following, Saved) ────────────────────────────────────────── */
+
+.list-view {
+  max-width: 720px;
+  animation: fadeIn 0.25s ease;
+}
+
+.list-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.list-count {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.paper-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+/* ── Toast ────────────────────────────────────────────────────────────────── */
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 200;
+  transform: translate(-50%, 0.5rem);
+  background: var(--text-primary);
+  color: var(--bg);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--card-shadow);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
 }
 
 /* ── Footer ───────────────────────────────────────────────────────────────── */
@@ -1722,4 +2098,139 @@ mark {
 
 .hm-count {
   opacity: 0.9;
+}
+
+/* ── "How this works" notes (Following, Saved) ────────────────────────────── */
+
+.how-it-works {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.how-it-works summary {
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.how-it-works[open] summary {
+  margin-bottom: 0.5rem;
+}
+
+.how-it-works ul {
+  margin: 0.35rem 0 0.5rem 1.1rem;
+}
+
+.how-it-works a {
+  color: var(--accent);
+}
+
+/* ── Privacy page ─────────────────────────────────────────────────────────── */
+
+.header-home,
+.header-home:hover {
+  text-decoration: none;
+}
+
+.prose {
+  max-width: 68ch;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.prose h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.prose h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 2rem 0 0.5rem;
+}
+
+.prose h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 1.25rem 0 0.3rem;
+}
+
+.prose p {
+  margin-bottom: 0.75rem;
+}
+
+.prose a {
+  color: var(--accent);
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+.prose-meta {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+}
+
+.prose-lead {
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-top: 1.25rem;
+}
+
+.prose-table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.prose-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.prose-table th,
+.prose-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.prose-table th {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.prose-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  margin: 1.25rem 0;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
 }

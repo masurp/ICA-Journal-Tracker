@@ -39,7 +39,9 @@ TOPIC_CACHE_PATH = DATA_DIR / "topic_cache.json"
 ROWS = 50       # papers fetched per section
 TOP_N = 50      # papers stored per section
 OPENALEX_BASE = "https://api.openalex.org/works"
-OPENALEX_SELECT = "doi,title,authorships,publication_date,cited_by_count,abstract_inverted_index"
+# APA lists up to 20 authors before abbreviating
+MAX_AUTHORS = 20
+OPENALEX_SELECT = "doi,title,authorships,publication_date,cited_by_count,abstract_inverted_index,open_access,best_oa_location,biblio"
 
 # Trending: papers from the last 2 years, ranked by smoothed citations per month
 TRENDING_DAYS = 730
@@ -164,10 +166,18 @@ def parse_openalex_paper(item: dict) -> dict:
 
     authorships = item.get("authorships", [])
     authors = []
-    for a in authorships[:10]:
+    for a in authorships[:MAX_AUTHORS]:
         name = a.get("author", {}).get("display_name", "")
         if name:
             authors.append(name)
+
+    # Free-to-read copy, preferring a direct PDF over a landing page
+    open_access = item.get("open_access") or {}
+    best_location = item.get("best_oa_location") or {}
+    is_oa = bool(open_access.get("is_oa"))
+    oa_url = (best_location.get("pdf_url") or open_access.get("oa_url") or None) if is_oa else None
+
+    biblio = item.get("biblio") or {}
 
     pub_date = item.get("publication_date") or ""
     year = int(pub_date[:4]) if len(pub_date) >= 4 else None
@@ -180,12 +190,19 @@ def parse_openalex_paper(item: dict) -> dict:
         "doi": doi,
         "title": title,
         "authors": authors,
+        "author_count": len(authorships),  # authors is capped; citations need to know
         "year": year,
         "publication_date": pub_date or None,
         "citation_count": citations,
         "topics": [],
         "abstract": abstract,
         "url": f"https://doi.org/{doi}" if doi else "",
+        "is_oa": is_oa,
+        "oa_url": oa_url,
+        "volume": biblio.get("volume") or None,
+        "issue": biblio.get("issue") or None,
+        "first_page": biblio.get("first_page") or None,
+        "last_page": biblio.get("last_page") or None,
     }
 
 

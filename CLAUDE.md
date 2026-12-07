@@ -34,6 +34,8 @@ style.css           all styles (~1500 lines)
 data/journals.json  publisher + journal metadata (drives UI nav)
 data/<id>.json      paper data per journal (written by fetch script)
 data/topic_cache.json  DOI → LLM topics, persists across weekly runs (not loaded by the frontend)
+privacy.html        privacy policy (static, shares style.css; has its own `?v=` stamp and a small inline script)
+fonts/*.woff2       self-hosted Inter + JetBrains Mono (no requests to Google Fonts)
 feeds/*.xml         RSS 2.0 feeds (all.xml + one per publisher id), written by build_feeds.py
 scripts/
   fetch_data.py     OpenAlex → JSON pipeline
@@ -45,7 +47,7 @@ scripts/
 ```json
 { "sections": { "most_cited": [...], "trending": [...], "latest": [...] } }
 ```
-Each paper: `doi, title, authors, year, publication_date, citation_count, abstract, topics, url`, plus `trend_score` on papers in the trending section
+Each paper: `doi, title, authors` (max 20)`, author_count, year, publication_date, citation_count, abstract, topics, url, is_oa, oa_url, volume, issue, first_page, last_page`, plus `trend_score` on papers in the trending section. Snapshots written before 2026-12-07 lack the open-access and volume/page fields; the frontend treats them as optional
 
 ## Key facts
 
@@ -57,7 +59,10 @@ Each paper: `doi, title, authors, year, publication_date, citation_count, abstra
 - **OpenAlex** is the sole data source (switched from Crossref); citation counts are more complete
 - **50 papers** stored per section per journal; UI shows 6 initially then "Show 4 more"
 - **Trending**: last 2 years + `cited_by_count:>1`, ranked by `citations / (months since publication + 6)`. The UI defaults to All Time when a journal has fewer than 6 trending papers
-- **Routing** — hash routes: none = overview, `#/journal/<id>`, `#/search?q=…&section=…&journal=…&from=…&to=…&sort=…`
+- **Routing** — hash routes: none = overview, `#/journal/<id>`, `#/search?q=…&section=…&journal=…&from=…&to=…&sort=…`, `#/saved`, `#/following`
+- **Browser-only state** — no accounts, no server. `localStorage` holds `theme`, `jt.saved` (reading list, full paper objects), `jt.follows` (`{topics, authors}`) and `jt.seen` (DOIs of each journal's `latest` section). Nothing leaves the browser
+- **New since last visit** — a `latest` paper is "new" when its DOI is not in the `jt.seen` list from the previous visit. That list is frozen per tab session (`sessionStorage` `jt.baseline`, max 12 h) so markers survive reloads
+- **Themes** — dark is the base in `:root`, light overrides in `:root[data-theme="light"]`; publisher colors go through `ink()` in app.js so they are darkened on light backgrounds
 
 ## Publishers & journals
 
@@ -79,6 +84,10 @@ Each paper: `doi, title, authors, year, publication_date, citation_count, abstra
 
 GitHub Actions runs `fetch_data.py` every Monday 06:00 UTC, commits updated JSONs to main. GitHub Pages serves the static site.
 
-When changing `app.js` or `style.css`, bump the `?v=` stamp on both links in `index.html`: Pages lets browsers cache assets for 10 minutes, so a reload right after a deploy can otherwise pair the new page with old CSS/JS. Secrets needed: `CROSSREF_MAILTO` (email for OpenAlex polite pool), `ANTHROPIC_API_KEY`.
+When changing `app.js` or `style.css`, bump the `?v=` stamp on both links in `index.html` (and the stylesheet link in `privacy.html`): Pages lets browsers cache assets for 10 minutes, so a reload right after a deploy can otherwise pair the new page with old CSS/JS. Secrets needed: `CROSSREF_MAILTO` (email for OpenAlex polite pool), `ANTHROPIC_API_KEY`.
 
 Trigger a manual run: GitHub repo → Actions → Update Journal Data → Run workflow. Tick *Re-generate topic keywords* to run with `--force` (~3,000 Haiku calls, well under $1).
+
+## Privacy
+
+The site makes no third-party requests and stores visitor state only in the browser. `privacy.html` describes exactly that, including each `localStorage` key. Keep it true: if a change adds an external request (font, CDN, analytics, embed) or a new stored key, update `privacy.html` and its "Last updated" date in the same change.
