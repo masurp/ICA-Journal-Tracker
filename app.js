@@ -23,17 +23,18 @@ const LATEST_SECTION = {
 // Per-journal cite mode state (persists across tab switches)
 const citeModeState = {};
 
-// Deterministic topic chip color from string hash
-const TOPIC_PALETTE = [
-  { bg: 'rgba(79,142,247,0.18)',   text: '#7eb8ff' },
-  { bg: 'rgba(62,207,142,0.18)',   text: '#5de6a8' },
-  { bg: 'rgba(167,139,250,0.18)',  text: '#c4b0ff' },
-  { bg: 'rgba(245,158,11,0.18)',   text: '#fcd34d' },
-  { bg: 'rgba(248,113,113,0.18)',  text: '#fca5a5' },
-  { bg: 'rgba(34,211,238,0.18)',   text: '#67e8f9' },
-  { bg: 'rgba(251,146,60,0.18)',   text: '#fdba74' },
-  { bg: 'rgba(163,230,53,0.18)',   text: '#bef264' },
-];
+// Deterministic topic chip color from string hash. The actual colors live in
+// style.css (--tc<i>-bg / --tc<i>-text) so they can differ per theme.
+const TOPIC_PALETTE = Array.from({ length: 8 }, (_, i) => ({
+  bg: `var(--tc${i}-bg)`,
+  text: `var(--tc${i}-text)`,
+}));
+
+// Publisher colors are bright and tuned for the dark theme; in the light theme
+// they are mixed with black (--ink-mix) so text in that color stays readable.
+function ink(color) {
+  return `color-mix(in oklab, ${color} var(--ink-mix), #000)`;
+}
 
 // Stop words for title keyword extraction
 const STOP_WORDS = new Set([
@@ -84,7 +85,7 @@ const byNewest = (a, b) => String(b.publication_date || b.year || '').localeComp
 const byTrend = (a, b) => (b.trend_score ?? -1) - (a.trend_score ?? -1) || byCitations(a, b);
 
 function renderCard(paper, rank, { terms = null } = {}) {
-  const rankStr = `#${rank}`;
+  const rankStr = String(rank).padStart(2, '0');
   const yearStr = paper.year || '—';
   const citStr = paper.citation_count != null ? paper.citation_count.toLocaleString() : '—';
   const journalStr = paper._journalName
@@ -105,15 +106,11 @@ function renderCard(paper, rank, { terms = null } = {}) {
       ${terms ? renderAbstractSnippet(paper, terms) : ''}
       <div class="paper-footer">
         <div class="paper-meta">
-          <span class="meta-badge">
-            <span class="badge-icon">📅</span>${yearStr}
-          </span>
-          <span class="meta-badge">
-            <span class="badge-icon">🔗</span>${citStr} citations
-          </span>
+          <span class="meta-badge">${yearStr}</span>
+          <span class="meta-badge">${citStr} citations</span>
           ${journalStr}
         </div>
-        ${paper.abstract ? `<button class="paper-details-btn" data-doi="${doiAttr}" aria-label="Show abstract">Abstract ↗</button>` : ''}
+        ${paper.abstract ? `<button class="paper-details-btn" data-doi="${doiAttr}" aria-label="Show abstract">Abstract</button>` : ''}
       </div>
     </article>
   `;
@@ -142,8 +139,8 @@ function openPaperModal(doi) {
   document.getElementById('modal-title').textContent = paper.title;
   document.getElementById('modal-authors').innerHTML = renderAuthorLinks(paper.authors);
   document.getElementById('modal-meta').innerHTML = `
-    <span class="meta-badge"><span class="badge-icon">📅</span>${yearStr}</span>
-    <span class="meta-badge"><span class="badge-icon">🔗</span>${citStr} citations</span>
+    <span class="meta-badge">${yearStr}</span>
+    <span class="meta-badge">${citStr} citations</span>
     ${paper._journalName ? `<span class="meta-badge meta-badge-journal">${escapeHtml(paper._journalName)}</span>` : ''}
   `;
   document.getElementById('modal-topics').innerHTML = topicsHtml;
@@ -258,7 +255,7 @@ function renderLatestSection(data, journalColor) {
 }
 
 function renderJournalView(journal, publisher, data) {
-  const color = publisher.color;
+  const color = ink(publisher.color);
   document.documentElement.style.setProperty('--journal-color', color);
 
   const sectionsHtml = renderLatestSection(data, color)
@@ -291,7 +288,7 @@ function renderJournalTrendsSection(data, _journal, publisher) {
     ['openalex_keywords', 'AI Keywords'],
     ['clusters',          'Topic Clusters'],
   ].map(([m, label]) =>
-    `<button class="trends-toggle-btn journal-trends-btn ${journalTrendsMode === m ? 'active' : ''}" data-jmode="${m}" style="--toggle-color:${publisher.color}">${label}</button>`
+    `<button class="trends-toggle-btn journal-trends-btn ${journalTrendsMode === m ? 'active' : ''}" data-jmode="${m}" style="--toggle-color:${ink(publisher.color)}">${label}</button>`
   ).join('');
 
   const yearRangeHtml = journalTrendsMode === 'alluvial'
@@ -614,7 +611,7 @@ function renderAlluvialChart(papers, yearMin = null, yearMax = null) {
       if (!b1 || !b2) continue;
       const { bg } = topicColor(topicLabels[tk]);
       const x1 = b1.x + blockW, x2 = b2.x, mx = (x1 + x2) / 2;
-      svg += `<path d="M${x1},${b1.y} C${mx},${b1.y} ${mx},${b2.y} ${x2},${b2.y} L${x2},${b2.y+b2.h} C${mx},${b2.y+b2.h} ${mx},${b1.y+b1.h} ${x1},${b1.y+b1.h} Z" fill="${bg}" opacity="0.3"/>`;
+      svg += `<path d="M${x1},${b1.y} C${mx},${b1.y} ${mx},${b2.y} ${x2},${b2.y} L${x2},${b2.y+b2.h} C${mx},${b2.y+b2.h} ${mx},${b1.y+b1.h} ${x1},${b1.y+b1.h} Z" style="fill:${bg}" opacity="0.3"/>`;
     }
   }
   for (let i = 0; i < years.length; i++) {
@@ -623,10 +620,10 @@ function renderAlluvialChart(papers, yearMin = null, yearMax = null) {
       const b = pos[yr][tk];
       if (!b) continue;
       const { bg, text } = topicColor(topicLabels[tk]);
-      svg += `<rect x="${b.x}" y="${b.y}" width="${blockW}" height="${b.h}" fill="${bg}" rx="2" opacity="0.9"/>`;
+      svg += `<rect x="${b.x}" y="${b.y}" width="${blockW}" height="${b.h}" style="fill:${bg}" rx="2" opacity="0.9"/>`;
       if (b.h >= 13) {
         const fs = Math.min(9, b.h - 4);
-        svg += `<text x="${b.x + blockW / 2}" y="${b.y + b.h / 2 + fs * 0.35}" text-anchor="middle" font-size="${fs}" fill="${text}" font-family="Inter,sans-serif">${escapeHtml(topicLabels[tk])}</text>`;
+        svg += `<text x="${b.x + blockW / 2}" y="${b.y + b.h / 2 + fs * 0.35}" text-anchor="middle" font-size="${fs}" style="fill:${text}" font-family="Inter,sans-serif">${escapeHtml(topicLabels[tk])}</text>`;
       }
     }
     svg += `<text x="${blockX(i) + blockW / 2}" y="${H - 4}" text-anchor="middle" font-size="10" fill="currentColor" opacity="0.6" font-family="Inter,sans-serif">${years[i]}</text>`;
@@ -653,7 +650,7 @@ function renderHeatmapChart(journalPapers) {
     const maxCount = Math.max(...cells, 1);
     return `<div class="hm-cell hm-topic">${escapeHtml(tk)}</div>${cells.map(count => {
       const alpha = count > 0 ? Math.max(0.1, (count / maxCount) * 0.85) : 0;
-      const bg = count > 0 ? `rgba(99,102,241,${alpha.toFixed(2)})` : 'transparent';
+      const bg = count > 0 ? `color-mix(in srgb, var(--heat) ${Math.round(alpha * 100)}%, transparent)` : 'transparent';
       return `<div class="hm-cell hm-value" style="background:${bg}" title="${count > 0 ? count + ' papers' : ''}">${count > 0 ? count : ''}</div>`;
     }).join('')}`;
   }).join('');
@@ -1368,7 +1365,46 @@ const dataCache = {};
 
 // ── Init ─────────────────────────────────────────────────────────────────────
 
+// ── Theme ────────────────────────────────────────────────────────────────────
+
+// The initial theme is set by the inline script in index.html. Without a saved
+// choice the page follows the OS setting, live. Picking the theme the OS
+// already uses clears the saved choice, so the page goes back to following it.
+function initTheme() {
+  const root = document.documentElement;
+  const btn = document.getElementById('theme-toggle');
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  const systemTheme = () => (media.matches ? 'light' : 'dark');
+
+  const apply = theme => {
+    root.dataset.theme = theme;
+    const next = theme === 'dark' ? 'light' : 'dark';
+    btn.setAttribute('aria-label', `Switch to ${next} theme`);
+    btn.title = `Switch to ${next} theme`;
+  };
+
+  const saved = () => {
+    try { return localStorage.getItem('theme'); } catch { return null; }
+  };
+
+  apply(root.dataset.theme || systemTheme());
+
+  btn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try {
+      if (next === systemTheme()) localStorage.removeItem('theme');
+      else localStorage.setItem('theme', next);
+    } catch { /* storage blocked: the choice lasts for this page view */ }
+    apply(next);
+  });
+
+  media.addEventListener('change', () => {
+    if (!saved()) apply(systemTheme());
+  });
+}
+
 async function init() {
+  initTheme();
   try {
     const config = await fetch('data/journals.json').then(r => {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -1450,7 +1486,7 @@ function renderPublisherTabs() {
       class="publisher-btn"
       role="tab"
       data-publisher-id="${escapeHtml(p.id)}"
-      style="--pub-color: ${escapeHtml(p.color)}"
+      style="--pub-color: ${ink(escapeHtml(p.color))}"
       aria-selected="false"
       aria-label="${escapeHtml(p.full_name)}"
     >
@@ -1519,7 +1555,7 @@ async function showJournal(journal, publisher, seq) {
   setActivePublisherTab(publisher.id);
   renderJournalTabs(publisher);
   setActiveJournalTab(journal.id);
-  document.documentElement.style.setProperty('--journal-color', publisher.color);
+  document.documentElement.style.setProperty('--journal-color', ink(publisher.color));
 
   const main = document.getElementById('main-content');
   if (!dataCache[journal.id]) {
@@ -1555,7 +1591,7 @@ function bindToggleButtons(journal, publisher) {
       if ((citeModeState[journalId] || defaultCiteMode(data)) === mode) return;
       citeModeState[journalId] = mode;
       const col = document.getElementById(`cite-section-${journalId}`);
-      if (col) col.outerHTML = renderCiteSection(data, journalId, publisher.color);
+      if (col) col.outerHTML = renderCiteSection(data, journalId, ink(publisher.color));
       bindToggleButtons(journal, publisher);
     });
   });

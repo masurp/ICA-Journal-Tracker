@@ -24,6 +24,70 @@
   --accent: #4f8ef7;
   --journal-color: #4f8ef7;  /* overridden per-journal by JS */
   --transition: 0.18s ease;
+
+  /* Theme-dependent tokens (dark is the base, light overrides below) */
+  color-scheme: dark;
+  --ink-mix: 100%;           /* publisher colors used as-is; see ink() in app.js */
+  --surface-1: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.07);
+  --tooltip-bg: #1a1a26;
+  --on-tint: #fff;
+  --danger: #f87171;
+  --header-bg: linear-gradient(180deg, rgba(8,8,14,1) 0%, rgba(8,8,14,0.9) 100%);
+  --header-glow: rgba(79, 142, 247, 0.12);
+  --title-gradient: linear-gradient(135deg, #f0f0f8 30%, #8892a4 100%);
+  --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  --overlay: rgba(0, 0, 0, 0.7);
+  --scroll-thumb: rgba(255, 255, 255, 0.1);
+  --scroll-thumb-hover: rgba(255, 255, 255, 0.18);
+  --heat: #6366f1;
+
+  /* Topic chip palette (indexed by hash in app.js) */
+  --tc0-bg: rgba(79,142,247,0.18);  --tc0-text: #7eb8ff;
+  --tc1-bg: rgba(62,207,142,0.18);  --tc1-text: #5de6a8;
+  --tc2-bg: rgba(167,139,250,0.18); --tc2-text: #c4b0ff;
+  --tc3-bg: rgba(245,158,11,0.18);  --tc3-text: #fcd34d;
+  --tc4-bg: rgba(248,113,113,0.18); --tc4-text: #fca5a5;
+  --tc5-bg: rgba(34,211,238,0.18);  --tc5-text: #67e8f9;
+  --tc6-bg: rgba(251,146,60,0.18);  --tc6-text: #fdba74;
+  --tc7-bg: rgba(163,230,53,0.18);  --tc7-text: #bef264;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f6f8;
+  --bg-card: #ffffff;
+  --bg-card-hover: #fcfcfd;
+  --bg-nav: #eef0f4;
+  --border: rgba(20, 24, 40, 0.09);
+  --border-hover: rgba(20, 24, 40, 0.18);
+  --text-primary: #14161f;
+  --text-secondary: #4a5265;
+  --text-muted: #687186;
+  --accent: #2563d9;
+  --ink-mix: 68%;
+  --surface-1: rgba(20, 24, 40, 0.035);
+  --surface-2: rgba(20, 24, 40, 0.06);
+  --tooltip-bg: #ffffff;
+  --on-tint: var(--text-primary);
+  --danger: #c62828;
+  --header-bg: linear-gradient(180deg, #ffffff 0%, #f8f9fb 100%);
+  --header-glow: rgba(37, 99, 217, 0.07);
+  --title-gradient: linear-gradient(135deg, #14161f 30%, #5a6378 100%);
+  --card-shadow: 0 2px 10px rgba(20, 24, 40, 0.07);
+  --overlay: rgba(20, 24, 40, 0.35);
+  --scroll-thumb: rgba(20, 24, 40, 0.15);
+  --scroll-thumb-hover: rgba(20, 24, 40, 0.28);
+  --heat: #4f46e5;
+
+  --tc0-bg: rgba(37,99,235,0.10);   --tc0-text: #1d4ed8;
+  --tc1-bg: rgba(5,150,105,0.10);   --tc1-text: #047857;
+  --tc2-bg: rgba(124,58,237,0.10);  --tc2-text: #6d28d9;
+  --tc3-bg: rgba(217,119,6,0.12);   --tc3-text: #a16207;
+  --tc4-bg: rgba(220,38,38,0.09);   --tc4-text: #b91c1c;
+  --tc5-bg: rgba(8,145,178,0.10);   --tc5-text: #0e7490;
+  --tc6-bg: rgba(234,88,12,0.10);   --tc6-text: #c2410c;
+  --tc7-bg: rgba(101,163,13,0.12);  --tc7-text: #4d7c0f;
 }
 
 html {
@@ -54,7 +118,7 @@ a:hover {
 /* ── Header ────────────────────────────────────────────────────────────────── */
 
 .site-header {
-  background: linear-gradient(180deg, rgba(8,8,14,1) 0%, rgba(8,8,14,0.9) 100%);
+  background: var(--header-bg);
   border-bottom: 1px solid var(--border);
   padding: 2.5rem 1.5rem 2rem;
   position: relative;
@@ -65,7 +129,7 @@ a:hover {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 80% 60% at 50% -20%, rgba(79, 142, 247, 0.12) 0%, transparent 70%);
+  background: radial-gradient(ellipse 80% 60% at 50% -20%, var(--header-glow) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -95,7 +159,7 @@ a:hover {
   font-weight: 900;
   letter-spacing: -0.03em;
   line-height: 1.05;
-  background: linear-gradient(135deg, #f0f0f8 30%, #8892a4 100%);
+  background: var(--title-gradient);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -215,11 +279,46 @@ a:hover {
   color: var(--accent);
 }
 
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.theme-toggle:hover {
+  color: var(--text-primary);
+  border-color: var(--border-hover);
+}
+
+.theme-icon {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Show the icon of the theme you would switch to */
+:root[data-theme="dark"] .theme-icon-moon,
+:root[data-theme="light"] .theme-icon-sun {
+  display: none;
+}
+
 .update-badge {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   padding: 0.4rem 0.9rem;
@@ -301,7 +400,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.65rem;
   font-weight: 500;
-  background: rgba(255,255,255,0.07);
+  background: var(--surface-2);
   border-radius: var(--radius-pill);
   padding: 0.1rem 0.4rem;
   color: var(--text-muted);
@@ -347,11 +446,11 @@ a:hover {
 .tab-btn:hover {
   color: var(--text-primary);
   border-color: var(--border-hover);
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
 }
 
 .tab-btn.active {
-  color: #fff;
+  color: var(--on-tint);
   border-color: var(--journal-color);
   background: color-mix(in srgb, var(--journal-color) 15%, transparent);
   box-shadow: 0 0 12px color-mix(in srgb, var(--journal-color) 25%, transparent);
@@ -410,7 +509,7 @@ a:hover {
 }
 
 .error-state {
-  color: #f87171;
+  color: var(--danger);
 }
 
 /* ── Journal View ─────────────────────────────────────────────────────────── */
@@ -525,7 +624,7 @@ a:hover {
 .cite-toggle {
   display: flex;
   gap: 2px;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   padding: 2px;
@@ -581,7 +680,8 @@ a:hover {
   top: calc(100% + 6px);
   left: 50%;
   transform: translateX(-50%);
-  background: #1a1a26;
+  background: var(--tooltip-bg);
+  box-shadow: var(--card-shadow);
   border: 1px solid var(--border-hover);
   border-radius: var(--radius-sm);
   padding: 0.5rem 0.75rem;
@@ -616,24 +716,14 @@ a:hover {
   overflow: hidden;
 }
 
-.paper-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 3px;
-  height: 100%;
-  background: var(--journal-color);
-  opacity: 0.7;
-  border-radius: 3px 0 0 3px;
-}
-
 .paper-card:hover {
   background: var(--bg-card-hover);
-  border-color: color-mix(in srgb, var(--journal-color) 25%, var(--border));
-  box-shadow: 0 0 24px color-mix(in srgb, var(--journal-color) 10%, transparent),
-              0 2px 12px rgba(0,0,0,0.4);
-  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--journal-color) 40%, var(--border));
+  box-shadow: var(--card-shadow);
+}
+
+.paper-card:hover .paper-title a {
+  color: var(--journal-color);
 }
 
 .paper-rank {
@@ -641,7 +731,9 @@ a:hover {
   top: 0.7rem;
   right: 0.9rem;
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
   color: var(--text-muted);
   font-weight: 500;
 }
@@ -715,14 +807,14 @@ a:hover {
   gap: 0.5rem;
   margin-top: auto;
   padding-top: 0.4rem;
-  border-top: 1px solid rgba(255,255,255,0.04);
+  border-top: 1px solid var(--border);
   flex-wrap: wrap;
 }
 
 .paper-meta {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.3rem;
 }
 
 .meta-badge {
@@ -734,8 +826,11 @@ a:hover {
   gap: 0.3rem;
 }
 
-.meta-badge .badge-icon {
-  font-size: 0.65rem;
+.meta-badge + .meta-badge::before {
+  content: '·';
+  font-style: normal;
+  color: var(--text-muted);
+  margin-right: 0.3rem;
 }
 
 .meta-badge-journal {
@@ -792,7 +887,7 @@ a:hover {
 
 #search-input {
   width: 100%;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   padding: 0.45rem 1rem;
@@ -837,7 +932,7 @@ a:hover {
 .search-filter-tabs {
   display: inline-flex;
   gap: 2px;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   padding: 2px;
@@ -878,7 +973,7 @@ a:hover {
   font-family: var(--font-mono);
   font-size: 0.6rem;
   font-weight: 500;
-  background: rgba(255,255,255,0.07);
+  background: var(--surface-2);
   border-radius: var(--radius-pill);
   padding: 0.05rem 0.35rem;
   color: var(--text-muted);
@@ -1013,7 +1108,7 @@ mark {
 .trends-toggle {
   display: inline-flex;
   gap: 2px;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   padding: 2px;
@@ -1085,7 +1180,7 @@ mark {
 
 .chart-bar-wrap {
   flex: 1;
-  background: rgba(255,255,255,0.04);
+  background: var(--surface-1);
   border-radius: var(--radius-pill);
   height: 22px;
   overflow: hidden;
@@ -1206,7 +1301,7 @@ mark {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(0, 0, 0, 0.7);
+  background: var(--overlay);
   backdrop-filter: blur(4px);
   align-items: center;
   justify-content: center;
@@ -1250,7 +1345,7 @@ mark {
 
 .modal-close-btn:hover {
   color: var(--text-primary);
-  background: rgba(255,255,255,0.06);
+  background: var(--surface-2);
 }
 
 .modal-title {
@@ -1369,12 +1464,12 @@ mark {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(255,255,255,0.1);
+  background: var(--scroll-thumb);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255,255,255,0.18);
+  background: var(--scroll-thumb-hover);
 }
 
 /* ── Accessibility ────────────────────────────────────────────────────────── */
